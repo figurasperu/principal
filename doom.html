@@ -191,9 +191,9 @@
       </div>
 
       <!-- Fila 2: Accesos rápidos de salto suave (Figuras 1–173, P01–P19 y Cards C1–C50) -->
-      <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pt-1.5 border-t border-emerald-950/90">
+      <div class="flex flex-wrap items-center gap-1.5 pt-1.5 border-t border-emerald-950/90">
         <span class="text-[10px] font-black uppercase tracking-wider text-emerald-400 shrink-0 mr-0.5">⚡ Ir a:</span>
-        <div id="jump-bar" class="flex items-center gap-1.5 shrink-0">
+        <div id="jump-bar" class="flex flex-wrap items-center gap-1.5">
           <!-- Botones de salto generados dinámicamente -->
         </div>
       </div>
@@ -418,7 +418,7 @@
           <!-- Filtros: Todas, Disponibles, Figuras, P01–P19, Cards, Especiales ★, Seleccionadas -->
         </div>
         <span class="text-[11px] text-emerald-300/90 font-bold">
-          ⚡ 10 casillas por fila · Bloques de 50 (1–173, P01–P19 y C1–C50)
+          ⚡ 5 por fila en celular · 10 en PC (todos visibles sin deslizar)
         </span>
       </div>
 
@@ -1680,14 +1680,14 @@
       btn.title = `${item.code} (${catLabel} · ${tipoLabel}) · ${priceText} · ${stockLabel}`;
 
       const baseSize =
-        "w-full min-h-[54px] px-1 py-1.5 rounded-xl flex flex-col items-center justify-center leading-tight select-none transition-all";
+        "w-full min-w-0 min-h-[54px] px-0.5 sm:px-1 py-1.5 rounded-xl flex flex-col items-center justify-center leading-tight select-none transition-all";
 
       if (!isVisibleByFilter) {
         btn.disabled = true;
         btn.className = `${baseSize} border border-dashed border-emerald-950 bg-transparent text-zinc-700 opacity-30 cursor-default`;
         btn.innerHTML = `
           <span class="text-xs font-semibold">${item.shortLabel}</span>
-          <span class="text-[10px] mt-0.5">—</span>
+          <span class="text-[9px] min-[380px]:text-[10px] mt-0.5">—</span>
         `;
         return btn;
       }
@@ -1699,51 +1699,51 @@
         btn.className = `${baseSize} relative bg-black/75 border border-zinc-800/90 text-zinc-600 cursor-not-allowed opacity-70`;
         btn.setAttribute("aria-label", `${item.code} agotada`);
         btn.innerHTML = `
-          <span class="text-sm font-bold line-through">${item.shortLabel}</span>
-          <span class="text-[10px] font-bold text-zinc-600 mt-0.5">Agot.</span>
+          <span class="text-[13px] min-[380px]:text-sm font-bold line-through">${item.shortLabel}</span>
+          <span class="text-[9px] min-[380px]:text-[10px] font-bold text-zinc-600 mt-0.5">Agot.</span>
         `;
       } else if (isSelected) {
         btn.className = `${baseSize} relative bg-emerald-400 hover:bg-emerald-300 active:scale-95 border-2 border-emerald-100 text-black shadow-md shadow-emerald-500/30`;
         btn.setAttribute("aria-pressed", "true");
         btn.setAttribute("aria-label", `${item.code} seleccionada, ${priceText}`);
         btn.innerHTML = `
-          ${item.isSpecial ? '<span class="absolute top-1 right-1 text-[9px] leading-none text-black" aria-hidden="true">★</span>' : ""}
-          <span class="text-sm sm:text-base font-black tracking-tight">${item.shortLabel}</span>
-          <span class="text-[10px] sm:text-[11px] font-extrabold text-emerald-950 mt-0.5 whitespace-nowrap">${priceText}</span>
+          ${item.isSpecial ? '<span class="absolute top-0.5 right-1 text-[8px] sm:text-[9px] leading-none text-black" aria-hidden="true">★</span>' : ""}
+          <span class="text-[13px] min-[380px]:text-sm sm:text-base font-black tracking-tight">${item.shortLabel}</span>
+          <span class="text-[9px] min-[380px]:text-[10px] sm:text-[11px] font-extrabold text-emerald-950 mt-0.5 whitespace-nowrap tracking-tighter sm:tracking-normal">${priceText}</span>
         `;
       } else if (item.isP) {
         btn.className = `${baseSize} relative bg-gradient-to-b from-lime-950/80 to-black hover:from-lime-900/80 hover:border-lime-300 active:scale-95 border-2 border-lime-400/90 text-lime-300 shadow-sm`;
         btn.setAttribute("aria-pressed", "false");
         btn.setAttribute("aria-label", `${item.code} figura P disponible, ${priceText}`);
         btn.innerHTML = `
-          ${item.isSpecial ? '<span class="absolute top-1 right-1 text-[9px] leading-none text-amber-300" aria-hidden="true">★</span>' : ""}
-          <span class="text-sm sm:text-base font-black tracking-tight text-lime-300">${item.shortLabel}</span>
-          <span class="text-[10px] sm:text-[11px] font-extrabold text-lime-200/90 mt-0.5 whitespace-nowrap">${priceText}</span>
+          ${item.isSpecial ? '<span class="absolute top-0.5 right-1 text-[8px] sm:text-[9px] leading-none text-amber-300" aria-hidden="true">★</span>' : ""}
+          <span class="text-[13px] min-[380px]:text-sm sm:text-base font-black tracking-tight text-lime-300">${item.shortLabel}</span>
+          <span class="text-[9px] min-[380px]:text-[10px] sm:text-[11px] font-extrabold text-lime-200/90 mt-0.5 whitespace-nowrap tracking-tighter sm:tracking-normal">${priceText}</span>
         `;
       } else if (item.isSpecial) {
         btn.className = `${baseSize} relative bg-gradient-to-b from-amber-950/75 to-black hover:from-amber-900/80 hover:border-amber-300 active:scale-95 border-2 border-amber-400/90 text-amber-300 shadow-sm`;
         btn.setAttribute("aria-pressed", "false");
         btn.setAttribute("aria-label", `${item.code} especial disponible, ${priceText}`);
         btn.innerHTML = `
-          <span class="absolute top-1 right-1 text-[9px] leading-none text-amber-300" aria-hidden="true">★</span>
-          <span class="text-sm sm:text-base font-black tracking-tight text-amber-300">${item.shortLabel}</span>
-          <span class="text-[10px] sm:text-[11px] font-extrabold text-amber-200/90 mt-0.5 whitespace-nowrap">${priceText}</span>
+          <span class="absolute top-0.5 right-1 text-[8px] sm:text-[9px] leading-none text-amber-300" aria-hidden="true">★</span>
+          <span class="text-[13px] min-[380px]:text-sm sm:text-base font-black tracking-tight text-amber-300">${item.shortLabel}</span>
+          <span class="text-[9px] min-[380px]:text-[10px] sm:text-[11px] font-extrabold text-amber-200/90 mt-0.5 whitespace-nowrap tracking-tighter sm:tracking-normal">${priceText}</span>
         `;
       } else if (item.isCard) {
         btn.className = `${baseSize} relative bg-gradient-to-b from-teal-950/80 to-black hover:from-teal-900/80 hover:border-teal-300 active:scale-95 border-2 border-teal-400/80 text-teal-200 shadow-sm`;
         btn.setAttribute("aria-pressed", "false");
         btn.setAttribute("aria-label", `${item.code} card disponible, ${priceText}`);
         btn.innerHTML = `
-          <span class="text-sm sm:text-base font-black tracking-tight text-teal-200">${item.shortLabel}</span>
-          <span class="text-[10px] sm:text-[11px] font-bold text-teal-300/90 mt-0.5 whitespace-nowrap">${priceText}</span>
+          <span class="text-[13px] min-[380px]:text-sm sm:text-base font-black tracking-tight text-teal-200">${item.shortLabel}</span>
+          <span class="text-[9px] min-[380px]:text-[10px] sm:text-[11px] font-bold text-teal-300/90 mt-0.5 whitespace-nowrap tracking-tighter sm:tracking-normal">${priceText}</span>
         `;
       } else {
         btn.className = `${baseSize} relative bg-doom-850 hover:bg-doom-800 hover:border-emerald-400 active:scale-95 border border-emerald-900/90 text-emerald-200`;
         btn.setAttribute("aria-pressed", "false");
         btn.setAttribute("aria-label", `${item.code} disponible, ${priceText}`);
         btn.innerHTML = `
-          <span class="text-sm sm:text-base font-extrabold tracking-tight text-emerald-300">${item.shortLabel}</span>
-          <span class="text-[10px] sm:text-[11px] font-semibold text-armor-300 mt-0.5 whitespace-nowrap">${priceText}</span>
+          <span class="text-[13px] min-[380px]:text-sm sm:text-base font-extrabold tracking-tight text-emerald-300">${item.shortLabel}</span>
+          <span class="text-[9px] min-[380px]:text-[10px] sm:text-[11px] font-semibold text-armor-300 mt-0.5 whitespace-nowrap tracking-tighter sm:tracking-normal">${priceText}</span>
         `;
       }
 
@@ -1756,7 +1756,7 @@
 
     /**
      * Renderiza la lista continua de Figuras (1–173), Figuras P (P01–P19) y Cards (C1–C50)
-     * en bloques de 50 (10 columnas por fila).
+     * en bloques de 50 sin ocultar casillas: 5 columnas en celular y 10 columnas en tablet/PC.
      */
     function renderTableRows() {
       dom.rowsContainer.innerHTML = "";
@@ -1788,7 +1788,7 @@
           insertedFigDivider = true;
           const catHeader = document.createElement("div");
           catHeader.id = "section-figuras";
-          catHeader.className = "scroll-mt-32 px-3.5 py-2.5 bg-gradient-to-r from-[#042415] via-[#0B3B24] to-black border-b border-emerald-500/35 text-emerald-300 flex items-center justify-between text-xs font-black tracking-wide uppercase";
+          catHeader.className = "scroll-mt-44 sm:scroll-mt-36 lg:scroll-mt-32 px-3.5 py-2.5 bg-gradient-to-r from-[#042415] via-[#0B3B24] to-black border-b border-emerald-500/35 text-emerald-300 flex flex-wrap items-center justify-between gap-1 text-xs font-black tracking-wide uppercase";
           catHeader.innerHTML = `
             <span>🟩 SECCIÓN 1: FIGURAS DOOMSDAY (1–173 Y P01–P19)</span>
             <span class="text-armor-300 font-semibold normal-case">192 figuras</span>
@@ -1798,7 +1798,7 @@
           insertedCardsDivider = true;
           const catHeader = document.createElement("div");
           catHeader.id = "section-cards";
-          catHeader.className = "scroll-mt-32 px-3.5 py-2.5 bg-gradient-to-r from-[#042F2E] via-[#0F4C4B] to-black border-t-4 border-t-black border-b border-teal-400/40 text-teal-200 flex items-center justify-between text-xs font-black tracking-wide uppercase";
+          catHeader.className = "scroll-mt-44 sm:scroll-mt-36 lg:scroll-mt-32 px-3.5 py-2.5 bg-gradient-to-r from-[#042F2E] via-[#0F4C4B] to-black border-t-4 border-t-black border-b border-teal-400/40 text-teal-200 flex flex-wrap items-center justify-between gap-1 text-xs font-black tracking-wide uppercase";
           catHeader.innerHTML = `
             <span>🃏 SECCIÓN 2: CARDS DOOMSDAY (C1–C50)</span>
             <span class="text-teal-300 font-semibold normal-case">50 cards</span>
@@ -1812,10 +1812,10 @@
 
         const rowEl = document.createElement("div");
         rowEl.id = `anchor-${row.anchorId}`;
-        rowEl.className = `scroll-mt-32 border-l-4 ${rStyle.borderLeft} ${rStyle.rowTint} ${bottomDivider} flex flex-col min-[680px]:flex-row min-[680px]:items-stretch`;
+        rowEl.className = `scroll-mt-44 sm:scroll-mt-36 lg:scroll-mt-32 border-l-4 ${rStyle.borderLeft} ${rStyle.rowTint} ${bottomDivider} flex flex-col lg:flex-row lg:items-stretch`;
 
         const metaEl = document.createElement("div");
-        metaEl.className = `px-3 py-2.5 min-[680px]:py-3 min-[680px]:w-[172px] shrink-0 flex items-center justify-between min-[680px]:flex-col min-[680px]:items-start min-[680px]:justify-center gap-2 border-b min-[680px]:border-b-0 min-[680px]:border-r border-emerald-950/90 ${rStyle.stickyTint}`;
+        metaEl.className = `px-3 py-2.5 lg:py-3 lg:w-[172px] shrink-0 flex items-center justify-between lg:flex-col lg:items-start lg:justify-center gap-2 border-b lg:border-b-0 lg:border-r border-emerald-950/90 ${rStyle.stickyTint}`;
 
         metaEl.innerHTML = `
           <div class="flex items-center gap-2.5 min-w-0">
@@ -1827,38 +1827,31 @@
               <div class="text-[11px] text-emerald-200/80 font-medium truncate mt-0.5">${row.subtitle}</div>
             </div>
           </div>
-          <div class="flex items-center gap-1.5 min-[680px]:w-full min-[680px]:justify-between shrink-0">
-            <span class="min-[680px]:hidden text-[10px] font-bold text-emerald-300 bg-black/75 border border-emerald-900 px-2 py-0.5 rounded-md">
+          <div class="flex items-center gap-1.5 lg:w-full lg:justify-between shrink-0">
+            <span class="lg:hidden text-[10px] font-bold text-emerald-300 bg-black/75 border border-emerald-900 px-2 py-0.5 rounded-md">
               ${row.rangeLabel}
             </span>
             ${
               selInRow > 0
                 ? `<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-emerald-400 text-black text-[10px] font-black shadow-sm">${selInRow} selec.</span>`
-                : `<span class="hidden min-[680px]:inline-block text-[10px] font-semibold text-zinc-400">${row.rangeLabel}</span>`
+                : `<span class="hidden lg:inline-block text-[10px] font-semibold text-zinc-400">${row.rangeLabel}</span>`
             }
           </div>
         `;
 
-        const gridsScrollWrap = document.createElement("div");
-        gridsScrollWrap.className = "flex-1 overflow-x-auto p-2 sm:p-2.5";
+        // Contenedor 100% visible sin scroll lateral ni ancho mínimo forzado
+        const gridWrap = document.createElement("div");
+        gridWrap.className = "flex-1 min-w-0 p-2 sm:p-2.5";
 
-        const rowsWrap = document.createElement("div");
-        rowsWrap.className = "space-y-1.5 min-w-[540px] min-[680px]:min-w-0";
-
-        const chunkSize = 10;
-        for (let start = 0; start < row.items.length; start += chunkSize) {
-          const end = Math.min(start + chunkSize, row.items.length);
-          const gridRow = document.createElement("div");
-          gridRow.className = "grid grid-cols-[repeat(10,minmax(52px,1fr))] gap-1.5";
-          for (let i = start; i < end; i++) {
-            gridRow.appendChild(createItemCell(row.items[i], itemVisibility[i]));
-          }
-          rowsWrap.appendChild(gridRow);
+        const grid = document.createElement("div");
+        grid.className = "grid grid-cols-5 sm:grid-cols-10 gap-1 min-[380px]:gap-1.5 w-full";
+        for (let i = 0; i < row.items.length; i++) {
+          grid.appendChild(createItemCell(row.items[i], itemVisibility[i]));
         }
 
-        gridsScrollWrap.appendChild(rowsWrap);
+        gridWrap.appendChild(grid);
         rowEl.appendChild(metaEl);
-        rowEl.appendChild(gridsScrollWrap);
+        rowEl.appendChild(gridWrap);
         fragment.appendChild(rowEl);
       });
 
