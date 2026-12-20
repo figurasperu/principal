@@ -173,7 +173,7 @@
               <span class="text-zinc-600">·</span>
               <span id="stock-out-text" class="font-medium text-zinc-400">0 agotadas</span>
               <span class="text-zinc-600">·</span>
-              <span class="font-semibold text-armor-300">192 Figuras + 50 Cards</span>
+              <span class="font-semibold text-armor-300">192 Figuras + 19 P + 50 Cards</span>
               <span id="last-updated-label" class="hidden sm:inline text-emerald-400/75"></span>
             </div>
           </div>
@@ -193,7 +193,7 @@
         </button>
       </div>
 
-      <!-- Fila 2: Accesos rápidos de salto suave (Figuras 1–192 y Cards C1–C50) -->
+      <!-- Fila 2: Accesos rápidos de salto suave (Figuras 1–192, P01–P19 y Cards C1–C50) -->
       <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pt-1.5 border-t border-emerald-950/90">
         <span class="text-[10px] font-black uppercase tracking-wider text-emerald-400 shrink-0 mr-0.5">⚡ Ir a:</span>
         <div id="jump-bar" class="flex items-center gap-1.5 shrink-0">
@@ -255,7 +255,10 @@
               PANINI OFICIAL
             </span>
             <span class="px-2.5 py-0.5 rounded-full bg-black/65 border border-emerald-400/40 text-emerald-300 text-[10px] font-extrabold uppercase">
-              242 ÍTEMS EN TOTAL
+              261 ÍTEMS EN TOTAL
+            </span>
+            <span class="px-2.5 py-0.5 rounded-full bg-amber-400/15 border border-amber-400/45 text-amber-300 text-[10px] font-extrabold uppercase">
+              ★ Normales + P01–P19 + Especiales + Cards
             </span>
             <span class="px-2.5 py-0.5 rounded-full bg-amber-400/15 border border-amber-400/45 text-amber-300 text-[10px] font-extrabold uppercase">
               ★ Normales + Especiales + Cards
@@ -278,6 +281,13 @@
               class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-emerald-500/15 hover:bg-emerald-400 hover:text-black border border-emerald-400/45 text-emerald-200 text-xs font-extrabold transition-all"
             >
               <span>🟩 192 Figuras (1–192)</span>
+            </button>
+            <button
+              id="hero-jump-p"
+              type="button"
+              class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-lime-500/15 hover:bg-lime-300 hover:text-black border border-lime-400/50 text-lime-200 text-xs font-extrabold transition-all"
+            >
+              <span>⚡ 19 Figuras P (P01–P19)</span>
             </button>
             <button
               id="hero-jump-cards"
@@ -333,7 +343,7 @@
           <input
             id="search-paste-input"
             type="text"
-            placeholder="Buscar código o pegar lista de faltantes: 1, 15, 88, 192, C1, C10, C50..."
+            placeholder="Buscar código o pegar lista de faltantes: 1, 50, 192, P01, P19, C1, C50..."
             class="w-full pl-9 pr-9 py-2.5 rounded-xl border border-emerald-900 bg-black/80 focus:bg-black focus:border-emerald-400 focus:ring-2 focus:ring-emerald-400/25 outline-none text-sm text-emerald-100 placeholder:text-zinc-500 transition-all"
           />
           <button
@@ -378,10 +388,10 @@
       <!-- Fila de filtros rápidos -->
       <div class="flex flex-wrap items-center justify-between gap-2 pt-0.5">
         <div id="filter-pills" class="flex flex-wrap items-center gap-1.5">
-          <!-- Filtros: Todas, Disponibles, Figuras, Cards, Especiales ★, Seleccionadas -->
+          <!-- Filtros: Todas, Disponibles, Figuras, P01–P19, Cards, Especiales ★, Seleccionadas -->
         </div>
         <span class="text-[11px] text-emerald-300/90 font-bold">
-          ⚡ 10 casillas por fila · Figuras 1–192 y Cards C1–C50
+          ⚡ 10 casillas por fila · Bloques de 50 (1–192, P01–P19 y C1–C50)
         </span>
       </div>
 
@@ -391,6 +401,10 @@
           <span class="inline-flex items-center gap-1.5">
             <span class="w-3.5 h-3.5 rounded bg-doom-850 border border-emerald-500/60 inline-block"></span>
             <span class="text-emerald-200">Normal</span>
+          </span>
+          <span class="inline-flex items-center gap-1.5">
+            <span class="w-3.5 h-3.5 rounded bg-lime-950 border-2 border-lime-400 inline-block"></span>
+            <span class="text-lime-200">Figura P</span>
           </span>
           <span class="inline-flex items-center gap-1.5">
             <span class="w-3.5 h-3.5 rounded bg-amber-950 border-2 border-amber-400 inline-block"></span>
@@ -415,11 +429,11 @@
       </div>
     </section>
 
-    <!-- ==================== LISTA CONTINUA DEL ÁLBUM (192 FIGURAS + 50 CARDS) ==================== -->
+    <!-- ==================== LISTA CONTINUA DEL ÁLBUM (192 FIGURAS + 19 P + 50 CARDS) ==================== -->
     <section aria-label="Lista completa de DOOMSDAY Panini">
       <div class="bg-doom-900 rounded-2xl border border-emerald-900/80 shadow-2xl overflow-hidden">
         <div id="rows-container" class="divide-y divide-emerald-950/90">
-          <!-- Bloques de Figuras (1–192) y Cards (C1–C50) generados dinámicamente -->
+          <!-- Bloques de Figuras (1–192), Figuras P (P01–P19) y Cards (C1–C50) generados dinámicamente -->
         </div>
       </div>
 
@@ -644,10 +658,10 @@
       // Porcentaje de descuento promocional sobre la suma total (usa 0 para desactivar)
       descuentoPorcentaje: 20,
       // Fecha y hora límite de la oferta en formato AAAA-MM-DDTHH:MM:SS
-      ofertaFin: "2026-12-19T23:59:00",
+      ofertaFin: "2027-01-31T23:59:00",
       // Pega aquí el enlace CSV publicado de tu Google Sheet (Archivo → Compartir → Publicar en la web → CSV)
       // Columnas esperadas en fila 1: codigo (o N), categoria, tipo, precio, stock
-      sheetCsvUrl: "https://docs.google.com/spreadsheets/d/e/2PACX-1vQHkms__O8gBoVa8hWOqqcsPSkJwWvoQ3XpXlgVAZ9X9e6L3zbCovwogINVTyN46KXHmbYpuJuUHyw3/pub?gid=406229596&single=true&output=csv"
+      sheetCsvUrl: ""
     };
 
     /* =========================================================================
@@ -668,6 +682,13 @@
         stickyTint: "bg-green-500/[0.07]",
         borderLeft: "border-l-green-500"
       },
+      FIG_P: {
+        badgeBg: "bg-lime-400 text-black",
+        jumpBtn: "bg-lime-400/20 hover:bg-lime-300 hover:text-black text-lime-200 border-lime-400/55",
+        rowTint: "bg-lime-500/[0.045]",
+        stickyTint: "bg-lime-500/[0.085]",
+        borderLeft: "border-l-lime-400"
+      },
       CARDS: {
         badgeBg: "bg-teal-300 text-black",
         jumpBtn: "bg-teal-400/25 hover:bg-teal-300 hover:text-black text-teal-200 border-teal-300/60",
@@ -678,51 +699,41 @@
     };
 
     /* =========================================================================
-       3. ESTRUCTURA EXACTA DE DOOMSDAY — PANINI (242 ÍTEMS TOTAL)
-       - 192 FIGURAS (1 al 192, agrupadas en bloques de 20 para 2 filas de 10)
-       - 50 CARDS (C1 al C50, agrupadas en bloques de 20 y cierre de 10)
+       3. ESTRUCTURA EXACTA DE DOOMSDAY — PANINI (261 ÍTEMS TOTAL)
+       - 192 FIGURAS (1 al 192, agrupadas en bloques de 50: 1–50, 51–100, 101–150, 151–192)
+       - 19 FIGURAS P (P01 al P19)
+       - 50 CARDS (C1 al C50 en un solo bloque de 50)
        ========================================================================= */
-    function makeRangeCodes(prefix, start, end) {
+    function makeRangeCodes(prefix, start, end, pad = 0) {
       const arr = [];
       for (let i = start; i <= end; i++) {
-        arr.push(`${prefix}${i}`);
+        const num = pad > 0 ? String(i).padStart(pad, "0") : String(i);
+        arr.push(`${prefix}${num}`);
       }
       return arr;
     }
 
     const SECTIONS_BLUEPRINT = [
-      // ==================== 192 FIGURAS (1–192) ====================
-      { id: "FIG-1-20", anchorId: "F1", styleKey: "FIG_A", category: "FIGURAS", badge: "01", title: "Figuras 1–20", subtitle: "N° 1 al 20 (20)", rangeLabel: "1–10 / 11–20", codes: makeRangeCodes("", 1, 20), isLastInGroup: false },
-      { id: "FIG-21-40", anchorId: "F2", styleKey: "FIG_B", category: "FIGURAS", badge: "02", title: "Figuras 21–40", subtitle: "N° 21 al 40 (20)", rangeLabel: "21–30 / 31–40", codes: makeRangeCodes("", 21, 40), isLastInGroup: false },
-      { id: "FIG-41-60", anchorId: "F3", styleKey: "FIG_A", category: "FIGURAS", badge: "03", title: "Figuras 41–60", subtitle: "N° 41 al 60 (20)", rangeLabel: "41–50 / 51–60", codes: makeRangeCodes("", 41, 60), isLastInGroup: false },
-      { id: "FIG-61-80", anchorId: "F4", styleKey: "FIG_B", category: "FIGURAS", badge: "04", title: "Figuras 61–80", subtitle: "N° 61 al 80 (20)", rangeLabel: "61–70 / 71–80", codes: makeRangeCodes("", 61, 80), isLastInGroup: false },
-      { id: "FIG-81-100", anchorId: "F5", styleKey: "FIG_A", category: "FIGURAS", badge: "05", title: "Figuras 81–100", subtitle: "N° 81 al 100 (20)", rangeLabel: "81–90 / 91–100", codes: makeRangeCodes("", 81, 100), isLastInGroup: false },
-      { id: "FIG-101-120", anchorId: "F6", styleKey: "FIG_B", category: "FIGURAS", badge: "06", title: "Figuras 101–120", subtitle: "N° 101 al 120 (20)", rangeLabel: "101–110 / 111–120", codes: makeRangeCodes("", 101, 120), isLastInGroup: false },
-      { id: "FIG-121-140", anchorId: "F7", styleKey: "FIG_A", category: "FIGURAS", badge: "07", title: "Figuras 121–140", subtitle: "N° 121 al 140 (20)", rangeLabel: "121–130 / 131–140", codes: makeRangeCodes("", 121, 140), isLastInGroup: false },
-      { id: "FIG-141-160", anchorId: "F8", styleKey: "FIG_B", category: "FIGURAS", badge: "08", title: "Figuras 141–160", subtitle: "N° 141 al 160 (20)", rangeLabel: "141–150 / 151–160", codes: makeRangeCodes("", 141, 160), isLastInGroup: false },
-      { id: "FIG-161-180", anchorId: "F9", styleKey: "FIG_A", category: "FIGURAS", badge: "09", title: "Figuras 161–180", subtitle: "N° 161 al 180 (20)", rangeLabel: "161–170 / 171–180", codes: makeRangeCodes("", 161, 180), isLastInGroup: false },
-      { id: "FIG-181-192", anchorId: "F10", styleKey: "FIG_B", category: "FIGURAS", badge: "10", title: "Figuras 181–192", subtitle: "N° 181 al 192 (12)", rangeLabel: "181–190 / 191–192", codes: makeRangeCodes("", 181, 192), isLastInGroup: true },
+      // ==================== 192 FIGURAS (bloques de 50) ====================
+      { id: "FIG-1-50", anchorId: "F1", styleKey: "FIG_A", category: "FIGURAS", badge: "01", title: "Figuras 1–50", subtitle: "N° 1 al 50 (50)", rangeLabel: "1–50", codes: makeRangeCodes("", 1, 50), isLastInGroup: false },
+      { id: "FIG-51-100", anchorId: "F2", styleKey: "FIG_B", category: "FIGURAS", badge: "02", title: "Figuras 51–100", subtitle: "N° 51 al 100 (50)", rangeLabel: "51–100", codes: makeRangeCodes("", 51, 100), isLastInGroup: false },
+      { id: "FIG-101-150", anchorId: "F3", styleKey: "FIG_A", category: "FIGURAS", badge: "03", title: "Figuras 101–150", subtitle: "N° 101 al 150 (50)", rangeLabel: "101–150", codes: makeRangeCodes("", 101, 150), isLastInGroup: false },
+      { id: "FIG-151-192", anchorId: "F4", styleKey: "FIG_B", category: "FIGURAS", badge: "04", title: "Figuras 151–192", subtitle: "N° 151 al 192 (42)", rangeLabel: "151–192", codes: makeRangeCodes("", 151, 192), isLastInGroup: false },
 
-      // ==================== 50 CARDS (C1–C50) ====================
-      { id: "CARDS-1-20", anchorId: "C1", styleKey: "CARDS", category: "CARDS", badge: "🃏", title: "Cards C1–C20", subtitle: "C1 al C20 (20 cards)", rangeLabel: "C1–C10 / C11–C20", codes: makeRangeCodes("C", 1, 20), isLastInGroup: false },
-      { id: "CARDS-21-40", anchorId: "C2", styleKey: "CARDS", category: "CARDS", badge: "🃏", title: "Cards C21–C40", subtitle: "C21 al C40 (20 cards)", rangeLabel: "C21–C30 / C31–C40", codes: makeRangeCodes("C", 21, 40), isLastInGroup: false },
-      { id: "CARDS-41-50", anchorId: "C3", styleKey: "CARDS", category: "CARDS", badge: "🃏", title: "Cards C41–C50", subtitle: "C41 al C50 (10 cards)", rangeLabel: "C41–C50", codes: makeRangeCodes("C", 41, 50), isLastInGroup: true }
+      // ==================== 19 FIGURAS P (P01–P19) ====================
+      { id: "FIG-P01-P19", anchorId: "P1", styleKey: "FIG_P", category: "FIGURAS", isP: true, badge: "P", title: "Figuras P01–P19", subtitle: "P01 al P19 (19)", rangeLabel: "P01–P19", codes: makeRangeCodes("P", 1, 19, 2), isLastInGroup: true },
+
+      // ==================== 50 CARDS (C1–C50 en 1 bloque) ====================
+      { id: "CARDS-1-50", anchorId: "C1", styleKey: "CARDS", category: "CARDS", badge: "🃏", title: "Cards C1–C50", subtitle: "C1 al C50 (50 cards)", rangeLabel: "C1–C50", codes: makeRangeCodes("C", 1, 50), isLastInGroup: true }
     ];
 
     const JUMP_TARGETS = [
-      { id: "F1", label: "1–20", styleKey: "FIG_A" },
-      { id: "F2", label: "21–40", styleKey: "FIG_B" },
-      { id: "F3", label: "41–60", styleKey: "FIG_A" },
-      { id: "F4", label: "61–80", styleKey: "FIG_B" },
-      { id: "F5", label: "81–100", styleKey: "FIG_A" },
-      { id: "F6", label: "101–120", styleKey: "FIG_B" },
-      { id: "F7", label: "121–140", styleKey: "FIG_A" },
-      { id: "F8", label: "141–160", styleKey: "FIG_B" },
-      { id: "F9", label: "161–180", styleKey: "FIG_A" },
-      { id: "F10", label: "181–192", styleKey: "FIG_B" },
-      { id: "C1", label: "🃏 C1–C20", styleKey: "CARDS" },
-      { id: "C2", label: "🃏 C21–C40", styleKey: "CARDS" },
-      { id: "C3", label: "🃏 C41–C50", styleKey: "CARDS" }
+      { id: "F1", label: "1–50", styleKey: "FIG_A" },
+      { id: "F2", label: "51–100", styleKey: "FIG_B" },
+      { id: "F3", label: "101–150", styleKey: "FIG_A" },
+      { id: "F4", label: "151–192", styleKey: "FIG_B" },
+      { id: "P1", label: "P01–P19", styleKey: "FIG_P" },
+      { id: "C1", label: "🃏 C1–C50", styleKey: "CARDS" }
     ];
 
     const STORAGE_KEY = "doomsday_panini_catalogo_v1";
@@ -764,6 +775,7 @@
       closeLightboxBtn: document.getElementById("close-lightbox-btn"),
       lightboxImg: document.getElementById("lightbox-img"),
       heroJumpFiguras: document.getElementById("hero-jump-figuras"),
+      heroJumpP: document.getElementById("hero-jump-p"),
       heroJumpCards: document.getElementById("hero-jump-cards"),
       stockSourceBadge: document.getElementById("stock-source-badge"),
       stockAvailableText: document.getElementById("stock-available-text"),
@@ -866,7 +878,7 @@
     }
 
     /* =========================================================================
-       6. UTILIDADES, NORMALIZADOR Y CONSTRUCCIÓN DE LOS 242 ÍTEMS
+       6. UTILIDADES, NORMALIZADOR Y CONSTRUCCIÓN DE LOS 261 ÍTEMS
        ========================================================================= */
     function formatMoney(amount) {
       return `${CONFIG.moneda} ${Number(amount).toFixed(2)}`;
@@ -883,6 +895,7 @@
     /**
      * Normalizador flexible para DOOMSDAY — PANINI:
      * - Figuras: "1", "01", "001" .. "192" -> "1" .. "192"
+     * - Figuras P: "P1", "P01", "P 1", "P-19" -> "P01" .. "P19"
      * - Cards: "C1", "C01", "C 1", "C-1", "CARD1", "CARD 01", "CARD-50" -> "C1" .. "C50"
      */
     function normalizeAlbumCode(raw) {
@@ -893,6 +906,14 @@
         .replace(/[\s\-_#]+/g, "");
 
       if (!cleaned) return null;
+
+      // Figuras P: P01..P19 (acepta P1 o P01)
+      const pMatch = cleaned.match(/^P0*(\d{1,2})$/);
+      if (pMatch) {
+        const n = parseInt(pMatch[1], 10);
+        if (n >= 1 && n <= 19) return `P${String(n).padStart(2, "0")}`;
+        return null;
+      }
 
       // Cards: C1..C50 o CARD1..CARD50
       const cardMatch = cleaned.match(/^(?:CARD|C)0*(\d{1,2})$/);
@@ -913,7 +934,7 @@
     }
 
     /**
-     * Construye los 242 ítems exactos (192 Figuras + 50 Cards).
+     * Construye los 261 ítems exactos (192 Figuras + 19 Figuras P + 50 Cards).
      * Cuando no hay Google Sheet conectado, usa un stock inicial determinístico (sin azar).
      */
     function buildBaseAlbum(useInitialStock = true) {
@@ -924,14 +945,20 @@
 
       SECTIONS_BLUEPRINT.forEach((sec) => {
         const isCardSec = sec.category === "CARDS";
+        const isPSec = Boolean(sec.isP);
         const rowItems = sec.codes.map((code, i) => {
           idx++;
-          // Distribución base de especiales: en Figuras (1 de cada 6 + la #1 y #192), en Cards (múltiplos de 10)
+          // Distribución base de especiales:
+          // - Figuras numéricas (1–192): #1, #192 y múltiplos de 6
+          // - Figuras P (P01–P19): Especiales por defecto (editable en Sheets)
+          // - Cards (C1–C50): múltiplos de 10
           const numericId = parseInt(code.replace(/\D/g, ""), 10);
           const defaultSpecial = useInitialStock
-            ? (!isCardSec
-                ? numericId === 1 || numericId === 192 || numericId % 6 === 0
-                : numericId % 10 === 0)
+            ? (isPSec
+                ? true
+                : !isCardSec
+                  ? numericId === 1 || numericId === 192 || numericId % 6 === 0
+                  : numericId % 10 === 0)
             : false;
 
           const defaultPrice = isCardSec
@@ -950,6 +977,7 @@
             styleKey: sec.styleKey,
             category: sec.category,
             isCard: isCardSec,
+            isP: isPSec,
             isSpecial: defaultSpecial,
             price: defaultPrice,
             stock: initialStock,
@@ -1185,7 +1213,7 @@
       }
 
       if (matched === 0) {
-        throw new Error("No se encontraron códigos válidos de DOOMSDAY (ej: 1..192, C1..C50).");
+        throw new Error("No se encontraron códigos válidos de DOOMSDAY (ej: 1..192, P01..P19, C1..C50).");
       }
 
       return base;
@@ -1349,6 +1377,7 @@
       const grouped = [];
       let totalCount = 0;
       let figuresCount = 0;
+      let pCount = 0;
       let cardsCount = 0;
       let subtotal = 0;
 
@@ -1360,6 +1389,7 @@
             id: row.id,
             styleKey: row.styleKey,
             category: row.category,
+            isP: Boolean(row.isP),
             badge: row.badge,
             title: row.title,
             items: chosen,
@@ -1367,6 +1397,7 @@
           });
           totalCount += chosen.length;
           if (row.category === "CARDS") cardsCount += chosen.length;
+          else if (row.isP) pCount += chosen.length;
           else figuresCount += chosen.length;
           subtotal += secSub;
         }
@@ -1376,7 +1407,7 @@
       const discountAmount = subtotal * (discountPercent / 100);
       const totalPrice = Math.max(0, subtotal - discountAmount);
 
-      return { grouped, totalCount, figuresCount, cardsCount, subtotal, discountPercent, discountAmount, totalPrice };
+      return { grouped, totalCount, figuresCount, pCount, cardsCount, subtotal, discountPercent, discountAmount, totalPrice };
     }
 
     function buildWhatsAppMessage() {
@@ -1391,7 +1422,8 @@
       const cardGroups = summary.grouped.filter((g) => g.category === "CARDS");
 
       if (figGroups.length > 0) {
-        lines.push(`🟩 *FIGURAS (${summary.figuresCount}):*`);
+        const totalFig = summary.figuresCount + summary.pCount;
+        lines.push(`🟩 *FIGURAS (${totalFig}):*`);
         figGroups.forEach((g) => {
           const codes = g.items.map((it) => (it.isSpecial ? `${it.code}⭐` : it.code)).join(", ");
           lines.push(`• *${g.title}:* ${codes}`);
@@ -1457,6 +1489,7 @@
     function renderFilterPills() {
       const availableCount = state.items.filter((s) => s.available).length;
       const figuresCount = state.items.filter((s) => !s.isCard).length;
+      const pCount = state.items.filter((s) => s.isP).length;
       const cardsCount = state.items.filter((s) => s.isCard).length;
       const specialCount = state.items.filter((s) => s.isSpecial).length;
       const selectedCount = state.selected.size;
@@ -1465,6 +1498,7 @@
         { id: "all", label: "Todas", count: state.items.length },
         { id: "available", label: "Disponibles", count: availableCount },
         { id: "figuras", label: "Figuras", count: figuresCount },
+        { id: "p", label: "P01–P19", count: pCount },
         { id: "cards", label: "Cards 🃏", count: cardsCount },
         { id: "special", label: "Especiales ★", count: specialCount },
         { id: "selected", label: "Seleccionadas", count: selectedCount }
@@ -1525,7 +1559,7 @@
       btn.type = "button";
       btn.dataset.code = item.code;
 
-      const catLabel = item.isCard ? "Card" : "Figura";
+      const catLabel = item.isCard ? "Card" : item.isP ? "Figura P" : "Figura";
       const tipoLabel = item.isSpecial ? "Especial" : "Normal";
       const stockLabel = item.available ? `Stock: ${item.stock}` : "Agotada";
       const priceText = formatMoney(item.price);
@@ -1584,6 +1618,15 @@
           <span class="text-sm sm:text-base font-black tracking-tight text-teal-200">${item.shortLabel}</span>
           <span class="text-[10px] sm:text-[11px] font-bold text-armor-300 mt-0.5 whitespace-nowrap">${priceText}</span>
         `;
+      } else if (item.isP) {
+        // Estado: FIGURA P NORMAL (si el usuario cambia una P a Normal en Sheets)
+        btn.className = `${baseSize} relative bg-gradient-to-b from-lime-950/85 to-doom-950 hover:from-lime-900/80 hover:border-lime-300 active:scale-95 border-2 border-lime-500/75 text-lime-200 shadow-sm`;
+        btn.setAttribute("aria-pressed", "false");
+        btn.setAttribute("aria-label", `${item.code} figura P disponible, ${priceText}`);
+        btn.innerHTML = `
+          <span class="text-sm sm:text-base font-black tracking-tight text-lime-200">${item.shortLabel}</span>
+          <span class="text-[10px] sm:text-[11px] font-bold text-armor-300 mt-0.5 whitespace-nowrap">${priceText}</span>
+        `;
       } else {
         // Estado: FIGURA NORMAL (verde esmeralda Doom + precio plateado metálico)
         btn.className = `${baseSize} relative bg-doom-850 hover:bg-doom-800 hover:border-emerald-400 active:scale-95 border border-emerald-800/85 text-emerald-300`;
@@ -1603,7 +1646,7 @@
     }
 
     /**
-     * Renderiza la lista continua de Figuras (1–192) y Cards (C1–C50).
+     * Renderiza la lista continua de Figuras (1–192), Figuras P (P01–P19) y Cards (C1–C50).
      * Cada bloque muestra filas ordenadas de 10 casillas.
      */
     function renderTableRows() {
@@ -1620,6 +1663,7 @@
           const isSel = state.selected.has(item.code);
           if (state.filter === "available" && !item.available) return false;
           if (state.filter === "figuras" && item.isCard) return false;
+          if (state.filter === "p" && !item.isP) return false;
           if (state.filter === "cards" && !item.isCard) return false;
           if (state.filter === "special" && !item.isSpecial) return false;
           if (state.filter === "selected" && !isSel) return false;
@@ -1637,8 +1681,8 @@
           catHeader.id = "section-figuras";
           catHeader.className = "scroll-mt-32 px-3.5 py-2.5 bg-gradient-to-r from-[#042415] via-[#0B3B24] to-black border-b border-emerald-500/35 text-emerald-300 flex items-center justify-between text-xs font-black tracking-wide uppercase";
           catHeader.innerHTML = `
-            <span>🟩 SECCIÓN 1: FIGURAS DOOMSDAY (N° 1 AL 192)</span>
-            <span class="text-armor-300 font-semibold normal-case">192 figuras</span>
+            <span>🟩 SECCIÓN 1: FIGURAS DOOMSDAY (1–192 Y P01–P19)</span>
+            <span class="text-armor-300 font-semibold normal-case">211 figuras</span>
           `;
           fragment.appendChild(catHeader);
         } else if (row.category === "CARDS" && !insertedCardsDivider) {
@@ -1671,7 +1715,7 @@
               ${row.badge}
             </span>
             <div class="min-w-0">
-              <div class="text-sm font-black ${row.category === "CARDS" ? "text-teal-200" : "text-emerald-300"} leading-tight tracking-tight">${row.title}</div>
+              <div class="text-sm font-black ${row.category === "CARDS" ? "text-teal-200" : row.isP ? "text-lime-300" : "text-emerald-300"} leading-tight tracking-tight">${row.title}</div>
               <div class="text-[11px] text-armor-300/80 font-medium truncate mt-0.5">${row.subtitle}</div>
             </div>
           </div>
@@ -1738,7 +1782,7 @@
       const summary = getOrderSummary();
       dom.modalCountLabel.textContent = `${summary.totalCount} ${
         summary.totalCount === 1 ? "ítem seleccionado" : "ítems seleccionados"
-      } (${summary.figuresCount} figuras · ${summary.cardsCount} cards)`;
+      } (${summary.figuresCount} figuras · ${summary.pCount} P · ${summary.cardsCount} cards)`;
       dom.modalSubtotal.textContent = formatMoney(summary.subtotal);
 
       if (summary.discountPercent > 0) {
@@ -1785,7 +1829,9 @@
                       ? "bg-amber-950/80 hover:bg-rose-900 hover:text-white text-amber-300 border border-amber-400/60"
                       : it.isCard
                         ? "bg-teal-950/80 hover:bg-rose-900 hover:text-white text-teal-200 border border-teal-400/60"
-                        : "bg-doom-850 hover:bg-rose-900 hover:text-white text-emerald-300 border border-emerald-800"
+                        : it.isP
+                          ? "bg-lime-950/80 hover:bg-rose-900 hover:text-white text-lime-200 border border-lime-400/60"
+                          : "bg-doom-850 hover:bg-rose-900 hover:text-white text-emerald-300 border border-emerald-800"
                   }"
                 >
                   <span>${it.isSpecial ? "★" : ""}${it.code}</span>
@@ -1835,12 +1881,12 @@
     function handleMarkList() {
       const raw = dom.searchPasteInput.value.trim();
       if (!raw) {
-        showToast("Escribe o pega tu lista (ej: 1, 15, 192, C1, C25)");
+        showToast("Escribe o pega tu lista (ej: 1, 50, 192, P01, P19, C1, C50)");
         dom.searchPasteInput.focus();
         return;
       }
 
-      const tokenMatches = raw.match(/(?:CARD[\s\-_]?\d{1,2}|C[\s\-_]?\d{1,2}|\b\d{1,3}\b|[A-Za-z0-9\-_]+)/gi);
+      const tokenMatches = raw.match(/(?:CARD[\s\-_]?\d{1,2}|C[\s\-_]?\d{1,2}|P[\s\-_]?\d{1,2}|\b\d{1,3}\b|[A-Za-z0-9\-_]+)/gi);
       if (!tokenMatches || tokenMatches.length === 0) {
         showToast("No encontramos códigos válidos en el texto");
         return;
@@ -1900,7 +1946,7 @@
         lines.push(`<p class="text-zinc-400"><strong class="font-bold">? No encontradas (${notFound.length}):</strong> ${notFound.join(", ")}</p>`);
       }
       if (lines.length === 0) {
-        lines.push('<p class="text-zinc-400">No se reconocieron códigos de DOOMSDAY — PANINI (1–192 o C1–C50).</p>');
+        lines.push('<p class="text-zinc-400">No se reconocieron códigos de DOOMSDAY — PANINI (1–192, P01–P19 o C1–C50).</p>');
       }
 
       dom.pasteFeedbackBody.innerHTML = lines.join("");
@@ -1971,6 +2017,10 @@
       // Accesos directos desde la tarjeta superior de portada
       dom.heroJumpFiguras.addEventListener("click", () => {
         const el = document.getElementById("section-figuras");
+        if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+      dom.heroJumpP.addEventListener("click", () => {
+        const el = document.getElementById("block-anchor-P1");
         if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
       });
       dom.heroJumpCards.addEventListener("click", () => {
