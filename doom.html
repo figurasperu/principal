@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>DOOMSDAY — Panini | Catálogo de Figuras y Cards</title>
+  <title>DOOMSDAY — Panini · Catálogo Interactivo (242 Ítems)</title>
   <!-- Fuente Inter para máxima legibilidad en tablas y dispositivos móviles -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
-  <!-- Tailwind CSS desde CDN (100% compatible con GitHub Pages) -->
+  <!-- Tailwind CSS v3 desde CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
@@ -24,15 +24,12 @@
               850: '#0D1C14',
               800: '#13271D',
               700: '#1B3A2A',
-              600: '#15803D',
-              500: '#16A34A',
-              400: '#22C55E',
-              300: '#4ADE80',
             },
             armor: {
+              200: '#E2E8F0',
               300: '#CBD5E1',
               400: '#94A3B8',
-              700: '#334155',
+              500: '#64748B',
             },
           },
         },
@@ -40,7 +37,7 @@
     };
   </script>
   <style>
-    /* Ocultar scrollbar en la barra de accesos rápidos */
+    /* Ocultar barra de scroll horizontal en accesos rápidos */
     .no-scrollbar::-webkit-scrollbar {
       display: none;
     }
@@ -52,46 +49,46 @@
     html {
       scroll-behavior: smooth;
     }
-    /* Cinta superior/inferior de energía verde Doom + acero metálico */
+    /* Cinta de energía verde esmeralda Doctor Doom + acero metálico */
     .doom-ribbon {
-      background: linear-gradient(90deg, #052E16 0%, #16A34A 28%, #4ADE80 50%, #CBD5E1 68%, #22C55E 85%, #052E16 100%);
+      background: linear-gradient(90deg, #052E16 0%, #15803D 22%, #4ADE80 48%, #CBD5E1 66%, #22C55E 84%, #052E16 100%);
     }
-    /* Fondo atmosférico oscuro inspirado en la capa verde y armadura de Doctor Doom */
+    /* Fondo atmosférico oscuro con resplandores verde Doom */
     .doom-bg {
       background-color: #040907;
       background-image:
-        radial-gradient(circle at 15% 0%, rgba(34, 197, 94, 0.16) 0%, transparent 44%),
-        radial-gradient(circle at 85% 4%, rgba(16, 185, 129, 0.14) 0%, transparent 42%),
-        radial-gradient(circle at 50% 100%, rgba(21, 128, 61, 0.10) 0%, transparent 50%);
+        radial-gradient(circle at 10% 0%, rgba(34, 197, 94, 0.16) 0%, transparent 44%),
+        radial-gradient(circle at 90% 6%, rgba(16, 185, 129, 0.14) 0%, transparent 42%),
+        radial-gradient(circle at 50% 100%, rgba(20, 83, 45, 0.22) 0%, transparent 50%);
     }
-    /* Textura diagonal metálica sutil para el banner superior */
-    .doom-armor-stripes {
+    /* Textura diagonal metálica sutil estilo armadura */
+    .armor-stripes {
       background-image: repeating-linear-gradient(
-        -30deg,
-        rgba(74, 222, 128, 0.055) 0px,
-        rgba(74, 222, 128, 0.055) 8px,
-        transparent 8px,
+        -28deg,
+        rgba(74, 222, 128, 0.045) 0px,
+        rgba(74, 222, 128, 0.045) 9px,
+        transparent 9px,
         transparent 22px
       );
     }
-    /* Halo verde místico alrededor de la portada del álbum */
+    /* Sombra sutil verde Doom para la portada */
     .doom-cover-glow {
-      box-shadow: 0 0 28px rgba(34, 197, 94, 0.24), inset 0 0 0 1px rgba(74, 222, 128, 0.35);
+      box-shadow: 0 18px 42px -12px rgba(0, 0, 0, 0.85), 0 0 28px rgba(34, 197, 94, 0.22);
     }
   </style>
 </head>
-<body class="doom-bg text-emerald-50 font-sans antialiased selection:bg-doom-400 selection:text-black pb-40">
+<body class="doom-bg text-emerald-50 font-sans antialiased selection:bg-emerald-400 selection:text-black pb-40">
 
-  <!-- Línea de energía verde Doom superior -->
+  <!-- Cinta energética superior temática Verde Doom -->
   <div class="h-1.5 w-full doom-ribbon"></div>
 
   <!-- ==================== 1. BANNER SUPERIOR DE OFERTA CON CONTADOR EN VIVO ==================== -->
-  <div id="offer-banner" class="relative overflow-hidden bg-gradient-to-r from-[#031F14] via-[#0B4F30] to-[#052919] border-b-2 border-emerald-400/75 text-white shadow-lg shadow-emerald-950/70">
-    <div class="absolute inset-0 doom-armor-stripes pointer-events-none"></div>
+  <div id="offer-banner" class="relative overflow-hidden bg-gradient-to-r from-[#052E16] via-[#0F5132] to-[#042415] border-b-2 border-emerald-400/75 text-white shadow-lg shadow-black/60">
+    <div class="absolute inset-0 armor-stripes pointer-events-none"></div>
     <div class="relative max-w-7xl mx-auto px-3 sm:px-4 py-3 flex flex-col md:flex-row md:items-center md:justify-between gap-2.5 sm:gap-4">
-      <!-- Bloque izquierdo: Oferta y fecha límite -->
+      <!-- Bloque izquierdo: Etiqueta de oferta y vigencia -->
       <div class="flex items-start sm:items-center gap-3 min-w-0">
-        <span class="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-gradient-to-br from-emerald-300 via-emerald-400 to-green-600 text-black shrink-0 shadow-md shadow-emerald-500/30 border border-emerald-200/60">
+        <span class="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-gradient-to-br from-emerald-300 via-emerald-400 to-green-600 text-black shrink-0 shadow-md shadow-black/40 border border-emerald-200/70">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.6" viewBox="0 0 24 24" aria-hidden="true">
             <path stroke-linecap="round" stroke-linejoin="round" d="M7 7h.01M7 3h5c.512 0 1.024.195 1.414.586l7 7a2 2 0 010 2.828l-7 7a2 2 0 01-2.828 0l-7-7A1.994 1.994 0 013 12V7a4 4 0 014-4z" />
           </svg>
@@ -101,7 +98,7 @@
             <span class="px-1.5 py-0.5 rounded bg-black/80 text-emerald-300 border border-emerald-400/60 text-[10px] font-black tracking-wider uppercase">
               DOOMSDAY · PANINI
             </span>
-            <p id="offer-title" class="text-sm sm:text-base font-black tracking-tight text-white drop-shadow-xs leading-snug">
+            <p id="offer-title" class="text-sm sm:text-base font-black tracking-tight text-white drop-shadow-sm leading-snug">
               OFERTA "DESCUENTO 20%"
             </p>
           </div>
@@ -111,29 +108,29 @@
         </div>
       </div>
 
-      <!-- Bloque derecho: Contador regresivo en vivo -->
+      <!-- Bloque derecho: Contador regresivo -->
       <div class="flex flex-col sm:flex-row sm:items-center gap-1.5 sm:gap-3 shrink-0">
         <span id="offer-countdown-label" class="text-[11px] sm:text-xs font-extrabold text-emerald-200 leading-tight">
           ⚡ Falta este tiempo para caducar la oferta:
         </span>
 
         <div id="offer-countdown-wrap" class="flex items-center gap-1.5" aria-live="polite">
-          <div class="min-w-[46px] px-2 py-1.5 rounded-xl bg-black/65 border border-emerald-400/60 text-center shadow-inner">
+          <div class="min-w-[46px] px-2 py-1.5 rounded-xl bg-black/60 border border-emerald-400/50 text-center shadow-inner">
             <span id="cd-days" class="block text-sm sm:text-base font-black leading-none tabular-nums text-white">00</span>
             <span class="block text-[9px] uppercase tracking-wider text-emerald-300 mt-0.5 font-bold">Días</span>
           </div>
           <span class="text-emerald-300 font-black text-xs">:</span>
-          <div class="min-w-[46px] px-2 py-1.5 rounded-xl bg-black/65 border border-emerald-400/60 text-center shadow-inner">
+          <div class="min-w-[46px] px-2 py-1.5 rounded-xl bg-black/60 border border-emerald-400/50 text-center shadow-inner">
             <span id="cd-hours" class="block text-sm sm:text-base font-black leading-none tabular-nums text-white">00</span>
             <span class="block text-[9px] uppercase tracking-wider text-emerald-300 mt-0.5 font-bold">Horas</span>
           </div>
           <span class="text-emerald-300 font-black text-xs">:</span>
-          <div class="min-w-[46px] px-2 py-1.5 rounded-xl bg-black/65 border border-emerald-400/60 text-center shadow-inner">
+          <div class="min-w-[46px] px-2 py-1.5 rounded-xl bg-black/60 border border-emerald-400/50 text-center shadow-inner">
             <span id="cd-minutes" class="block text-sm sm:text-base font-black leading-none tabular-nums text-white">00</span>
             <span class="block text-[9px] uppercase tracking-wider text-emerald-300 mt-0.5 font-bold">Min</span>
           </div>
           <span class="text-emerald-300 font-black text-xs">:</span>
-          <div class="min-w-[46px] px-2 py-1.5 rounded-xl bg-emerald-400 border border-emerald-200 text-center shadow-sm shadow-emerald-400/30">
+          <div class="min-w-[46px] px-2 py-1.5 rounded-xl bg-emerald-400 border border-emerald-200 text-center shadow-sm">
             <span id="cd-seconds" class="block text-sm sm:text-base font-black leading-none tabular-nums text-black">00</span>
             <span class="block text-[9px] uppercase tracking-wider text-emerald-950 mt-0.5 font-black">Seg</span>
           </div>
@@ -146,16 +143,16 @@
     </div>
   </div>
 
-  <!-- ==================== 2. ENCABEZADO Y BARRA DE ACCESOS RÁPIDOS STICKY ==================== -->
-  <header class="bg-doom-950/92 backdrop-blur-md border-b border-emerald-500/30 sticky top-0 z-30 shadow-lg shadow-black/60">
+  <!-- ==================== 2. ENCABEZADO STICKY Y BARRA DE ACCESOS RÁPIDOS ==================== -->
+  <header class="bg-black/95 backdrop-blur-md border-b border-emerald-500/30 sticky top-0 z-30 shadow-lg shadow-black/60">
     <div class="max-w-7xl mx-auto px-3 sm:px-4 py-2.5 space-y-2">
       <!-- Fila 1: Título, estado de stock y botón actualizar -->
       <div class="flex items-center justify-between gap-2">
         <div class="flex items-center gap-2.5 min-w-0">
-          <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-gradient-to-br from-emerald-400 via-green-600 to-emerald-950 text-black flex items-center justify-center shrink-0 shadow-md shadow-emerald-500/25 border border-emerald-300/60">
-            <!-- Escudo / Máscara estilizada metálica Doom -->
-            <svg class="w-6 h-6 text-white drop-shadow" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M12 2L4 5v6.09c0 5.05 3.41 9.76 8 10.91 4.59-1.15 8-5.86 8-10.91V5l-8-3zm0 2.18l6 2.25v4.66c0 4.02-2.64 7.77-6 8.83-3.36-1.06-6-4.81-6-8.83V6.43l6-2.25zM8.5 10.5l2.5 1-2.5 1v-2zm7 0v2l-2.5-1 2.5-1zm-5.5 4h4v1.5h-4V14.5z" />
+          <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-gradient-to-br from-emerald-400 via-green-600 to-zinc-800 text-black flex items-center justify-center shrink-0 shadow-md shadow-emerald-500/20 border border-emerald-300/60">
+            <!-- Ícono SVG estilo máscara/escudo metálico Doom -->
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2L4 5.5v6.2c0 5.05 3.41 9.76 8 11.3 4.59-1.54 8-6.25 8-11.3V5.5L12 2zm0 2.2l6 2.6v4.9c0 3.92-2.56 7.64-6 9.03-3.44-1.39-6-5.11-6-9.03V6.8l6-2.6zM8.5 9.5L11 11l-2.5 1V9.5zm7 0V12L13 11l2.5-1.5zM9 14.5h6v1.8H9v-1.8z" />
             </svg>
           </div>
           <div class="min-w-0">
@@ -173,7 +170,7 @@
               <span class="text-zinc-600">·</span>
               <span id="stock-out-text" class="font-medium text-zinc-400">0 agotadas</span>
               <span class="text-zinc-600">·</span>
-              <span class="font-semibold text-armor-300">192 Figuras + 19 P + 50 Cards</span>
+              <span class="font-semibold text-armor-300">173 Figuras + 19 P + 50 Cards</span>
               <span id="last-updated-label" class="hidden sm:inline text-emerald-400/75"></span>
             </div>
           </div>
@@ -183,7 +180,7 @@
           id="reload-stock-btn"
           type="button"
           title="Actualizar stock desde Google Sheets"
-          class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-gradient-to-r from-emerald-400 to-green-500 hover:from-emerald-300 hover:to-emerald-400 active:scale-95 text-black text-xs font-black transition-all shrink-0 shadow-md shadow-emerald-500/25"
+          class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-gradient-to-r from-emerald-400 to-green-500 hover:from-emerald-300 hover:to-emerald-400 active:scale-95 text-black text-xs font-black transition-all shrink-0 shadow-md shadow-emerald-500/20"
         >
           <svg id="reload-icon" class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.6" viewBox="0 0 24 24" aria-hidden="true">
             <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
@@ -193,7 +190,7 @@
         </button>
       </div>
 
-      <!-- Fila 2: Accesos rápidos de salto suave (Figuras 1–192, P01–P19 y Cards C1–C50) -->
+      <!-- Fila 2: Accesos rápidos de salto suave (Figuras 1–173, P01–P19 y Cards C1–C50) -->
       <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pt-1.5 border-t border-emerald-950/90">
         <span class="text-[10px] font-black uppercase tracking-wider text-emerald-400 shrink-0 mr-0.5">⚡ Ir a:</span>
         <div id="jump-bar" class="flex items-center gap-1.5 shrink-0">
@@ -204,104 +201,9 @@
   </header>
 
   <!-- ==================== 3. CONTENIDO PRINCIPAL ==================== -->
-  <main class="max-w-7xl mx-auto px-2.5 sm:px-4 pt-3.5 space-y-3.5">
+  <main class="max-w-7xl mx-auto px-2.5 sm:px-4 pt-3 space-y-3">
 
-    <!-- ==================== PORTADA SUPERIOR DEL ÁLBUM (DESDE CARPETA imgdoom/) ==================== -->
-    <section aria-label="Portada del álbum DOOMSDAY Panini" class="relative overflow-hidden rounded-2xl bg-gradient-to-br from-doom-900 via-[#082115] to-black border border-emerald-500/35 shadow-2xl shadow-black/70">
-      <!-- Resplandor verde de fondo -->
-      <div class="absolute -right-12 -top-12 w-56 h-56 rounded-full bg-emerald-500/15 blur-3xl pointer-events-none"></div>
-      <div class="absolute -left-10 -bottom-10 w-48 h-48 rounded-full bg-green-400/10 blur-3xl pointer-events-none"></div>
-
-      <div class="relative p-3.5 sm:p-5 flex flex-col sm:flex-row items-center gap-4 sm:gap-6">
-        <!-- Recuadro de la foto del álbum (lee imgdoom/portada.jpg con respaldo .jpeg/.png/.webp) -->
-        <button
-          id="album-cover-btn"
-          type="button"
-          title="Ver portada en grande"
-          class="group relative w-36 sm:w-44 aspect-[3/4] rounded-2xl overflow-hidden bg-gradient-to-b from-doom-800 via-doom-900 to-black doom-cover-glow shrink-0 flex items-center justify-center transition-transform hover:scale-[1.03] active:scale-[0.99]"
-        >
-          <!-- Arte de respaldo si aún no se ha colocado la foto en imgdoom/ -->
-          <div id="album-cover-fallback" class="absolute inset-0 flex flex-col items-center justify-center p-3 text-center">
-            <div class="w-14 h-14 rounded-2xl bg-emerald-500/15 border border-emerald-400/45 flex items-center justify-center mb-2.5 shadow-inner">
-              <svg class="w-8 h-8 text-emerald-300" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M12 2L4 5v6.09c0 5.05 3.41 9.76 8 10.91 4.59-1.15 8-5.86 8-10.91V5l-8-3zm0 2.18l6 2.25v4.66c0 4.02-2.64 7.77-6 8.83-3.36-1.06-6-4.81-6-8.83V6.43l6-2.25z" />
-              </svg>
-            </div>
-            <span class="text-xs font-black tracking-widest text-emerald-300 uppercase">DOOMSDAY</span>
-            <span class="text-[10px] font-bold text-armor-300 mt-0.5">PANINI</span>
-            <span class="mt-2 px-2 py-0.5 rounded bg-black/75 border border-emerald-500/35 text-[9px] font-mono text-emerald-200/80">
-              imgdoom/portada.jpg
-            </span>
-          </div>
-
-          <!-- Imagen real desde la carpeta imgdoom/ -->
-          <img
-            id="album-cover-img"
-            src=""
-            alt="Portada del Álbum DOOMSDAY Panini"
-            class="relative z-10 w-full h-full object-cover hidden"
-          />
-
-          <!-- Etiqueta flotante de zoom al pasar el mouse -->
-          <span class="absolute bottom-2 right-2 z-20 px-2 py-0.5 rounded-lg bg-black/80 border border-emerald-400/40 text-[10px] font-bold text-emerald-300 opacity-0 group-hover:opacity-100 transition-opacity">
-            Ampliar
-          </span>
-        </button>
-
-        <!-- Información destacada de la colección -->
-        <div class="flex-1 text-center sm:text-left space-y-2.5 min-w-0">
-          <div class="flex flex-wrap items-center justify-center sm:justify-start gap-2">
-            <span class="px-2.5 py-0.5 rounded-full bg-emerald-400 text-black text-[10px] font-black tracking-wider uppercase shadow-sm">
-              PANINI OFICIAL
-            </span>
-            <span class="px-2.5 py-0.5 rounded-full bg-black/65 border border-emerald-400/40 text-emerald-300 text-[10px] font-extrabold uppercase">
-              261 ÍTEMS EN TOTAL
-            </span>
-            <span class="px-2.5 py-0.5 rounded-full bg-amber-400/15 border border-amber-400/45 text-amber-300 text-[10px] font-extrabold uppercase">
-              ★ Normales + P01–P19 + Especiales + Cards
-            </span>
-            <span class="px-2.5 py-0.5 rounded-full bg-amber-400/15 border border-amber-400/45 text-amber-300 text-[10px] font-extrabold uppercase">
-              ★ Normales + Especiales + Cards
-            </span>
-          </div>
-
-          <h2 id="hero-album-heading" class="text-2xl sm:text-3xl font-black tracking-tight text-white leading-tight">
-            DOOMSDAY <span class="text-emerald-400">— PANINI</span>
-          </h2>
-
-          <p class="text-xs sm:text-sm text-emerald-100/80 max-w-2xl leading-relaxed">
-            Completa tu colección con nuestras figuritas sueltas y cards oficiales. Selecciona los números que te faltan en la lista inferior o pega tu lista completa para marcar disponibles al instante.
-          </p>
-
-          <!-- Tarjetitas de resumen rápido + accesos directos -->
-          <div class="flex flex-wrap items-center justify-center sm:justify-start gap-2 pt-1">
-            <button
-              id="hero-jump-figuras"
-              type="button"
-              class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-emerald-500/15 hover:bg-emerald-400 hover:text-black border border-emerald-400/45 text-emerald-200 text-xs font-extrabold transition-all"
-            >
-              <span>🟩 192 Figuras (1–192)</span>
-            </button>
-            <button
-              id="hero-jump-p"
-              type="button"
-              class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-lime-500/15 hover:bg-lime-300 hover:text-black border border-lime-400/50 text-lime-200 text-xs font-extrabold transition-all"
-            >
-              <span>⚡ 19 Figuras P (P01–P19)</span>
-            </button>
-            <button
-              id="hero-jump-cards"
-              type="button"
-              class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-teal-500/15 hover:bg-teal-300 hover:text-black border border-teal-400/45 text-teal-200 text-xs font-extrabold transition-all"
-            >
-              <span>🃏 50 Cards (C1–C50)</span>
-            </button>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Indicador de carga -->
+    <!-- Indicador de carga de CSV en vivo -->
     <div id="loading-banner" class="hidden rounded-2xl bg-doom-900 border border-emerald-400/45 text-emerald-300 px-4 py-3 flex items-center justify-center gap-2.5 text-sm font-bold shadow-md">
       <svg class="w-4 h-4 animate-spin text-emerald-300" fill="none" viewBox="0 0 24 24" aria-hidden="true">
         <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
@@ -310,15 +212,15 @@
       <span>Cargando stock en vivo desde Google Sheets...</span>
     </div>
 
-    <!-- Banner de error si falla el enlace CSV -->
-    <div id="error-banner" class="hidden rounded-2xl bg-rose-950/80 border border-rose-500/50 p-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+    <!-- Banner de error si falla la lectura del CSV -->
+    <div id="error-banner" class="hidden rounded-2xl bg-rose-950/85 border border-rose-500/50 p-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
       <div class="flex items-start gap-2.5 text-rose-100">
         <svg class="w-5 h-5 text-rose-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
           <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
         </svg>
         <div class="text-xs sm:text-sm">
-          <p class="font-bold text-amber-300">No se pudo conectar con Google Sheets CSV</p>
-          <p id="error-detail" class="text-rose-200 mt-0.5">Se muestra la lista base para que el catálogo siga funcionando.</p>
+          <p class="font-bold text-amber-300">No se pudo cargar tu Google Sheets CSV</p>
+          <p id="error-detail" class="text-rose-200 mt-0.5">Se mantiene el catálogo local para que puedas seguir seleccionando tus faltantes.</p>
         </div>
       </div>
       <button
@@ -330,9 +232,134 @@
       </button>
     </div>
 
-    <!-- Barra de herramientas: Buscador/Pegado rápido + Filtros + Leyenda -->
-    <section class="bg-doom-900/95 rounded-2xl border border-emerald-900/90 border-t-2 border-t-emerald-400/80 p-3 sm:p-4 shadow-xl space-y-2.5">
-      <!-- Buscador / pegado rápido -->
+    <!-- ==================== PRESENTACIÓN SUPERIOR CON FOTO DEL ÁLBUM (carpeta imgdoom/) ==================== -->
+    <section class="relative overflow-hidden rounded-2xl bg-gradient-to-br from-doom-900 via-[#072115] to-black border border-emerald-500/35 shadow-2xl p-4 sm:p-5">
+      <div class="absolute inset-0 armor-stripes pointer-events-none"></div>
+      <div class="absolute -right-12 -top-12 w-56 h-56 rounded-full bg-emerald-500/15 blur-3xl pointer-events-none"></div>
+
+      <div class="relative flex flex-col sm:flex-row items-center gap-4 sm:gap-6">
+        <!-- Marco de portada vertical 3:4 (lee imgdoom/portada.jpg y permite previsualizar foto local) -->
+        <div class="flex flex-col items-center gap-2 shrink-0">
+          <button
+            id="cover-card-btn"
+            type="button"
+            title="Haz clic para ampliar la portada del álbum"
+            class="group relative w-36 sm:w-44 aspect-[3/4] rounded-2xl overflow-hidden border-2 border-emerald-400/60 bg-gradient-to-br from-[#062E18] via-doom-900 to-zinc-900 doom-cover-glow transition-transform hover:scale-[1.03] active:scale-[0.98]"
+          >
+            <!-- Arte de respaldo SVG temático Doom si aún no se sube la foto a imgdoom/ -->
+            <div id="album-cover-fallback" class="absolute inset-0 flex flex-col items-center justify-center p-3 text-center">
+              <div class="w-16 h-16 rounded-2xl bg-emerald-400/15 border border-emerald-400/50 flex items-center justify-center text-emerald-300 mb-2 shadow-inner">
+                <svg class="w-10 h-10" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2L4 5.5v6.2c0 5.05 3.41 9.76 8 11.3 4.59-1.54 8-6.25 8-11.3V5.5L12 2zm0 2.2l6 2.6v4.9c0 3.92-2.56 7.64-6 9.03-3.44-1.39-6-5.11-6-9.03V6.8l6-2.6zM8.5 9.5L11 11l-2.5 1V9.5zm7 0V12L13 11l2.5-1.5zM9 14.5h6v1.8H9v-1.8z" />
+                </svg>
+              </div>
+              <span class="text-xs font-black tracking-widest text-emerald-300 uppercase leading-tight">DOOMSDAY</span>
+              <span class="text-[10px] font-bold text-armor-300 uppercase mt-0.5">PANINI</span>
+              <span class="mt-2 px-2 py-0.5 rounded bg-black/75 border border-emerald-500/40 text-[9px] font-semibold text-emerald-200 leading-tight">
+                imgdoom/portada.jpg
+              </span>
+            </div>
+
+            <!-- Imagen real cargada desde carpeta imgdoom/ o vista previa local -->
+            <img
+              id="album-cover-img"
+              src=""
+              alt="Portada del álbum DOOMSDAY Panini"
+              class="hidden absolute inset-0 w-full h-full object-cover"
+            />
+
+            <!-- Insignia inferior para ampliar -->
+            <span class="absolute bottom-2 inset-x-2 py-1 px-2 rounded-lg bg-black/75 backdrop-blur-sm border border-emerald-400/35 text-[10px] font-bold text-emerald-200 opacity-95 group-hover:opacity-100 group-hover:bg-emerald-400 group-hover:text-black transition-all flex items-center justify-center gap-1">
+              <svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M11 8v6m-3-3h6m5-1a7 7 0 11-14 0 7 7 0 0114 0z" />
+              </svg>
+              <span>Ampliar portada</span>
+            </span>
+          </button>
+
+          <!-- Opción para subir/previsualizar la foto del álbum directamente desde el navegador -->
+          <div class="flex items-center gap-1.5 w-36 sm:w-44 justify-center">
+            <label
+              for="cover-upload-input"
+              class="flex-1 inline-flex items-center justify-center gap-1 px-2.5 py-1.5 rounded-lg bg-doom-850 hover:bg-emerald-400 hover:text-black border border-emerald-500/40 text-emerald-200 text-[10px] font-bold cursor-pointer transition-colors"
+              title="Seleccionar una imagen local para previsualizar como portada"
+            >
+              <svg class="w-3 h-3 shrink-0" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12" />
+              </svg>
+              <span>Subir foto</span>
+            </label>
+            <input id="cover-upload-input" type="file" accept="image/*" class="hidden" />
+            <button
+              id="cover-reset-btn"
+              type="button"
+              title="Restaurar portada desde imgdoom/"
+              class="hidden px-2 py-1.5 rounded-lg bg-zinc-800 hover:bg-rose-700 border border-zinc-600 text-zinc-200 text-[10px] font-bold transition-colors"
+            >
+              ↺
+            </button>
+          </div>
+          <span id="cover-status-pill" class="text-[10px] font-mono text-emerald-300/80 text-center max-w-[176px] truncate">
+            imgdoom/portada.jpg
+          </span>
+        </div>
+
+        <!-- Información destacada del álbum y accesos directos -->
+        <div class="flex-1 text-center sm:text-left space-y-3 min-w-0">
+          <div class="flex flex-wrap items-center justify-center sm:justify-start gap-1.5">
+            <span class="px-2.5 py-0.5 rounded-full bg-emerald-400 text-black text-[10px] font-black tracking-wider uppercase shadow-sm">
+              PANINI OFICIAL
+            </span>
+            <span class="px-2.5 py-0.5 rounded-full bg-black/65 border border-emerald-400/40 text-emerald-300 text-[10px] font-extrabold uppercase">
+              242 ÍTEMS EN TOTAL
+            </span>
+            <span class="px-2.5 py-0.5 rounded-full bg-amber-400/15 border border-amber-400/45 text-amber-300 text-[10px] font-extrabold uppercase">
+              ★ Normales + P01–P19 + Especiales + Cards
+            </span>
+          </div>
+
+          <h2 id="hero-album-heading" class="text-2xl sm:text-3xl font-black tracking-tight text-white leading-tight">
+            Colección <span class="text-emerald-400">DOOMSDAY</span> — Panini
+          </h2>
+
+          <p class="text-xs sm:text-sm text-armor-200/90 leading-relaxed max-w-2xl">
+            Selecciona las figuritas y cards que te faltan para completar tu álbum:
+            <strong class="text-emerald-300">173 figuras numéricas (1–173)</strong> en bloques de 50,
+            <strong class="text-lime-300">19 figuras P (P01–P19)</strong> y
+            <strong class="text-teal-300">50 cards (C1–C50)</strong>.
+            Para dejar la portada fija al publicar tu web, guarda tu imagen en <code class="px-1.5 py-0.5 rounded bg-black/70 border border-emerald-800 text-emerald-300 text-[11px]">imgdoom/portada.jpg</code> (600 × 800 px recomendado).
+          </p>
+
+          <div class="flex flex-wrap items-center justify-center sm:justify-start gap-2 pt-1">
+            <button
+              id="hero-jump-figuras"
+              type="button"
+              class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-emerald-500/15 hover:bg-emerald-400 hover:text-black border border-emerald-400/45 text-emerald-200 text-xs font-extrabold transition-all"
+            >
+              <span>🟩 173 Figuras (1–173)</span>
+            </button>
+            <button
+              id="hero-jump-p"
+              type="button"
+              class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-lime-500/15 hover:bg-lime-400 hover:text-black border border-lime-400/45 text-lime-200 text-xs font-extrabold transition-all"
+            >
+              <span>⚡ 19 Figuras P (P01–P19)</span>
+            </button>
+            <button
+              id="hero-jump-cards"
+              type="button"
+              class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-teal-500/15 hover:bg-teal-400 hover:text-black border border-teal-400/45 text-teal-200 text-xs font-extrabold transition-all"
+            >
+              <span>🃏 50 Cards (C1–C50)</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== BARRA DE HERRAMIENTAS: BUSCADOR, FILTROS Y LEYENDA ==================== -->
+    <section class="bg-doom-900/95 rounded-2xl border border-emerald-900/80 border-t-2 border-t-emerald-400/75 p-3 sm:p-4 shadow-xl space-y-2.5">
+      <!-- Buscador / Pegado rápido de faltantes -->
       <div class="flex flex-col sm:flex-row gap-2">
         <div class="relative flex-1">
           <span class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-emerald-400/80">
@@ -343,7 +370,7 @@
           <input
             id="search-paste-input"
             type="text"
-            placeholder="Buscar código o pegar lista de faltantes: 1, 50, 192, P01, P19, C1, C50..."
+            placeholder="Buscar código o pegar lista de faltantes: 1, 50, 173, P01, P19, C1, C50..."
             class="w-full pl-9 pr-9 py-2.5 rounded-xl border border-emerald-900 bg-black/80 focus:bg-black focus:border-emerald-400 focus:ring-2 focus:ring-emerald-400/25 outline-none text-sm text-emerald-100 placeholder:text-zinc-500 transition-all"
           />
           <button
@@ -361,7 +388,7 @@
         <button
           id="mark-list-btn"
           type="button"
-          class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl bg-gradient-to-r from-emerald-400 to-green-500 hover:from-emerald-300 hover:to-emerald-400 active:scale-[0.99] text-black font-black text-xs sm:text-sm shadow-md shadow-emerald-500/25 transition-all shrink-0"
+          class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl bg-gradient-to-r from-emerald-400 to-green-500 hover:from-emerald-300 hover:to-emerald-400 active:scale-[0.99] text-black font-black text-xs sm:text-sm shadow-md shadow-emerald-500/20 transition-all shrink-0"
         >
           <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.8" viewBox="0 0 24 24" aria-hidden="true">
             <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
@@ -370,13 +397,13 @@
         </button>
       </div>
 
-      <!-- Aviso de resultado de pegado rápido -->
+      <!-- Aviso con el resultado del pegado rápido -->
       <div id="paste-feedback" class="hidden rounded-xl bg-black/85 border border-emerald-900 p-2.5 text-xs space-y-1 relative">
         <button
           id="close-feedback-btn"
           type="button"
           aria-label="Cerrar aviso"
-          class="absolute top-2 right-2 p-1 rounded-lg text-zinc-400 hover:text-emerald-300 hover:bg-doom-800"
+          class="absolute top-2 right-2 p-1 rounded-lg text-zinc-400 hover:text-emerald-300 hover:bg-doom-850"
         >
           <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
@@ -391,7 +418,7 @@
           <!-- Filtros: Todas, Disponibles, Figuras, P01–P19, Cards, Especiales ★, Seleccionadas -->
         </div>
         <span class="text-[11px] text-emerald-300/90 font-bold">
-          ⚡ 10 casillas por fila · Bloques de 50 (1–192, P01–P19 y C1–C50)
+          ⚡ 10 casillas por fila · Bloques de 50 (1–173, P01–P19 y C1–C50)
         </span>
       </div>
 
@@ -399,47 +426,47 @@
       <div class="flex flex-wrap items-center justify-between gap-2 pt-1.5 border-t border-emerald-950 text-[11px] font-semibold text-zinc-300">
         <div class="flex flex-wrap items-center gap-x-3.5 gap-y-1">
           <span class="inline-flex items-center gap-1.5">
-            <span class="w-3.5 h-3.5 rounded bg-doom-850 border border-emerald-500/60 inline-block"></span>
+            <span class="w-3.5 h-3.5 rounded bg-doom-850 border border-emerald-500/50 inline-block"></span>
             <span class="text-emerald-200">Normal</span>
-          </span>
-          <span class="inline-flex items-center gap-1.5">
-            <span class="w-3.5 h-3.5 rounded bg-lime-950 border-2 border-lime-400 inline-block"></span>
-            <span class="text-lime-200">Figura P</span>
           </span>
           <span class="inline-flex items-center gap-1.5">
             <span class="w-3.5 h-3.5 rounded bg-amber-950 border-2 border-amber-400 inline-block"></span>
             <span class="text-amber-300">Especial ★</span>
           </span>
           <span class="inline-flex items-center gap-1.5">
-            <span class="w-3.5 h-3.5 rounded bg-teal-950 border-2 border-teal-400 inline-block"></span>
-            <span class="text-teal-200">Card 🃏</span>
+            <span class="w-3.5 h-3.5 rounded bg-lime-950 border-2 border-lime-400 inline-block"></span>
+            <span class="text-lime-300">P01–P19</span>
           </span>
           <span class="inline-flex items-center gap-1.5">
-            <span class="w-3.5 h-3.5 rounded bg-emerald-400 border border-white inline-block"></span>
+            <span class="w-3.5 h-3.5 rounded bg-teal-950 border-2 border-teal-400 inline-block"></span>
+            <span class="text-teal-300">Card 🃏</span>
+          </span>
+          <span class="inline-flex items-center gap-1.5">
+            <span class="w-3.5 h-3.5 rounded bg-emerald-400 border border-emerald-200 inline-block"></span>
             <span class="text-emerald-300">Seleccionada</span>
           </span>
           <span class="inline-flex items-center gap-1.5">
-            <span class="w-3.5 h-3.5 rounded bg-black border border-zinc-800 inline-block opacity-70"></span>
+            <span class="w-3.5 h-3.5 rounded bg-zinc-950 border border-zinc-800 inline-block opacity-70"></span>
             <span class="text-zinc-500">Agotada</span>
           </span>
         </div>
-        <span class="text-[11px] text-zinc-400 font-medium">
-          Toca cualquier número para agregarlo a tu pedido
+        <span class="text-[11px] text-armor-400 font-medium">
+          Toca cualquier número o código para sumarlo a tu pedido
         </span>
       </div>
     </section>
 
-    <!-- ==================== LISTA CONTINUA DEL ÁLBUM (192 FIGURAS + 19 P + 50 CARDS) ==================== -->
+    <!-- ==================== LISTA CONTINUA DEL ÁLBUM (173 FIGURAS + 19 P + 50 CARDS) ==================== -->
     <section aria-label="Lista completa de DOOMSDAY Panini">
       <div class="bg-doom-900 rounded-2xl border border-emerald-900/80 shadow-2xl overflow-hidden">
         <div id="rows-container" class="divide-y divide-emerald-950/90">
-          <!-- Bloques de Figuras (1–192), Figuras P (P01–P19) y Cards (C1–C50) generados dinámicamente -->
+          <!-- Bloques de Figuras (1–173), Figuras P (P01–P19) y Cards (C1–C50) generados dinámicamente -->
         </div>
       </div>
 
-      <!-- Estado vacío cuando un filtro o búsqueda no devuelve resultados -->
+      <!-- Estado vacío si el filtro o búsqueda no arroja coincidencias -->
       <div id="empty-state" class="hidden mt-3 bg-doom-900 rounded-2xl border border-emerald-900 p-8 text-center shadow-lg">
-        <div class="w-11 h-11 rounded-2xl bg-emerald-500/15 text-emerald-300 border border-emerald-400/35 flex items-center justify-center mx-auto mb-2.5">
+        <div class="w-11 h-11 rounded-2xl bg-emerald-400/15 text-emerald-300 border border-emerald-400/35 flex items-center justify-center mx-auto mb-2.5">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z" />
           </svg>
@@ -466,10 +493,10 @@
         <button
           id="open-detail-btn"
           type="button"
-          class="flex items-center gap-2.5 sm:gap-3 text-left rounded-xl p-1.5 -ml-1.5 hover:bg-emerald-500/10 transition-colors min-w-0"
+          class="flex items-center gap-2.5 sm:gap-3 text-left rounded-xl p-1.5 -ml-1.5 hover:bg-white/5 transition-colors min-w-0"
           title="Ver detalle de tu pedido"
         >
-          <div class="relative w-11 h-11 rounded-xl bg-doom-850 border border-emerald-400/55 text-emerald-300 flex items-center justify-center shrink-0 shadow-sm">
+          <div class="relative w-11 h-11 rounded-xl bg-doom-850 border border-emerald-400/50 text-emerald-300 flex items-center justify-center shrink-0 shadow-sm">
             <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
             </svg>
@@ -509,7 +536,7 @@
           <button
             id="whatsapp-btn"
             type="button"
-            class="inline-flex items-center justify-center gap-2 px-4 sm:px-5 py-2.5 sm:py-3 rounded-xl bg-gradient-to-r from-emerald-400 to-green-500 hover:from-emerald-300 hover:to-emerald-400 active:scale-95 text-black font-black text-xs sm:text-sm shadow-lg shadow-emerald-500/30 transition-all"
+            class="inline-flex items-center justify-center gap-2 px-4 sm:px-5 py-2.5 sm:py-3 rounded-xl bg-gradient-to-r from-emerald-400 to-green-500 hover:from-emerald-300 hover:to-emerald-400 active:scale-95 text-black font-black text-xs sm:text-sm shadow-lg shadow-emerald-500/25 transition-all"
           >
             <svg class="w-5 h-5 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
               <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.391c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.828 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.172.109-1.891-.125-.438-.141-1-.328-1.719-.641-3.016-1.313-4.984-4.359-5.141-4.563-.141-.203-1.219-1.625-1.219-3.109s.766-2.203 1.047-2.5c.281-.297.609-.375.813-.375.203 0 .406.016.578.016.188 0 .438-.078.688.516.25.609.859 2.094.938 2.25.078.156.125.344.031.547-.094.203-.156.328-.313.5-.156.172-.313.391-.453.516-.156.141-.313.297-.141.594.172.297.766 1.266 1.656 2.063 1.141 1.016 2.109 1.328 2.406 1.484.297.156.469.125.641-.078.172-.203.75-.875.953-1.172.203-.297.406-.25.672-.156.266.094 1.719.813 2.016.953.297.156.5.219.578.344.078.125.078.734-.172 1.438z" />
@@ -523,7 +550,7 @@
   </footer>
 
   <!-- ==================== 5. MODAL DE DETALLE DEL PEDIDO ==================== -->
-  <div id="detail-modal" class="hidden fixed inset-0 z-50 flex items-end sm:items-center justify-center p-0 sm:p-4 bg-black/85 backdrop-blur-xs">
+  <div id="detail-modal" class="hidden fixed inset-0 z-50 flex items-end sm:items-center justify-center p-0 sm:p-4 bg-black/85 backdrop-blur-sm">
     <div class="bg-doom-900 w-full sm:max-w-lg rounded-t-3xl sm:rounded-2xl shadow-2xl max-h-[86vh] flex flex-col overflow-hidden border border-emerald-400/40">
       <div class="h-1.5 w-full doom-ribbon shrink-0"></div>
       <div class="px-5 py-4 bg-black text-white flex items-center justify-between border-b border-emerald-950">
@@ -584,7 +611,7 @@
   </div>
 
   <!-- ==================== 6. MODAL DE CONFIRMACIÓN PARA LIMPIAR ==================== -->
-  <div id="confirm-clear-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80 backdrop-blur-xs">
+  <div id="confirm-clear-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80 backdrop-blur-sm">
     <div class="bg-doom-900 border border-emerald-400/40 w-full max-w-sm rounded-2xl shadow-2xl p-5 space-y-4">
       <div class="flex items-start gap-3">
         <div class="w-10 h-10 rounded-xl bg-emerald-400/15 border border-emerald-400/40 text-emerald-300 flex items-center justify-center shrink-0">
@@ -618,18 +645,23 @@
 
   <!-- ==================== 7. MODAL LIGHTBOX PARA AMPLIAR LA PORTADA ==================== -->
   <div id="cover-lightbox-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/90 backdrop-blur-sm">
-    <div class="relative max-w-md w-full bg-doom-900 border border-emerald-400/50 rounded-2xl overflow-hidden shadow-2xl">
+    <div class="relative max-w-md w-full bg-doom-900 border border-emerald-400/50 rounded-2xl p-3 shadow-2xl space-y-2.5">
       <button
         id="close-lightbox-btn"
         type="button"
-        aria-label="Cerrar imagen"
-        class="absolute top-3 right-3 z-20 w-9 h-9 rounded-full bg-black/75 hover:bg-emerald-400 hover:text-black border border-emerald-400/50 text-white flex items-center justify-center transition-colors"
+        aria-label="Cerrar vista ampliada"
+        class="absolute -top-3 -right-3 w-9 h-9 rounded-full bg-black border border-emerald-400/60 text-emerald-300 hover:bg-emerald-400 hover:text-black flex items-center justify-center shadow-lg transition-colors"
       >
-        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.6" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
         </svg>
       </button>
-      <img id="lightbox-img" src="" alt="Portada ampliada DOOMSDAY Panini" class="w-full h-auto max-h-[82vh] object-contain bg-black" />
+      <div class="aspect-[3/4] w-full rounded-xl overflow-hidden bg-black flex items-center justify-center border border-emerald-950">
+        <img id="lightbox-cover-img" src="" alt="Portada ampliada DOOMSDAY Panini" class="w-full h-full object-contain" />
+      </div>
+      <p id="lightbox-caption" class="text-xs font-bold text-emerald-200 text-center">
+        DOOMSDAY — PANINI · Portada oficial
+      </p>
     </div>
   </div>
 
@@ -645,62 +677,63 @@
        ========================================================================= */
     const CONFIG = {
       nombreAlbum: "DOOMSDAY — PANINI",
-      // Número de WhatsApp con código de país, sin "+" ni espacios
+      // Número de WhatsApp con código de país, sin "+" ni espacios (Perú: "51999330699")
       whatsapp: "51999330699",
       moneda: "S/",
-      // Carpeta y nombre de la foto del álbum (prueba automáticamente .jpg, .jpeg, .png, .webp)
+      // Carpeta y nombre de portada del álbum (detecta automáticamente .jpg, .jpeg, .png, .webp)
       carpetaImagenes: "imgdoom/",
       imagenPortada: "portada.jpg",
-      // Precios por defecto (se usan si una fila en tu Google Sheet no especifica precio)
+      // Precios por defecto (se usan si una fila del Google Sheet no trae precio)
       precioNormal: 1.00,
       precioEspecial: 3.00,
       precioCard: 2.50,
-      // Porcentaje de descuento promocional sobre la suma total (usa 0 para desactivar)
+      // Porcentaje de descuento promocional sobre el subtotal (usa 0 para desactivar)
       descuentoPorcentaje: 20,
-      // Fecha y hora límite de la oferta en formato AAAA-MM-DDTHH:MM:SS
-      ofertaFin: "2026-12-20T23:59:00",
-      // Pega aquí el enlace CSV publicado de tu Google Sheet (Archivo → Compartir → Publicar en la web → CSV)
-      // Columnas esperadas en fila 1: codigo (o N), categoria, tipo, precio, stock
-      sheetCsvUrl: "https://docs.google.com/spreadsheets/d/e/2PACX-1vQHkms__O8gBoVa8hWOqqcsPSkJwWvoQ3XpXlgVAZ9X9e6L3zbCovwogINVTyN46KXHmbYpuJuUHyw3/pub?gid=406229596&single=true&output=csv"
+      // Fecha límite de la oferta (AAAA-MM-DDTHH:MM:SS). Al vencer pasa a 0% automáticamente.
+      ofertaFin: "2027-01-31T23:59:00",
+      // Enlace CSV publicado desde Google Sheets:
+      // Archivo → Compartir → Publicar en la web → Valores separados por comas (.csv)
+      // Columnas esperadas: codigo, categoria, seccion, tipo, precio, stock
+      sheetCsvUrl: ""
     };
 
     /* =========================================================================
-       2. PALETA VERDE DOOM + ACERO METÁLICO POR BLOQUE
+       2. PALETA DE ESTILOS POR BLOQUE (TEMÁTICA VERDE DOOM + ACERO)
        ========================================================================= */
-    const BLOCK_STYLES = {
+    const SECTION_STYLES = {
       FIG_A: {
         badgeBg: "bg-emerald-400 text-black",
-        jumpBtn: "bg-emerald-500/20 hover:bg-emerald-400 hover:text-black text-emerald-300 border-emerald-400/50",
-        rowTint: "bg-emerald-500/[0.045]",
-        stickyTint: "bg-emerald-500/[0.08]",
+        jumpBtn: "bg-emerald-400/15 hover:bg-emerald-400 hover:text-black text-emerald-300 border-emerald-400/50",
+        rowTint: "bg-emerald-500/[0.04]",
+        stickyTint: "bg-emerald-500/[0.07]",
         borderLeft: "border-l-emerald-400"
       },
       FIG_B: {
         badgeBg: "bg-green-500 text-black",
-        jumpBtn: "bg-green-500/20 hover:bg-green-400 hover:text-black text-green-300 border-green-400/50",
+        jumpBtn: "bg-green-500/15 hover:bg-green-400 hover:text-black text-green-300 border-green-400/50",
         rowTint: "bg-green-500/[0.035]",
-        stickyTint: "bg-green-500/[0.07]",
+        stickyTint: "bg-green-500/[0.06]",
         borderLeft: "border-l-green-500"
       },
       FIG_P: {
         badgeBg: "bg-lime-400 text-black",
-        jumpBtn: "bg-lime-400/20 hover:bg-lime-300 hover:text-black text-lime-200 border-lime-400/55",
-        rowTint: "bg-lime-500/[0.045]",
-        stickyTint: "bg-lime-500/[0.085]",
+        jumpBtn: "bg-lime-400/20 hover:bg-lime-400 hover:text-black text-lime-200 border-lime-400/55",
+        rowTint: "bg-lime-400/[0.05]",
+        stickyTint: "bg-lime-400/[0.08]",
         borderLeft: "border-l-lime-400"
       },
       CARDS: {
-        badgeBg: "bg-teal-300 text-black",
-        jumpBtn: "bg-teal-400/25 hover:bg-teal-300 hover:text-black text-teal-200 border-teal-300/60",
-        rowTint: "bg-teal-500/[0.05]",
-        stickyTint: "bg-teal-500/[0.09]",
+        badgeBg: "bg-teal-400 text-black",
+        jumpBtn: "bg-teal-400/20 hover:bg-teal-300 hover:text-black text-teal-200 border-teal-400/50",
+        rowTint: "bg-teal-400/[0.045]",
+        stickyTint: "bg-teal-400/[0.08]",
         borderLeft: "border-l-teal-400"
       }
     };
 
     /* =========================================================================
-       3. ESTRUCTURA EXACTA DE DOOMSDAY — PANINI (261 ÍTEMS TOTAL)
-       - 192 FIGURAS (1 al 192, agrupadas en bloques de 50: 1–50, 51–100, 101–150, 151–192)
+       3. ESTRUCTURA EXACTA DE DOOMSDAY — PANINI (242 ÍTEMS TOTAL)
+       - 173 FIGURAS (1 al 173, agrupadas en bloques de 50: 1–50, 51–100, 101–150, 151–173)
        - 19 FIGURAS P (P01 al P19)
        - 50 CARDS (C1 al C50 en un solo bloque de 50)
        ========================================================================= */
@@ -714,16 +747,16 @@
     }
 
     const SECTIONS_BLUEPRINT = [
-      // ==================== 192 FIGURAS (bloques de 50) ====================
+      // 173 FIGURAS (bloques de 50)
       { id: "FIG-1-50", anchorId: "F1", styleKey: "FIG_A", category: "FIGURAS", badge: "01", title: "Figuras 1–50", subtitle: "N° 1 al 50 (50)", rangeLabel: "1–50", codes: makeRangeCodes("", 1, 50), isLastInGroup: false },
       { id: "FIG-51-100", anchorId: "F2", styleKey: "FIG_B", category: "FIGURAS", badge: "02", title: "Figuras 51–100", subtitle: "N° 51 al 100 (50)", rangeLabel: "51–100", codes: makeRangeCodes("", 51, 100), isLastInGroup: false },
       { id: "FIG-101-150", anchorId: "F3", styleKey: "FIG_A", category: "FIGURAS", badge: "03", title: "Figuras 101–150", subtitle: "N° 101 al 150 (50)", rangeLabel: "101–150", codes: makeRangeCodes("", 101, 150), isLastInGroup: false },
-      { id: "FIG-151-192", anchorId: "F4", styleKey: "FIG_B", category: "FIGURAS", badge: "04", title: "Figuras 151–192", subtitle: "N° 151 al 192 (42)", rangeLabel: "151–192", codes: makeRangeCodes("", 151, 192), isLastInGroup: false },
+      { id: "FIG-151-173", anchorId: "F4", styleKey: "FIG_B", category: "FIGURAS", badge: "04", title: "Figuras 151–173", subtitle: "N° 151 al 173 (23)", rangeLabel: "151–173", codes: makeRangeCodes("", 151, 173), isLastInGroup: false },
 
-      // ==================== 19 FIGURAS P (P01–P19) ====================
+      // 19 FIGURAS P (P01–P19)
       { id: "FIG-P01-P19", anchorId: "P1", styleKey: "FIG_P", category: "FIGURAS", isP: true, badge: "P", title: "Figuras P01–P19", subtitle: "P01 al P19 (19)", rangeLabel: "P01–P19", codes: makeRangeCodes("P", 1, 19, 2), isLastInGroup: true },
 
-      // ==================== 50 CARDS (C1–C50 en 1 bloque) ====================
+      // 50 CARDS (C1–C50 en 1 bloque)
       { id: "CARDS-1-50", anchorId: "C1", styleKey: "CARDS", category: "CARDS", badge: "🃏", title: "Cards C1–C50", subtitle: "C1 al C50 (50 cards)", rangeLabel: "C1–C50", codes: makeRangeCodes("C", 1, 50), isLastInGroup: true }
     ];
 
@@ -731,28 +764,29 @@
       { id: "F1", label: "1–50", styleKey: "FIG_A" },
       { id: "F2", label: "51–100", styleKey: "FIG_B" },
       { id: "F3", label: "101–150", styleKey: "FIG_A" },
-      { id: "F4", label: "151–192", styleKey: "FIG_B" },
+      { id: "F4", label: "151–173", styleKey: "FIG_B" },
       { id: "P1", label: "P01–P19", styleKey: "FIG_P" },
       { id: "C1", label: "🃏 C1–C50", styleKey: "CARDS" }
     ];
 
-    const STORAGE_KEY = "doomsday_panini_catalogo_v1";
+    const STORAGE_KEY = "doomsday_panini_lista_v1";
 
     /* =========================================================================
-       4. ESTADO DE LA APLICACIÓN Y REFERENCIAS AL DOM
+       4. ESTADO GLOBAL Y REFERENCIAS AL DOM
        ========================================================================= */
     const state = {
       rows: [],
       items: [],
       itemMap: new Map(),
       selected: new Set(),
-      filter: "all", // "all" | "available" | "figuras" | "cards" | "special" | "selected"
+      filter: "all", // "all" | "available" | "figuras" | "p_items" | "cards" | "special" | "selected"
       searchRaw: "",
       isLiveStock: false,
       isLoading: false,
       offerExpired: false,
       offerTimerId: null,
-      coverLoadedUrl: ""
+      activeCoverSrc: "",
+      coverLoadToken: 0
     };
 
     const dom = {
@@ -767,16 +801,6 @@
       cdMinutes: document.getElementById("cd-minutes"),
       cdSeconds: document.getElementById("cd-seconds"),
       albumTitle: document.getElementById("album-title"),
-      heroAlbumHeading: document.getElementById("hero-album-heading"),
-      albumCoverBtn: document.getElementById("album-cover-btn"),
-      albumCoverImg: document.getElementById("album-cover-img"),
-      albumCoverFallback: document.getElementById("album-cover-fallback"),
-      coverLightboxModal: document.getElementById("cover-lightbox-modal"),
-      closeLightboxBtn: document.getElementById("close-lightbox-btn"),
-      lightboxImg: document.getElementById("lightbox-img"),
-      heroJumpFiguras: document.getElementById("hero-jump-figuras"),
-      heroJumpP: document.getElementById("hero-jump-p"),
-      heroJumpCards: document.getElementById("hero-jump-cards"),
       stockSourceBadge: document.getElementById("stock-source-badge"),
       stockAvailableText: document.getElementById("stock-available-text"),
       stockOutText: document.getElementById("stock-out-text"),
@@ -788,6 +812,15 @@
       errorBanner: document.getElementById("error-banner"),
       errorDetail: document.getElementById("error-detail"),
       retryLoadBtn: document.getElementById("retry-load-btn"),
+      coverCardBtn: document.getElementById("cover-card-btn"),
+      albumCoverImg: document.getElementById("album-cover-img"),
+      albumCoverFallback: document.getElementById("album-cover-fallback"),
+      coverStatusPill: document.getElementById("cover-status-pill"),
+      coverUploadInput: document.getElementById("cover-upload-input"),
+      coverResetBtn: document.getElementById("cover-reset-btn"),
+      heroJumpFiguras: document.getElementById("hero-jump-figuras"),
+      heroJumpP: document.getElementById("hero-jump-p"),
+      heroJumpCards: document.getElementById("hero-jump-cards"),
       searchPasteInput: document.getElementById("search-paste-input"),
       clearInputBtn: document.getElementById("clear-input-btn"),
       markListBtn: document.getElementById("mark-list-btn"),
@@ -819,6 +852,10 @@
       confirmClearModal: document.getElementById("confirm-clear-modal"),
       cancelClearBtn: document.getElementById("cancel-clear-btn"),
       confirmClearBtn: document.getElementById("confirm-clear-btn"),
+      coverLightboxModal: document.getElementById("cover-lightbox-modal"),
+      closeLightboxBtn: document.getElementById("close-lightbox-btn"),
+      lightboxCoverImg: document.getElementById("lightbox-cover-img"),
+      lightboxCaption: document.getElementById("lightbox-caption"),
       toast: document.getElementById("toast"),
       toastContent: document.getElementById("toast-content")
     };
@@ -826,17 +863,66 @@
     let toastTimer = null;
 
     /* =========================================================================
-       5. CARGA INTELIGENTE DE PORTADA DESDE CARPETA imgdoom/
-       Prueba automáticamente .jpg, .jpeg, .png y .webp para evitar errores de extensión
+       5. CARGA DE PORTADA DESDE imgdoom/ CON DETECCIÓN DE EXTENSIÓN + SUBIDA LOCAL
        ========================================================================= */
+    function showLoadedCover(src, label, isCustomUpload = false) {
+      state.activeCoverSrc = src;
+      dom.albumCoverImg.src = src;
+      dom.albumCoverImg.classList.remove("hidden");
+      dom.albumCoverFallback.classList.add("hidden");
+      dom.lightboxCoverImg.src = src;
+      dom.lightboxCaption.textContent = `${CONFIG.nombreAlbum} · ${label}`;
+      dom.coverStatusPill.textContent = label;
+      dom.coverResetBtn.classList.toggle("hidden", !isCustomUpload);
+    }
+
+    function showFallbackCover() {
+      state.activeCoverSrc = "";
+      dom.albumCoverImg.src = "";
+      dom.albumCoverImg.classList.add("hidden");
+      dom.albumCoverFallback.classList.remove("hidden");
+      dom.coverStatusPill.textContent = `${CONFIG.carpetaImagenes}${CONFIG.imagenPortada}`;
+      dom.coverResetBtn.classList.add("hidden");
+    }
+
+    function tryLoadCoverCandidates(candidates, token) {
+      if (token !== state.coverLoadToken) return;
+      if (!candidates || candidates.length === 0) {
+        showFallbackCover();
+        return;
+      }
+
+      const [currentUrl, ...rest] = candidates;
+      const probe = new Image();
+      probe.onload = () => {
+        if (token !== state.coverLoadToken) return;
+        showLoadedCover(currentUrl, currentUrl, false);
+      };
+      probe.onerror = () => {
+        if (token !== state.coverLoadToken) return;
+        tryLoadCoverCandidates(rest, token);
+      };
+      probe.src = currentUrl;
+    }
+
     function initAlbumCover() {
-      const folder = String(CONFIG.carpetaImagenes || "imgdoom/").trim();
+      state.coverLoadToken++;
+      const token = state.coverLoadToken;
+      const rawFolder = String(CONFIG.carpetaImagenes || "imgdoom/").trim();
+      const folder = rawFolder.endsWith("/") ? rawFolder : `${rawFolder}/`;
       const rawFile = String(CONFIG.imagenPortada || "portada.jpg").trim();
+
+      showFallbackCover();
       if (!rawFile) return;
 
-      // Si es URL absoluta, probarla directamente
+      // URL absoluta externa
       if (/^https?:\/\//i.test(rawFile)) {
-        tryLoadCoverCandidates([rawFile]);
+        tryLoadCoverCandidates([rawFile], token);
+        return;
+      }
+
+      // En vistas previas inline (about:srcdoc, blob:, data:) mantener el respaldo SVG sin errores de red
+      if (/^(about|data|blob):/i.test(window.location.protocol)) {
         return;
       }
 
@@ -845,40 +931,53 @@
       const baseName = dotIdx !== -1 ? rawFile.slice(0, dotIdx) : rawFile;
       const originalExt = dotIdx !== -1 ? rawFile.slice(dotIdx) : ".jpg";
 
-      const extensions = [originalExt, ".jpg", ".jpeg", ".png", ".webp", ".JPG", ".JPEG"];
+      const extensions = [
+        originalExt,
+        ".jpg", ".jpeg", ".png", ".webp",
+        ".JPG", ".JPEG", ".PNG", ".WEBP"
+      ];
       const uniqueCandidates = [];
+      const seen = new Set();
+
       extensions.forEach((ext) => {
-        const candidate = `${prefix}${baseName}${ext}`;
-        if (!uniqueCandidates.includes(candidate)) uniqueCandidates.push(candidate);
+        const fullPath = `${prefix}${baseName}${ext}`;
+        if (!seen.has(fullPath)) {
+          seen.add(fullPath);
+          uniqueCandidates.push(fullPath);
+        }
       });
 
-      tryLoadCoverCandidates(uniqueCandidates);
+      tryLoadCoverCandidates(uniqueCandidates, token);
     }
 
-    function tryLoadCoverCandidates(candidates, index = 0) {
-      if (index >= candidates.length) {
-        dom.albumCoverImg.classList.add("hidden");
-        dom.albumCoverFallback.classList.remove("hidden");
-        state.coverLoadedUrl = "";
+    function handleCoverFileUpload(event) {
+      const file = event.target.files && event.target.files[0];
+      if (!file) return;
+      if (!file.type || !file.type.startsWith("image/")) {
+        showToast("Selecciona un archivo de imagen válido (JPG, PNG o WebP)");
+        event.target.value = "";
         return;
       }
 
-      const url = candidates[index];
-      const probe = new Image();
-      probe.onload = () => {
-        state.coverLoadedUrl = url;
-        dom.albumCoverImg.src = url;
-        dom.albumCoverImg.classList.remove("hidden");
-        dom.albumCoverFallback.classList.add("hidden");
+      const reader = new FileReader();
+      reader.onload = (e) => {
+        const dataUrl = e.target && e.target.result ? String(e.target.result) : "";
+        if (!dataUrl) {
+          showToast("No se pudo leer la imagen seleccionada");
+          return;
+        }
+        state.coverLoadToken++;
+        showLoadedCover(dataUrl, `Vista previa: ${file.name}`, true);
+        showToast("Portada previsualizada correctamente");
       };
-      probe.onerror = () => {
-        tryLoadCoverCandidates(candidates, index + 1);
+      reader.onerror = () => {
+        showToast("Error al leer el archivo de imagen");
       };
-      probe.src = url;
+      reader.readAsDataURL(file);
     }
 
     /* =========================================================================
-       6. UTILIDADES, NORMALIZADOR Y CONSTRUCCIÓN DE LOS 261 ÍTEMS
+       6. UTILIDADES, NORMALIZADOR Y CONSTRUCCIÓN DEL ÁLBUM (242 ÍTEMS)
        ========================================================================= */
     function formatMoney(amount) {
       return `${CONFIG.moneda} ${Number(amount).toFixed(2)}`;
@@ -892,9 +991,18 @@
         .trim();
     }
 
+    function escapeHtml(value) {
+      return String(value || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
     /**
      * Normalizador flexible para DOOMSDAY — PANINI:
-     * - Figuras: "1", "01", "001" .. "192" -> "1" .. "192"
+     * - Figuras: "1", "01", "001" .. "173" -> "1" .. "173"
      * - Figuras P: "P1", "P01", "P 1", "P-19" -> "P01" .. "P19"
      * - Cards: "C1", "C01", "C 1", "C-1", "CARD1", "CARD 01", "CARD-50" -> "C1" .. "C50"
      */
@@ -907,7 +1015,7 @@
 
       if (!cleaned) return null;
 
-      // Figuras P: P01..P19 (acepta P1 o P01)
+      // Figuras P: P01..P19
       const pMatch = cleaned.match(/^P0*(\d{1,2})$/);
       if (pMatch) {
         const n = parseInt(pMatch[1], 10);
@@ -915,26 +1023,26 @@
         return null;
       }
 
-      // Cards: C1..C50 o CARD1..CARD50
-      const cardMatch = cleaned.match(/^(?:CARD|C)0*(\d{1,2})$/);
+      // Cards: C1..C50
+      const cardMatch = cleaned.match(/^(?:C|CARD)0*(\d{1,2})$/);
       if (cardMatch) {
         const n = parseInt(cardMatch[1], 10);
         if (n >= 1 && n <= 50) return `C${n}`;
         return null;
       }
 
-      // Figuras numéricas: 1..192
+      // Figuras numéricas: 1..173
       const figMatch = cleaned.match(/^0*(\d{1,3})$/);
       if (figMatch) {
         const n = parseInt(figMatch[1], 10);
-        if (n >= 1 && n <= 192) return String(n);
+        if (n >= 1 && n <= 173) return String(n);
       }
 
       return null;
     }
 
     /**
-     * Construye los 261 ítems exactos (192 Figuras + 19 Figuras P + 50 Cards).
+     * Construye los 242 ítems exactos (173 Figuras + 19 Figuras P + 50 Cards).
      * Cuando no hay Google Sheet conectado, usa un stock inicial determinístico (sin azar).
      */
     function buildBaseAlbum(useInitialStock = true) {
@@ -946,27 +1054,28 @@
       SECTIONS_BLUEPRINT.forEach((sec) => {
         const isCardSec = sec.category === "CARDS";
         const isPSec = Boolean(sec.isP);
+
         const rowItems = sec.codes.map((code, i) => {
           idx++;
           // Distribución base de especiales:
-          // - Figuras numéricas (1–192): #1, #192 y múltiplos de 6
-          // - Figuras P (P01–P19): Especiales por defecto (editable en Sheets)
+          // - Figuras numéricas (1–173): #1, #173 y múltiplos de 6
+          // - Figuras P (P01–P19): Especiales por defecto (editables en Sheets)
           // - Cards (C1–C50): múltiplos de 10
           const numericId = parseInt(code.replace(/\D/g, ""), 10);
           const defaultSpecial = useInitialStock
             ? (isPSec
                 ? true
                 : !isCardSec
-                  ? numericId === 1 || numericId === 192 || numericId % 6 === 0
+                  ? numericId === 1 || numericId === 173 || numericId % 6 === 0
                   : numericId % 10 === 0)
-            : false;
+            : isPSec;
 
           const defaultPrice = isCardSec
             ? (defaultSpecial ? CONFIG.precioEspecial : CONFIG.precioCard)
             : (defaultSpecial ? CONFIG.precioEspecial : CONFIG.precioNormal);
 
-          const initialStock = useInitialStock
-            ? ((idx * 11 + i * 3) % 5 === 0 ? 0 : ((idx + i) % 4) + 1)
+          const defaultStock = useInitialStock
+            ? ((idx * 7 + i * 3) % 5 === 0 ? 0 : ((idx + i) % 4) + 1)
             : 0;
 
           const item = {
@@ -974,14 +1083,14 @@
             shortLabel: code,
             rowId: sec.id,
             rowTitle: sec.title,
-            styleKey: sec.styleKey,
             category: sec.category,
+            styleKey: sec.styleKey,
             isCard: isCardSec,
             isP: isPSec,
             isSpecial: defaultSpecial,
             price: defaultPrice,
-            stock: initialStock,
-            available: initialStock > 0,
+            stock: defaultStock,
+            available: defaultStock > 0,
             order: idx
           };
 
@@ -1029,7 +1138,7 @@
           if (item && item.available) state.selected.add(code);
         });
       } catch (err) {
-        // Ignorar errores de lectura
+        // Ignorar errores de almacenamiento
       }
     }
 
@@ -1144,10 +1253,10 @@
         dom.stockSourceBadge.className =
           "inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] sm:text-[11px] font-bold bg-emerald-400/20 text-emerald-300 border border-emerald-400/50";
         dom.stockSourceBadge.innerHTML =
-          '<span class="w-1.5 h-1.5 rounded-full bg-emerald-400 shadow-[0_0_6px_#4ADE80]"></span>Stock en vivo';
+          '<span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>Stock en vivo';
       } else {
         dom.stockSourceBadge.className =
-          "inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] sm:text-[11px] font-bold bg-emerald-400/15 text-emerald-200 border border-emerald-500/40";
+          "inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] sm:text-[11px] font-bold bg-emerald-400/15 text-emerald-300 border border-emerald-400/40";
         dom.stockSourceBadge.innerHTML =
           '<span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>Catálogo Oficial';
       }
@@ -1160,7 +1269,7 @@
 
       const headers = csvRows[0].map((h) => normalizeText(h));
       const idxCode = headers.findIndex((h) =>
-        ["codigo", "code", "n", "nro", "num", "numero", "figurita", "figura", "card", "carta", "id"].includes(h)
+        ["codigo", "code", "numero", "num", "nro", "n", "figurita", "figura", "card", "carta", "id"].includes(h)
       );
       const idxTipo = headers.findIndex((h) =>
         ["tipo", "clase", "especial", "rareza"].includes(h)
@@ -1173,7 +1282,7 @@
       );
 
       if (idxCode === -1) {
-        throw new Error('No se encontró la columna "codigo" (o "N") en la fila 1 de tu Google Sheet.');
+        throw new Error('No se encontró la columna "codigo" (o "numero") en la fila 1 de tu Google Sheet.');
       }
 
       const base = buildBaseAlbum(false);
@@ -1188,7 +1297,7 @@
         if (!item) continue;
 
         const rawTipo = idxTipo !== -1 ? normalizeText(row[idxTipo]) : "";
-        let isSpecial = false;
+        let isSpecial = item.isSpecial;
         if (rawTipo) {
           if (
             rawTipo.includes("esp") ||
@@ -1196,9 +1305,18 @@
             rawTipo.includes("holo") ||
             rawTipo.includes("brill") ||
             rawTipo.includes("foil") ||
-            rawTipo.includes("metal")
+            rawTipo.includes("metal") ||
+            rawTipo.includes("escud")
           ) {
             isSpecial = true;
+          } else if (
+            rawTipo.includes("norm") ||
+            rawTipo.includes("comun") ||
+            rawTipo.includes("basic") ||
+            rawTipo.includes("card") ||
+            rawTipo.includes("carta")
+          ) {
+            isSpecial = false;
           }
         }
 
@@ -1213,7 +1331,7 @@
       }
 
       if (matched === 0) {
-        throw new Error("No se encontraron códigos válidos de DOOMSDAY (ej: 1..192, P01..P19, C1..C50).");
+        throw new Error("No se encontraron códigos válidos de DOOMSDAY (ej: 1..173, P01..P19, C1..C50).");
       }
 
       return base;
@@ -1224,10 +1342,10 @@
       dom.errorBanner.classList.add("hidden");
 
       if (!url) {
-        const initial = buildBaseAlbum(true);
-        state.rows = initial.rows;
-        state.items = initial.items;
-        state.itemMap = initial.itemMap;
+        const base = buildBaseAlbum(true);
+        state.rows = base.rows;
+        state.items = base.items;
+        state.itemMap = base.itemMap;
         updateStockSourceBadge(false);
         if (!isManualReload) restoreSelection();
         pruneUnavailableSelection();
@@ -1292,7 +1410,7 @@
     }
 
     /* =========================================================================
-       8. BANNER DE OFERTA, CONTADOR REGRESIVO Y MENSAJE DE WHATSAPP
+       8. BANNER DE OFERTA, CONTADOR REGRESIVO Y RESUMEN WHATSAPP
        ========================================================================= */
     function parseOfferEndDate() {
       if (!CONFIG.ofertaFin) return null;
@@ -1316,7 +1434,7 @@
     }
 
     function applyExpiredOfferUI() {
-      dom.offerBanner.classList.remove("from-[#031F14]", "via-[#0B4F30]", "to-[#052919]", "border-emerald-400/75");
+      dom.offerBanner.classList.remove("from-[#052E16]", "via-[#0F5132]", "to-[#042415]", "border-emerald-400/75");
       dom.offerBanner.classList.add("from-zinc-950", "via-zinc-900", "to-zinc-900", "border-zinc-700");
       dom.offerTitle.textContent = "Oferta finalizada";
       dom.offerTitle.classList.remove("text-white");
@@ -1376,8 +1494,7 @@
     function getOrderSummary() {
       const grouped = [];
       let totalCount = 0;
-      let figuresCount = 0;
-      let pCount = 0;
+      let figurasCount = 0;
       let cardsCount = 0;
       let subtotal = 0;
 
@@ -1387,9 +1504,8 @@
           const secSub = chosen.reduce((acc, it) => acc + it.price, 0);
           grouped.push({
             id: row.id,
-            styleKey: row.styleKey,
             category: row.category,
-            isP: Boolean(row.isP),
+            styleKey: row.styleKey,
             badge: row.badge,
             title: row.title,
             items: chosen,
@@ -1397,8 +1513,7 @@
           });
           totalCount += chosen.length;
           if (row.category === "CARDS") cardsCount += chosen.length;
-          else if (row.isP) pCount += chosen.length;
-          else figuresCount += chosen.length;
+          else figurasCount += chosen.length;
           subtotal += secSub;
         }
       });
@@ -1407,7 +1522,7 @@
       const discountAmount = subtotal * (discountPercent / 100);
       const totalPrice = Math.max(0, subtotal - discountAmount);
 
-      return { grouped, totalCount, figuresCount, pCount, cardsCount, subtotal, discountPercent, discountAmount, totalPrice };
+      return { grouped, totalCount, figurasCount, cardsCount, subtotal, discountPercent, discountAmount, totalPrice };
     }
 
     function buildWhatsAppMessage() {
@@ -1415,15 +1530,14 @@
       if (summary.totalCount === 0) return "";
 
       const lines = [];
-      lines.push(`¡Hola! 💚 Quisiera hacer un pedido para la colección *${CONFIG.nombreAlbum}*:`);
+      lines.push(`¡Hola! Quisiera hacer un pedido para *${CONFIG.nombreAlbum}*:`);
       lines.push("");
 
       const figGroups = summary.grouped.filter((g) => g.category === "FIGURAS");
       const cardGroups = summary.grouped.filter((g) => g.category === "CARDS");
 
       if (figGroups.length > 0) {
-        const totalFig = summary.figuresCount + summary.pCount;
-        lines.push(`🟩 *FIGURAS (${totalFig}):*`);
+        lines.push(`🟩 *FIGURAS (${summary.figurasCount}):*`);
         figGroups.forEach((g) => {
           const codes = g.items.map((it) => (it.isSpecial ? `${it.code}⭐` : it.code)).join(", ");
           lines.push(`• *${g.title}:* ${codes}`);
@@ -1453,18 +1567,18 @@
     }
 
     /* =========================================================================
-       9. RENDERIZADO DE ACCESOS RÁPIDOS, FILTROS, GRILLA DOOM Y MODALES
+       9. RENDERIZADO DE ACCESOS RÁPIDOS, FILTROS, TABLAS Y MODALES
        ========================================================================= */
     function renderJumpBar() {
       dom.jumpBar.innerHTML = "";
       JUMP_TARGETS.forEach((t) => {
-        const style = BLOCK_STYLES[t.styleKey];
+        const s = SECTION_STYLES[t.styleKey];
         const btn = document.createElement("button");
         btn.type = "button";
-        btn.className = `px-2.5 py-1 rounded-lg text-[11px] font-black border transition-all active:scale-95 shrink-0 ${style.jumpBtn}`;
+        btn.className = `px-2.5 py-1 rounded-lg text-[11px] font-black border transition-all active:scale-95 shrink-0 ${s.jumpBtn}`;
         btn.textContent = t.label;
         btn.addEventListener("click", () => {
-          const target = document.getElementById(`block-anchor-${t.id}`);
+          const target = document.getElementById(`anchor-${t.id}`);
           if (target) {
             target.scrollIntoView({ behavior: "smooth", block: "start" });
           } else {
@@ -1488,7 +1602,7 @@
 
     function renderFilterPills() {
       const availableCount = state.items.filter((s) => s.available).length;
-      const figuresCount = state.items.filter((s) => !s.isCard).length;
+      const figCount = state.items.filter((s) => !s.isCard && !s.isP).length;
       const pCount = state.items.filter((s) => s.isP).length;
       const cardsCount = state.items.filter((s) => s.isCard).length;
       const specialCount = state.items.filter((s) => s.isSpecial).length;
@@ -1497,9 +1611,9 @@
       const filters = [
         { id: "all", label: "Todas", count: state.items.length },
         { id: "available", label: "Disponibles", count: availableCount },
-        { id: "figuras", label: "Figuras", count: figuresCount },
-        { id: "p", label: "P01–P19", count: pCount },
-        { id: "cards", label: "Cards 🃏", count: cardsCount },
+        { id: "figuras", label: "Figuras", count: figCount },
+        { id: "p_items", label: "P01–P19", count: pCount },
+        { id: "cards", label: "Cards", count: cardsCount },
         { id: "special", label: "Especiales ★", count: specialCount },
         { id: "selected", label: "Seleccionadas", count: selectedCount }
       ];
@@ -1510,7 +1624,7 @@
         const btn = document.createElement("button");
         btn.type = "button";
         btn.className = isActive
-          ? "inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-full bg-emerald-400 text-black text-xs font-black transition-colors shadow-sm shadow-emerald-500/25"
+          ? "inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-full bg-emerald-400 text-black text-xs font-black transition-colors shadow-sm shadow-emerald-500/20"
           : "inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-full bg-black/75 hover:bg-doom-800 text-emerald-200 text-xs font-semibold transition-colors border border-emerald-900";
         btn.innerHTML = `<span>${f.label}</span><span class="px-1.5 rounded-full text-[10px] font-bold ${
           isActive ? "bg-black text-emerald-300" : "bg-doom-850 text-emerald-300"
@@ -1552,14 +1666,14 @@
     }
 
     /**
-     * Genera cada botón de figura o card (mínimo 54px de alto) en paleta verde Doom.
+     * Genera cada casilla (mínimo 54px de alto) en estética Verde Doom / Acero.
      */
     function createItemCell(item, isVisibleByFilter) {
       const btn = document.createElement("button");
       btn.type = "button";
       btn.dataset.code = item.code;
 
-      const catLabel = item.isCard ? "Card" : item.isP ? "Figura P" : "Figura";
+      const catLabel = item.isCard ? "Card" : (item.isP ? "Figura P" : "Figura");
       const tipoLabel = item.isSpecial ? "Especial" : "Normal";
       const stockLabel = item.available ? `Stock: ${item.stock}` : "Agotada";
       const priceText = formatMoney(item.price);
@@ -1581,17 +1695,15 @@
       const isSelected = state.selected.has(item.code);
 
       if (!item.available) {
-        // Estado: AGOTADA
         btn.disabled = true;
-        btn.className = `${baseSize} relative bg-black/80 border border-zinc-800/90 text-zinc-600 cursor-not-allowed opacity-70`;
+        btn.className = `${baseSize} relative bg-black/75 border border-zinc-800/90 text-zinc-600 cursor-not-allowed opacity-70`;
         btn.setAttribute("aria-label", `${item.code} agotada`);
         btn.innerHTML = `
           <span class="text-sm font-bold line-through">${item.shortLabel}</span>
           <span class="text-[10px] font-bold text-zinc-600 mt-0.5">Agot.</span>
         `;
       } else if (isSelected) {
-        // Estado: SELECCIONADA (verde Doom brillante de máximo contraste)
-        btn.className = `${baseSize} relative bg-emerald-400 hover:bg-emerald-300 active:scale-95 border-2 border-white text-black shadow-md shadow-emerald-500/35`;
+        btn.className = `${baseSize} relative bg-emerald-400 hover:bg-emerald-300 active:scale-95 border-2 border-emerald-100 text-black shadow-md shadow-emerald-500/30`;
         btn.setAttribute("aria-pressed", "true");
         btn.setAttribute("aria-label", `${item.code} seleccionada, ${priceText}`);
         btn.innerHTML = `
@@ -1599,9 +1711,17 @@
           <span class="text-sm sm:text-base font-black tracking-tight">${item.shortLabel}</span>
           <span class="text-[10px] sm:text-[11px] font-extrabold text-emerald-950 mt-0.5 whitespace-nowrap">${priceText}</span>
         `;
+      } else if (item.isP) {
+        btn.className = `${baseSize} relative bg-gradient-to-b from-lime-950/80 to-black hover:from-lime-900/80 hover:border-lime-300 active:scale-95 border-2 border-lime-400/90 text-lime-300 shadow-sm`;
+        btn.setAttribute("aria-pressed", "false");
+        btn.setAttribute("aria-label", `${item.code} figura P disponible, ${priceText}`);
+        btn.innerHTML = `
+          ${item.isSpecial ? '<span class="absolute top-1 right-1 text-[9px] leading-none text-amber-300" aria-hidden="true">★</span>' : ""}
+          <span class="text-sm sm:text-base font-black tracking-tight text-lime-300">${item.shortLabel}</span>
+          <span class="text-[10px] sm:text-[11px] font-extrabold text-lime-200/90 mt-0.5 whitespace-nowrap">${priceText}</span>
+        `;
       } else if (item.isSpecial) {
-        // Estado: ESPECIAL (borde dorado brillante sobre fondo oscuro verde-dorado)
-        btn.className = `${baseSize} relative bg-gradient-to-b from-amber-950/75 to-black hover:from-amber-900/80 hover:border-amber-300 active:scale-95 border-2 border-amber-400/90 text-amber-300 shadow-sm shadow-amber-500/15`;
+        btn.className = `${baseSize} relative bg-gradient-to-b from-amber-950/75 to-black hover:from-amber-900/80 hover:border-amber-300 active:scale-95 border-2 border-amber-400/90 text-amber-300 shadow-sm`;
         btn.setAttribute("aria-pressed", "false");
         btn.setAttribute("aria-label", `${item.code} especial disponible, ${priceText}`);
         btn.innerHTML = `
@@ -1610,26 +1730,15 @@
           <span class="text-[10px] sm:text-[11px] font-extrabold text-amber-200/90 mt-0.5 whitespace-nowrap">${priceText}</span>
         `;
       } else if (item.isCard) {
-        // Estado: CARD NORMAL (verde místico / turquesa metálico de Doom)
-        btn.className = `${baseSize} relative bg-gradient-to-b from-teal-950/85 to-doom-950 hover:from-teal-900/80 hover:border-teal-300 active:scale-95 border-2 border-teal-500/75 text-teal-200 shadow-sm`;
+        btn.className = `${baseSize} relative bg-gradient-to-b from-teal-950/80 to-black hover:from-teal-900/80 hover:border-teal-300 active:scale-95 border-2 border-teal-400/80 text-teal-200 shadow-sm`;
         btn.setAttribute("aria-pressed", "false");
         btn.setAttribute("aria-label", `${item.code} card disponible, ${priceText}`);
         btn.innerHTML = `
           <span class="text-sm sm:text-base font-black tracking-tight text-teal-200">${item.shortLabel}</span>
-          <span class="text-[10px] sm:text-[11px] font-bold text-armor-300 mt-0.5 whitespace-nowrap">${priceText}</span>
-        `;
-      } else if (item.isP) {
-        // Estado: FIGURA P NORMAL (si el usuario cambia una P a Normal en Sheets)
-        btn.className = `${baseSize} relative bg-gradient-to-b from-lime-950/85 to-doom-950 hover:from-lime-900/80 hover:border-lime-300 active:scale-95 border-2 border-lime-500/75 text-lime-200 shadow-sm`;
-        btn.setAttribute("aria-pressed", "false");
-        btn.setAttribute("aria-label", `${item.code} figura P disponible, ${priceText}`);
-        btn.innerHTML = `
-          <span class="text-sm sm:text-base font-black tracking-tight text-lime-200">${item.shortLabel}</span>
-          <span class="text-[10px] sm:text-[11px] font-bold text-armor-300 mt-0.5 whitespace-nowrap">${priceText}</span>
+          <span class="text-[10px] sm:text-[11px] font-bold text-teal-300/90 mt-0.5 whitespace-nowrap">${priceText}</span>
         `;
       } else {
-        // Estado: FIGURA NORMAL (verde esmeralda Doom + precio plateado metálico)
-        btn.className = `${baseSize} relative bg-doom-850 hover:bg-doom-800 hover:border-emerald-400 active:scale-95 border border-emerald-800/85 text-emerald-300`;
+        btn.className = `${baseSize} relative bg-doom-850 hover:bg-doom-800 hover:border-emerald-400 active:scale-95 border border-emerald-900/90 text-emerald-200`;
         btn.setAttribute("aria-pressed", "false");
         btn.setAttribute("aria-label", `${item.code} disponible, ${priceText}`);
         btn.innerHTML = `
@@ -1646,8 +1755,8 @@
     }
 
     /**
-     * Renderiza la lista continua de Figuras (1–192), Figuras P (P01–P19) y Cards (C1–C50).
-     * Cada bloque muestra filas ordenadas de 10 casillas.
+     * Renderiza la lista continua de Figuras (1–173), Figuras P (P01–P19) y Cards (C1–C50)
+     * en bloques de 50 (10 columnas por fila).
      */
     function renderTableRows() {
       dom.rowsContainer.innerHTML = "";
@@ -1662,8 +1771,8 @@
         const itemVisibility = row.items.map((item) => {
           const isSel = state.selected.has(item.code);
           if (state.filter === "available" && !item.available) return false;
-          if (state.filter === "figuras" && item.isCard) return false;
-          if (state.filter === "p" && !item.isP) return false;
+          if (state.filter === "figuras" && (item.isCard || item.isP)) return false;
+          if (state.filter === "p_items" && !item.isP) return false;
           if (state.filter === "cards" && !item.isCard) return false;
           if (state.filter === "special" && !item.isSpecial) return false;
           if (state.filter === "selected" && !isSel) return false;
@@ -1681,57 +1790,55 @@
           catHeader.id = "section-figuras";
           catHeader.className = "scroll-mt-32 px-3.5 py-2.5 bg-gradient-to-r from-[#042415] via-[#0B3B24] to-black border-b border-emerald-500/35 text-emerald-300 flex items-center justify-between text-xs font-black tracking-wide uppercase";
           catHeader.innerHTML = `
-            <span>🟩 SECCIÓN 1: FIGURAS DOOMSDAY (1–192 Y P01–P19)</span>
-            <span class="text-armor-300 font-semibold normal-case">211 figuras</span>
+            <span>🟩 SECCIÓN 1: FIGURAS DOOMSDAY (1–173 Y P01–P19)</span>
+            <span class="text-armor-300 font-semibold normal-case">192 figuras</span>
           `;
           fragment.appendChild(catHeader);
         } else if (row.category === "CARDS" && !insertedCardsDivider) {
           insertedCardsDivider = true;
           const catHeader = document.createElement("div");
           catHeader.id = "section-cards";
-          catHeader.className = "scroll-mt-32 px-3.5 py-2.5 bg-gradient-to-r from-[#042422] via-[#0D3D38] to-black border-b border-teal-400/35 text-teal-200 flex items-center justify-between text-xs font-black tracking-wide uppercase";
+          catHeader.className = "scroll-mt-32 px-3.5 py-2.5 bg-gradient-to-r from-[#042F2E] via-[#0F4C4B] to-black border-t-4 border-t-black border-b border-teal-400/40 text-teal-200 flex items-center justify-between text-xs font-black tracking-wide uppercase";
           catHeader.innerHTML = `
-            <span>🃏 SECCIÓN 2: CARDS COLECCIONABLES (C1 AL C50)</span>
-            <span class="text-armor-300 font-semibold normal-case">50 cards</span>
+            <span>🃏 SECCIÓN 2: CARDS DOOMSDAY (C1–C50)</span>
+            <span class="text-teal-300 font-semibold normal-case">50 cards</span>
           `;
           fragment.appendChild(catHeader);
         }
 
-        const style = BLOCK_STYLES[row.styleKey];
+        const rStyle = SECTION_STYLES[row.styleKey];
         const selInRow = row.items.filter((it) => state.selected.has(it.code)).length;
         const bottomDivider = row.isLastInGroup ? "border-b-4 border-b-black" : "";
 
         const rowEl = document.createElement("div");
-        rowEl.id = `block-anchor-${row.anchorId}`;
-        rowEl.className = `scroll-mt-32 border-l-4 ${style.borderLeft} ${style.rowTint} ${bottomDivider} flex flex-col min-[680px]:flex-row min-[680px]:items-stretch`;
+        rowEl.id = `anchor-${row.anchorId}`;
+        rowEl.className = `scroll-mt-32 border-l-4 ${rStyle.borderLeft} ${rStyle.rowTint} ${bottomDivider} flex flex-col min-[680px]:flex-row min-[680px]:items-stretch`;
 
-        // Columna izquierda con identificador del rango
         const metaEl = document.createElement("div");
-        metaEl.className = `px-3 py-2.5 min-[680px]:py-3 min-[680px]:w-[180px] shrink-0 flex items-center justify-between min-[680px]:flex-col min-[680px]:items-start min-[680px]:justify-center gap-2 border-b min-[680px]:border-b-0 min-[680px]:border-r border-emerald-950/90 ${style.stickyTint}`;
+        metaEl.className = `px-3 py-2.5 min-[680px]:py-3 min-[680px]:w-[172px] shrink-0 flex items-center justify-between min-[680px]:flex-col min-[680px]:items-start min-[680px]:justify-center gap-2 border-b min-[680px]:border-b-0 min-[680px]:border-r border-emerald-950/90 ${rStyle.stickyTint}`;
 
         metaEl.innerHTML = `
           <div class="flex items-center gap-2.5 min-w-0">
-            <span class="w-8 h-8 rounded-xl flex items-center justify-center font-black text-xs shrink-0 shadow-sm ${style.badgeBg}">
+            <span class="w-8 h-8 rounded-xl flex items-center justify-center font-black text-xs shrink-0 shadow-sm ${rStyle.badgeBg}">
               ${row.badge}
             </span>
             <div class="min-w-0">
-              <div class="text-sm font-black ${row.category === "CARDS" ? "text-teal-200" : row.isP ? "text-lime-300" : "text-emerald-300"} leading-tight tracking-tight">${row.title}</div>
-              <div class="text-[11px] text-armor-300/80 font-medium truncate mt-0.5">${row.subtitle}</div>
+              <div class="text-sm font-black text-white leading-tight tracking-tight">${row.title}</div>
+              <div class="text-[11px] text-emerald-200/80 font-medium truncate mt-0.5">${row.subtitle}</div>
             </div>
           </div>
           <div class="flex items-center gap-1.5 min-[680px]:w-full min-[680px]:justify-between shrink-0">
-            <span class="min-[680px]:hidden text-[10px] font-bold text-emerald-300/90 bg-black/70 border border-emerald-900 px-2 py-0.5 rounded-md">
+            <span class="min-[680px]:hidden text-[10px] font-bold text-emerald-300 bg-black/75 border border-emerald-900 px-2 py-0.5 rounded-md">
               ${row.rangeLabel}
             </span>
             ${
               selInRow > 0
-                ? `<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-emerald-400 text-black text-[10px] font-black shadow-xs">${selInRow} selec.</span>`
+                ? `<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-emerald-400 text-black text-[10px] font-black shadow-sm">${selInRow} selec.</span>`
                 : `<span class="hidden min-[680px]:inline-block text-[10px] font-semibold text-zinc-400">${row.rangeLabel}</span>`
             }
           </div>
         `;
 
-        // Contenedor de filas de 10 casillas
         const gridsScrollWrap = document.createElement("div");
         gridsScrollWrap.className = "flex-1 overflow-x-auto p-2 sm:p-2.5";
 
@@ -1743,7 +1850,6 @@
           const end = Math.min(start + chunkSize, row.items.length);
           const gridRow = document.createElement("div");
           gridRow.className = "grid grid-cols-[repeat(10,minmax(52px,1fr))] gap-1.5";
-
           for (let i = start; i < end; i++) {
             gridRow.appendChild(createItemCell(row.items[i], itemVisibility[i]));
           }
@@ -1782,7 +1888,7 @@
       const summary = getOrderSummary();
       dom.modalCountLabel.textContent = `${summary.totalCount} ${
         summary.totalCount === 1 ? "ítem seleccionado" : "ítems seleccionados"
-      } (${summary.figuresCount} figuras · ${summary.pCount} P · ${summary.cardsCount} cards)`;
+      } (${summary.figurasCount} figuras · ${summary.cardsCount} cards)`;
       dom.modalSubtotal.textContent = formatMoney(summary.subtotal);
 
       if (summary.discountPercent > 0) {
@@ -1806,15 +1912,15 @@
 
       dom.modalBody.innerHTML = summary.grouped
         .map((g) => {
-          const style = BLOCK_STYLES[g.styleKey];
+          const rStyle = SECTION_STYLES[g.styleKey];
           return `
           <div class="bg-doom-900 rounded-xl border border-emerald-950 p-3 space-y-2">
-            <div class="flex items-center justify-between text-xs font-extrabold text-emerald-300">
+            <div class="flex items-center justify-between text-xs font-extrabold text-white">
               <span class="flex items-center gap-1.5 min-w-0">
-                <span class="w-5 h-5 rounded flex items-center justify-center text-[10px] font-black shrink-0 ${style.badgeBg}">${g.badge}</span>
+                <span class="w-6 h-5 rounded flex items-center justify-center text-[10px] font-black shrink-0 ${rStyle.badgeBg}">${g.badge}</span>
                 <span class="truncate">${g.title} (${g.items.length})</span>
               </span>
-              <span class="text-armor-300 shrink-0 ml-2">${formatMoney(g.subtotal)}</span>
+              <span class="text-emerald-300 shrink-0 ml-2">${formatMoney(g.subtotal)}</span>
             </div>
             <div class="flex flex-wrap gap-1.5">
               ${g.items
@@ -1825,13 +1931,13 @@
                   data-remove-code="${it.code}"
                   title="Quitar ${it.code}"
                   class="inline-flex items-center gap-1 px-2 py-1 rounded-lg text-xs font-bold transition-colors ${
-                    it.isSpecial
-                      ? "bg-amber-950/80 hover:bg-rose-900 hover:text-white text-amber-300 border border-amber-400/60"
-                      : it.isCard
-                        ? "bg-teal-950/80 hover:bg-rose-900 hover:text-white text-teal-200 border border-teal-400/60"
-                        : it.isP
-                          ? "bg-lime-950/80 hover:bg-rose-900 hover:text-white text-lime-200 border border-lime-400/60"
-                          : "bg-doom-850 hover:bg-rose-900 hover:text-white text-emerald-300 border border-emerald-800"
+                    it.isP
+                      ? "bg-lime-950/85 hover:bg-rose-900 hover:text-white text-lime-300 border border-lime-400/60"
+                      : it.isSpecial
+                        ? "bg-amber-950/80 hover:bg-rose-900 hover:text-white text-amber-300 border border-amber-400/60"
+                        : it.isCard
+                          ? "bg-teal-950/80 hover:bg-rose-900 hover:text-white text-teal-200 border border-teal-400/50"
+                          : "bg-doom-850 hover:bg-rose-900 hover:text-white text-emerald-300 border border-emerald-900"
                   }"
                 >
                   <span>${it.isSpecial ? "★" : ""}${it.code}</span>
@@ -1881,12 +1987,12 @@
     function handleMarkList() {
       const raw = dom.searchPasteInput.value.trim();
       if (!raw) {
-        showToast("Escribe o pega tu lista (ej: 1, 50, 192, P01, P19, C1, C50)");
+        showToast("Escribe o pega tu lista (ej: 1, 50, 173, P01, P19, C1, C50)");
         dom.searchPasteInput.focus();
         return;
       }
 
-      const tokenMatches = raw.match(/(?:CARD[\s\-_]?\d{1,2}|C[\s\-_]?\d{1,2}|P[\s\-_]?\d{1,2}|\b\d{1,3}\b|[A-Za-z0-9\-_]+)/gi);
+      const tokenMatches = raw.match(/(?:CARD[\s\-_]?\d{1,2}|P[\s\-_]?\d{1,2}|C[\s\-_]?\d{1,2}|\b\d{1,3}\b|[A-Za-z0-9]+)/gi);
       if (!tokenMatches || tokenMatches.length === 0) {
         showToast("No encontramos códigos válidos en el texto");
         return;
@@ -1934,19 +2040,19 @@
 
       const lines = [];
       if (newlyMarked.length > 0) {
-        lines.push(`<p class="text-emerald-300"><strong class="font-bold">✓ Marcadas (${newlyMarked.length}):</strong> ${newlyMarked.join(", ")}</p>`);
+        lines.push(`<p class="text-emerald-300"><strong class="font-bold">✓ Marcadas (${newlyMarked.length}):</strong> ${newlyMarked.map(escapeHtml).join(", ")}</p>`);
       }
       if (alreadySelected.length > 0) {
-        lines.push(`<p class="text-teal-300"><strong class="font-bold">• Ya seleccionadas (${alreadySelected.length}):</strong> ${alreadySelected.join(", ")}</p>`);
+        lines.push(`<p class="text-teal-300"><strong class="font-bold">• Ya seleccionadas (${alreadySelected.length}):</strong> ${alreadySelected.map(escapeHtml).join(", ")}</p>`);
       }
       if (outOfStock.length > 0) {
-        lines.push(`<p class="text-rose-400"><strong class="font-bold">✕ Agotadas (${outOfStock.length}):</strong> ${outOfStock.join(", ")}</p>`);
+        lines.push(`<p class="text-rose-400"><strong class="font-bold">✕ Agotadas (${outOfStock.length}):</strong> ${outOfStock.map(escapeHtml).join(", ")}</p>`);
       }
       if (notFound.length > 0) {
-        lines.push(`<p class="text-zinc-400"><strong class="font-bold">? No encontradas (${notFound.length}):</strong> ${notFound.join(", ")}</p>`);
+        lines.push(`<p class="text-zinc-400"><strong class="font-bold">? No encontradas (${notFound.length}):</strong> ${notFound.map(escapeHtml).join(", ")}</p>`);
       }
       if (lines.length === 0) {
-        lines.push('<p class="text-zinc-400">No se reconocieron códigos de DOOMSDAY — PANINI (1–192, P01–P19 o C1–C50).</p>');
+        lines.push('<p class="text-zinc-400">No se reconocieron códigos de DOOMSDAY — PANINI (1–173, P01–P19 o C1–C50).</p>');
       }
 
       dom.pasteFeedbackBody.innerHTML = lines.join("");
@@ -2000,35 +2106,7 @@
        10. EVENTOS E INICIALIZACIÓN
        ========================================================================= */
     function bindEvents() {
-      // Ampliar portada al tocar la foto del álbum
-      dom.albumCoverBtn.addEventListener("click", () => {
-        if (!state.coverLoadedUrl) {
-          showToast("Guarda tu portada en imgdoom/portada.jpg");
-          return;
-        }
-        dom.lightboxImg.src = state.coverLoadedUrl;
-        dom.coverLightboxModal.classList.remove("hidden");
-      });
-      dom.closeLightboxBtn.addEventListener("click", () => dom.coverLightboxModal.classList.add("hidden"));
-      dom.coverLightboxModal.addEventListener("click", (e) => {
-        if (e.target === dom.coverLightboxModal) dom.coverLightboxModal.classList.add("hidden");
-      });
-
-      // Accesos directos desde la tarjeta superior de portada
-      dom.heroJumpFiguras.addEventListener("click", () => {
-        const el = document.getElementById("section-figuras");
-        if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
-      });
-      dom.heroJumpP.addEventListener("click", () => {
-        const el = document.getElementById("block-anchor-P1");
-        if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
-      });
-      dom.heroJumpCards.addEventListener("click", () => {
-        const el = document.getElementById("section-cards");
-        if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
-      });
-
-      // Buscador y pegado rápido
+      // Búsqueda y pegado rápido
       dom.searchPasteInput.addEventListener("input", (e) => {
         state.searchRaw = e.target.value;
         dom.clearInputBtn.classList.toggle("hidden", !state.searchRaw);
@@ -2053,9 +2131,44 @@
       dom.markListBtn.addEventListener("click", handleMarkList);
       dom.closeFeedbackBtn.addEventListener("click", () => dom.pasteFeedback.classList.add("hidden"));
 
+      // Saltos rápidos del Hero
+      dom.heroJumpFiguras.addEventListener("click", () => {
+        const el = document.getElementById("section-figuras");
+        if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+      dom.heroJumpP.addEventListener("click", () => {
+        const el = document.getElementById("anchor-P1");
+        if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+      dom.heroJumpCards.addEventListener("click", () => {
+        const el = document.getElementById("section-cards");
+        if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+
+      // Ampliar portada / Subir vista previa de portada / Restaurar
+      dom.coverCardBtn.addEventListener("click", () => {
+        if (!state.activeCoverSrc) {
+          showToast("Guarda tu imagen en imgdoom/portada.jpg o usa 'Subir foto'");
+          return;
+        }
+        dom.coverLightboxModal.classList.remove("hidden");
+      });
+      dom.closeLightboxBtn.addEventListener("click", () => dom.coverLightboxModal.classList.add("hidden"));
+      dom.coverLightboxModal.addEventListener("click", (e) => {
+        if (e.target === dom.coverLightboxModal) dom.coverLightboxModal.classList.add("hidden");
+      });
+      dom.coverUploadInput.addEventListener("change", handleCoverFileUpload);
+      dom.coverResetBtn.addEventListener("click", () => {
+        dom.coverUploadInput.value = "";
+        initAlbumCover();
+        showToast("Portada restaurada a imgdoom/");
+      });
+
+      // Recargar stock en vivo
       dom.reloadStockBtn.addEventListener("click", () => loadStock(true));
       dom.retryLoadBtn.addEventListener("click", () => loadStock(true));
 
+      // Restablecer filtros
       dom.resetFiltersBtn.addEventListener("click", () => {
         state.filter = "all";
         state.searchRaw = "";
@@ -2064,7 +2177,7 @@
         renderAll();
       });
 
-      // Modal de detalle
+      // Modal de detalle del pedido
       dom.openDetailBtn.addEventListener("click", () => {
         renderDetailModal();
         dom.detailModal.classList.remove("hidden");
@@ -2079,7 +2192,7 @@
       dom.modalWhatsappBtn.addEventListener("click", sendWhatsAppOrder);
       dom.copyOrderBtn.addEventListener("click", copyOrderText);
 
-      // Confirmación de limpiar
+      // Modal de confirmación para limpiar
       dom.clearSelectionBtn.addEventListener("click", () => dom.confirmClearModal.classList.remove("hidden"));
       dom.cancelClearBtn.addEventListener("click", () => dom.confirmClearModal.classList.add("hidden"));
       dom.confirmClearModal.addEventListener("click", (e) => {
@@ -2103,15 +2216,21 @@
       });
     }
 
-    document.addEventListener("DOMContentLoaded", () => {
+    function initApp() {
       dom.albumTitle.textContent = CONFIG.nombreAlbum;
-      document.title = `${CONFIG.nombreAlbum} — Catálogo Interactivo`;
+      document.title = `${CONFIG.nombreAlbum} — Catálogo Interactivo (242 Ítems)`;
       initAlbumCover();
       renderJumpBar();
       initOfferBanner();
       bindEvents();
       loadStock(false);
-    });
+    }
+
+    if (document.readyState === "loading") {
+      document.addEventListener("DOMContentLoaded", initApp);
+    } else {
+      initApp();
+    }
   </script>
 </body>
 </html>
