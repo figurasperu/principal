@@ -822,6 +822,9 @@
          · Atlético de Madrid: 83bis, 85bis, 89bis
          · Real Madrid CF: 481bis, 482bis, 483bis, 486bis, 494bis
        ========================================================================= */
+    // Bandera de Inglaterra generada por código (evita caracteres tag Unicode ocultos en GitHub)
+    const ENGLAND_FLAG = String.fromCodePoint(0x1F3F4, 0xE0067, 0xE0062, 0xE0065, 0xE006E, 0xE0067, 0xE007F);
+
     const TEAMS_BLUEPRINT = [
       // INTRO (4 — todas foil)
       { id: "INTRO", anchorId: "INTRO", groupId: "INTRO", flag: "🏆", name: "Intro", start: 1, end: 4, foils: [1, 2, 3, 4], bis: [], isLastInGroup: true },
@@ -847,7 +850,7 @@
       // GRUPO D (191–262)
       { id: "FLAMENGO", groupId: "D", flag: "🇧🇷", name: "CR Flamengo", start: 191, end: 208, foils: [202, 205, 208], bis: [] },
       { id: "ESPERANCE", groupId: "D", flag: "🇹🇳", name: "Espérance sportive de Tunis", start: 209, end: 226, foils: [220, 223, 226], bis: [] },
-      { id: "CHELSEA", groupId: "D", flag: "🏴󠁧󠁢󠁥󠁮󠁧󠁿", name: "Chelsea FC", start: 227, end: 244, foils: [238, 241, 244], bis: [] },
+      { id: "CHELSEA", groupId: "D", flag: ENGLAND_FLAG, name: "Chelsea FC", start: 227, end: 244, foils: [238, 241, 244], bis: [] },
       { id: "LEON", groupId: "D", flag: "🇲🇽", name: "Club León", start: 245, end: 262, foils: [256, 259, 262], bis: [], isLastInGroup: true },
 
       // GRUPO E (263–334)
@@ -863,7 +866,7 @@
       { id: "MAMELODI", groupId: "F", flag: "🇿🇦", name: "Mamelodi Sundowns FC", start: 389, end: 406, foils: [400, 403, 406], bis: [], isLastInGroup: true },
 
       // GRUPO G (407–478)
-      { id: "MAN-CITY", groupId: "G", flag: "🏴󠁧󠁢󠁥󠁮󠁧󠁿", name: "Manchester City", start: 407, end: 424, foils: [418, 421, 424], bis: [] },
+      { id: "MAN-CITY", groupId: "G", flag: ENGLAND_FLAG, name: "Manchester City", start: 407, end: 424, foils: [418, 421, 424], bis: [] },
       { id: "WYDAD", groupId: "G", flag: "🇲🇦", name: "Wydad AC", start: 425, end: 442, foils: [436, 439, 442], bis: [] },
       { id: "AL-AIN", groupId: "G", flag: "🇦🇪", name: "Al-Ain FC", start: 443, end: 460, foils: [454, 457, 460], bis: [] },
       { id: "JUVENTUS", groupId: "G", flag: "🇮🇹", name: "Juventus FC", start: 461, end: 478, foils: [472, 475, 478], bis: [], isLastInGroup: true },
@@ -1699,7 +1702,7 @@
       lines.push(`📦 *Cantidad total:* ${summary.totalCount} fig. (${summary.normalCount} normal · ${summary.foilCount} foil · ${summary.updateCount} update)`);
       lines.push(`💵 *Subtotal:* ${formatMoney(summary.subtotal)}`);
       if (summary.discountPercent > 0) {
-        lines.push(`🏷️ *Descuento ${summary.discountPercent}%:* -${formatMoney(summary.discountAmount)}`);
+        lines.push(`\u{1F3F7}\uFE0F *Descuento ${summary.discountPercent}%:* -${formatMoney(summary.discountAmount)}`);
       }
       lines.push(`💰 *Total a pagar:* ${formatMoney(summary.totalPrice)}`);
       lines.push("");
