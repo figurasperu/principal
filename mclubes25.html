@@ -1,0 +1,2418 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mundial de Clubes 2025 — Panini · Catálogo Interactivo (558 Figuras)</title>
+  <!-- Fuente Inter para máxima legibilidad en tablas deportivas y dispositivos móviles -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <!-- Tailwind CSS v3 desde CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            arena: {
+              950: '#04070B',
+              900: '#081018',
+              850: '#0D1822',
+              800: '#132230',
+              700: '#1C3042',
+            },
+            turf: {
+              950: '#042216',
+              900: '#063B25',
+              500: '#10B981',
+              400: '#34D399',
+            },
+            trophy: {
+              200: '#FEF08A',
+              300: '#FDE047',
+              400: '#FACC15',
+              500: '#D4AF37',
+              600: '#A16207',
+            },
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    /* Desplazamiento suave global */
+    html {
+      scroll-behavior: smooth;
+    }
+    /* Cinta superior e inferior estilo trofeo dorado + césped de estadio */
+    .cwc-ribbon {
+      background: linear-gradient(90deg, #065F46 0%, #10B981 20%, #D4AF37 44%, #FACC15 56%, #B45309 74%, #0284C7 90%, #0F172A 100%);
+    }
+    /* Fondo blanco luminoso con sutiles destellos dorado y verde cancha */
+    .stadium-bg {
+      background-color: #FFFFFF;
+      background-image:
+        radial-gradient(ellipse 65% 38% at 10% 0%, rgba(250, 204, 21, 0.14) 0%, transparent 58%),
+        radial-gradient(ellipse 65% 38% at 90% 0%, rgba(16, 185, 129, 0.11) 0%, transparent 58%),
+        radial-gradient(circle at 50% 100%, rgba(2, 132, 199, 0.06) 0%, transparent 55%);
+    }
+    /* Franjas sutiles de césped de cancha de fútbol sobre blanco */
+    .turf-stripes {
+      background-image: repeating-linear-gradient(
+        -26deg,
+        rgba(5, 150, 105, 0.045) 0px,
+        rgba(5, 150, 105, 0.045) 14px,
+        transparent 14px,
+        transparent 28px
+      );
+    }
+    /* Sombra de estudio limpia con halo dorado para la portada sobre fondo blanco */
+    .trophy-cover-glow {
+      box-shadow: 0 18px 36px -10px rgba(15, 23, 42, 0.28), 0 0 24px rgba(212, 175, 55, 0.30);
+    }
+    /* Brillo metálico dorado claro para figuritas Foil */
+    .foil-card-bg {
+      background: linear-gradient(155deg, #FEF9C3 0%, #FFFFFF 52%, #FDE68A 100%);
+    }
+    /* Brillo celeste eléctrico para Spanish Update (bis) */
+    .bis-card-bg {
+      background: linear-gradient(155deg, #E0F2FE 0%, #FFFFFF 52%, #BAE6FD 100%);
+    }
+  </style>
+</head>
+<body class="stadium-bg text-slate-900 font-sans antialiased selection:bg-trophy-400 selection:text-black pb-40 overflow-x-hidden">
+
+  <!-- Cinta superior temática Campeonato Dorado + Verde Cancha -->
+  <div class="h-1.5 w-full cwc-ribbon"></div>
+
+  <!-- ==================== 1. BANNER SUPERIOR DE OFERTA CON CONTADOR EN VIVO ==================== -->
+  <div id="offer-banner" class="relative overflow-hidden bg-gradient-to-r from-[#041F14] via-[#0B3D28] to-[#3B2A04] border-b-2 border-trophy-400/80 text-white shadow-lg shadow-black/60">
+    <div class="absolute inset-0 turf-stripes pointer-events-none"></div>
+    <div class="relative max-w-7xl mx-auto px-3 sm:px-4 py-3 flex flex-col md:flex-row md:items-center md:justify-between gap-2.5 sm:gap-4">
+      <!-- Bloque izquierdo: Etiqueta de oferta y fecha límite -->
+      <div class="flex items-start sm:items-center gap-3 min-w-0">
+        <span class="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-gradient-to-br from-trophy-200 via-trophy-400 to-amber-600 text-black shrink-0 shadow-md shadow-black/40 border border-trophy-200/80">
+          <!-- Ícono SVG de balón/trofeo -->
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M18 3h-2V2H8v1H6a2 2 0 00-2 2v2a4 4 0 003.2 3.92A5.01 5.01 0 0011 14.9V18H8v2h8v-2h-3v-3.1a5.01 5.01 0 003.8-3.98A4 4 0 0020 7V5a2 2 0 00-2-2zM6 7V5h2v4.65A2 2 0 016 7zm12 0a2 2 0 01-2 2.65V5h2v2z" />
+          </svg>
+        </span>
+        <div class="min-w-0">
+          <div class="flex flex-wrap items-center gap-1.5">
+            <span class="px-1.5 py-0.5 rounded bg-black/80 text-trophy-300 border border-trophy-400/60 text-[10px] font-black tracking-wider uppercase">
+              CLUB WORLD CUP 2025
+            </span>
+            <p id="offer-title" class="text-sm sm:text-base font-black tracking-tight text-white drop-shadow-sm leading-snug">
+              OFERTA "DESCUENTO 20%"
+            </p>
+          </div>
+          <p id="offer-end-date" class="text-xs text-emerald-100/90 font-semibold mt-0.5">
+            Termina el 31 de enero de 2027 a las 23:59
+          </p>
+        </div>
+      </div>
+
+      <!-- Bloque derecho: Contador regresivo en vivo -->
+      <div class="flex flex-col sm:flex-row sm:items-center gap-1.5 sm:gap-3 shrink-0">
+        <span id="offer-countdown-label" class="text-[11px] sm:text-xs font-extrabold text-trophy-200 leading-tight">
+          ⚽ Falta este tiempo para caducar la oferta:
+        </span>
+
+        <div id="offer-countdown-wrap" class="flex items-center gap-1.5" aria-live="polite">
+          <div class="min-w-[46px] px-2 py-1.5 rounded-xl bg-black/65 border border-trophy-400/50 text-center shadow-inner">
+            <span id="cd-days" class="block text-sm sm:text-base font-black leading-none tabular-nums text-white">00</span>
+            <span class="block text-[9px] uppercase tracking-wider text-trophy-300 mt-0.5 font-bold">Días</span>
+          </div>
+          <span class="text-trophy-300 font-black text-xs">:</span>
+          <div class="min-w-[46px] px-2 py-1.5 rounded-xl bg-black/65 border border-trophy-400/50 text-center shadow-inner">
+            <span id="cd-hours" class="block text-sm sm:text-base font-black leading-none tabular-nums text-white">00</span>
+            <span class="block text-[9px] uppercase tracking-wider text-trophy-300 mt-0.5 font-bold">Horas</span>
+          </div>
+          <span class="text-trophy-300 font-black text-xs">:</span>
+          <div class="min-w-[46px] px-2 py-1.5 rounded-xl bg-black/65 border border-trophy-400/50 text-center shadow-inner">
+            <span id="cd-minutes" class="block text-sm sm:text-base font-black leading-none tabular-nums text-white">00</span>
+            <span class="block text-[9px] uppercase tracking-wider text-trophy-300 mt-0.5 font-bold">Min</span>
+          </div>
+          <span class="text-trophy-300 font-black text-xs">:</span>
+          <div class="min-w-[46px] px-2 py-1.5 rounded-xl bg-trophy-400 border border-trophy-200 text-center shadow-sm">
+            <span id="cd-seconds" class="block text-sm sm:text-base font-black leading-none tabular-nums text-black">00</span>
+            <span class="block text-[9px] uppercase tracking-wider text-amber-950 mt-0.5 font-black">Seg</span>
+          </div>
+        </div>
+
+        <span id="offer-expired-badge" class="hidden inline-flex items-center px-3 py-1.5 rounded-xl bg-zinc-900 border border-zinc-700 text-xs font-bold text-zinc-400">
+          Oferta finalizada
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== 2. ENCABEZADO STICKY Y BARRA DE ACCESOS RÁPIDOS ==================== -->
+  <header class="bg-white/95 backdrop-blur-md border-b-2 border-amber-400/60 sticky top-0 z-30 shadow-sm">
+    <div class="max-w-7xl mx-auto px-3 sm:px-4 py-2.5 space-y-2">
+      <!-- Fila 1: Título, estado de stock y botón actualizar -->
+      <div class="flex items-center justify-between gap-2">
+        <div class="flex items-center gap-2.5 min-w-0">
+          <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-gradient-to-br from-slate-950 via-emerald-900 to-amber-500 text-trophy-300 flex items-center justify-center shrink-0 shadow-md border border-amber-400/70">
+            <!-- Balón de fútbol SVG inline -->
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="12" cy="12" r="9.5" fill="#0B131B" stroke="#FDE047" stroke-width="1.8" />
+              <polygon points="12,7 16,10 14.4,14.8 9.6,14.8 8,10" fill="#FDE047" stroke="#0B131B" stroke-width="0.9" />
+              <path d="M12 7V2.7M16 10l4.3-1.4M14.4 14.8l2.7 3.9M9.6 14.8l-2.7 3.9M8 10L3.7 8.6" stroke="#10B981" stroke-width="1.4" stroke-linecap="round" />
+            </svg>
+          </div>
+          <div class="min-w-0">
+            <div class="flex flex-wrap items-center gap-1.5 sm:gap-2">
+              <h1 id="album-title" class="text-sm sm:text-lg font-black text-slate-900 tracking-tight truncate">
+                Mundial de Clubes 2025 — Panini
+              </h1>
+              <span id="stock-source-badge" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] sm:text-[11px] font-bold bg-emerald-50 text-emerald-800 border border-emerald-300">
+                <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+                Catálogo Oficial
+              </span>
+            </div>
+            <div class="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-[11px] text-slate-600">
+              <span id="stock-available-text" class="font-bold text-emerald-700">0 disponibles</span>
+              <span class="text-slate-300">·</span>
+              <span id="stock-out-text" class="font-medium text-slate-500">0 agotadas</span>
+              <span class="text-slate-300">·</span>
+              <span class="font-semibold text-amber-700">558 fig. (450 Normal · 100 Foil · 8 Update)</span>
+              <span id="last-updated-label" class="hidden sm:inline text-emerald-600 font-medium"></span>
+            </div>
+          </div>
+        </div>
+
+        <button
+          id="reload-stock-btn"
+          type="button"
+          title="Actualizar stock desde Google Sheets"
+          class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-gradient-to-r from-amber-400 to-amber-500 hover:from-amber-300 hover:to-amber-400 active:scale-95 text-black text-xs font-black transition-all shrink-0 shadow-sm border border-amber-500/40"
+        >
+          <svg id="reload-icon" class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.6" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+          </svg>
+          <span class="hidden sm:inline">Actualizar stock</span>
+          <span class="sm:hidden">Stock</span>
+        </button>
+      </div>
+
+      <!-- Fila 2: Accesos rápidos con salto de línea automático (todos visibles en celular) -->
+      <div class="flex flex-wrap items-center gap-1.5 pt-1.5 border-t border-slate-200">
+        <span class="text-[10px] font-black uppercase tracking-wider text-amber-700 shrink-0 mr-0.5">⚡ Ir a:</span>
+        <div id="jump-bar" class="flex flex-wrap items-center gap-1.5">
+          <!-- Botones de salto Intro y Grupos A..H generados dinámicamente -->
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== 3. CONTENIDO PRINCIPAL ==================== -->
+  <main class="max-w-7xl mx-auto px-2.5 sm:px-4 pt-3 space-y-3">
+
+    <!-- Indicador de carga CSV en vivo -->
+    <div id="loading-banner" class="hidden rounded-2xl bg-amber-50 border border-amber-300 text-amber-900 px-4 py-3 flex items-center justify-center gap-2.5 text-sm font-bold shadow-sm">
+      <svg class="w-4 h-4 animate-spin text-amber-600" fill="none" viewBox="0 0 24 24" aria-hidden="true">
+        <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+        <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v4a4 4 0 00-4 4H4z"></path>
+      </svg>
+      <span>Cargando stock en vivo desde Google Sheets...</span>
+    </div>
+
+    <!-- Banner de error si falla el enlace CSV -->
+    <div id="error-banner" class="hidden rounded-2xl bg-rose-50 border border-rose-200 p-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+      <div class="flex items-start gap-2.5 text-rose-900">
+        <svg class="w-5 h-5 text-rose-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
+        </svg>
+        <div class="text-xs sm:text-sm">
+          <p class="font-bold text-rose-800">No se pudo cargar tu Google Sheets CSV</p>
+          <p id="error-detail" class="text-rose-700 mt-0.5">Se mantiene el catálogo local para que puedas seguir seleccionando tus faltantes.</p>
+        </div>
+      </div>
+      <button
+        id="retry-load-btn"
+        type="button"
+        class="px-3.5 py-2 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-xs font-bold shrink-0 transition-colors"
+      >
+        Reintentar
+      </button>
+    </div>
+
+    <!-- ==================== HERO DE FÚTBOL CON OPCIÓN DE INCLUIR IMAGEN DEL ÁLBUM ==================== -->
+    <section class="relative overflow-hidden rounded-2xl bg-gradient-to-br from-white via-emerald-50/40 to-amber-50/60 border-2 border-amber-300/75 shadow-lg p-4 sm:p-5">
+      <!-- Líneas sutiles de campo de fútbol (círculo central + banda media) -->
+      <div class="absolute inset-0 turf-stripes pointer-events-none"></div>
+      <svg class="absolute right-[-40px] top-1/2 -translate-y-1/2 w-72 h-72 text-emerald-600/[0.08] pointer-events-none" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true">
+        <line x1="100" y1="0" x2="100" y2="200" />
+        <circle cx="100" cy="100" r="62" />
+        <circle cx="100" cy="100" r="5" fill="currentColor" />
+      </svg>
+      <div class="absolute -left-16 -top-16 w-56 h-56 rounded-full bg-amber-400/15 blur-3xl pointer-events-none"></div>
+
+      <div class="relative flex flex-col sm:flex-row items-center gap-4 sm:gap-6">
+        <!-- Marco de portada vertical 3:4 (lee imgclubes/portada.jpg + botón Subir foto local) -->
+        <div class="flex flex-col items-center gap-2 shrink-0">
+          <button
+            id="cover-card-btn"
+            type="button"
+            title="Haz clic para ampliar la portada del álbum"
+            class="group relative w-36 sm:w-44 aspect-[3/4] rounded-2xl overflow-hidden border-2 border-amber-500/80 bg-gradient-to-br from-slate-950 via-emerald-950 to-amber-950 trophy-cover-glow transition-transform hover:scale-[1.03] active:scale-[0.98]"
+          >
+            <!-- Arte de respaldo SVG temático Mundial de Clubes si aún no se sube la foto -->
+            <div id="album-cover-fallback" class="absolute inset-0 flex flex-col items-center justify-center p-3 text-center">
+              <div class="w-16 h-16 rounded-2xl bg-trophy-400/15 border border-trophy-400/55 flex items-center justify-center text-trophy-300 mb-2 shadow-inner">
+                <svg class="w-10 h-10" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M18 3h-2V2H8v1H6a2 2 0 00-2 2v2a4 4 0 003.2 3.92A5.01 5.01 0 0011 14.9V18H8v2h8v-2h-3v-3.1a5.01 5.01 0 003.8-3.98A4 4 0 0020 7V5a2 2 0 00-2-2zM6 7V5h2v4.65A2 2 0 016 7zm12 0a2 2 0 01-2 2.65V5h2v2z" />
+                </svg>
+              </div>
+              <span class="text-[11px] font-black tracking-wider text-trophy-300 uppercase leading-tight">MUNDIAL DE</span>
+              <span class="text-xs font-black tracking-widest text-white uppercase leading-tight">CLUBES 2025</span>
+              <span class="text-[10px] font-bold text-emerald-300 uppercase mt-0.5">PANINI</span>
+              <span class="mt-2 px-2 py-0.5 rounded bg-black/75 border border-trophy-500/40 text-[9px] font-semibold text-trophy-200 leading-tight">
+                imgclubes/portada.jpg
+              </span>
+            </div>
+
+            <!-- Imagen real cargada desde carpeta imgclubes/ o vista previa local -->
+            <img
+              id="album-cover-img"
+              src=""
+              alt="Portada del álbum Mundial de Clubes 2025 Panini"
+              class="hidden absolute inset-0 w-full h-full object-cover"
+            />
+
+            <!-- Insignia inferior para ampliar -->
+            <span class="absolute bottom-2 inset-x-2 py-1 px-2 rounded-lg bg-black/80 backdrop-blur-sm border border-trophy-400/50 text-[10px] font-bold text-trophy-200 opacity-95 group-hover:opacity-100 group-hover:bg-trophy-400 group-hover:text-black transition-all flex items-center justify-center gap-1">
+              <svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M11 8v6m-3-3h6m5-1a7 7 0 11-14 0 7 7 0 0114 0z" />
+              </svg>
+              <span>Ampliar portada</span>
+            </span>
+          </button>
+
+          <!-- Controles para subir vista previa de la foto del álbum o restaurar carpeta imgclubes/ -->
+          <div class="flex items-center gap-1.5 w-36 sm:w-44 justify-center">
+            <label
+              for="cover-upload-input"
+              class="flex-1 inline-flex items-center justify-center gap-1 px-2.5 py-2 rounded-lg bg-slate-900 hover:bg-amber-400 hover:text-black border border-slate-800 text-amber-300 text-[10px] font-bold cursor-pointer transition-colors shadow-sm"
+              title="Seleccionar una imagen local para mostrar como portada"
+            >
+              <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12" />
+              </svg>
+              <span>Subir foto</span>
+            </label>
+            <input id="cover-upload-input" type="file" accept="image/*" class="hidden" />
+            <button
+              id="cover-reset-btn"
+              type="button"
+              title="Restaurar portada desde imgclubes/"
+              class="hidden px-2.5 py-2 rounded-lg bg-slate-200 hover:bg-rose-600 hover:text-white border border-slate-300 text-slate-700 text-[10px] font-bold transition-colors"
+            >
+              ↺
+            </button>
+          </div>
+          <span id="cover-status-pill" class="text-[10px] font-mono text-slate-500 text-center max-w-[176px] truncate">
+            imgclubes/portada.jpg
+          </span>
+        </div>
+
+        <!-- Resumen e información principal del álbum -->
+        <div class="flex-1 text-center sm:text-left space-y-3 min-w-0">
+          <div class="flex flex-wrap items-center justify-center sm:justify-start gap-1.5">
+            <span class="px-2.5 py-0.5 rounded-full bg-slate-950 text-amber-300 text-[10px] font-black tracking-wider uppercase shadow-sm">
+              PANINI OFICIAL
+            </span>
+            <span class="px-2.5 py-0.5 rounded-full bg-emerald-100 border border-emerald-300 text-emerald-800 text-[10px] font-extrabold uppercase">
+              558 FIGURITAS TOTALES
+            </span>
+            <span class="px-2.5 py-0.5 rounded-full bg-sky-100 border border-sky-300 text-sky-800 text-[10px] font-extrabold uppercase">
+              +8 SPANISH UPDATE (BIS)
+            </span>
+          </div>
+
+          <h2 class="text-2xl sm:text-3xl font-black tracking-tight text-slate-900 leading-tight">
+            Álbum <span class="text-amber-600">Mundial de Clubes</span> <span class="text-emerald-600">2025</span>
+          </h2>
+
+          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed max-w-2xl">
+            Completa los 32 clubes de los <strong class="text-emerald-700">Grupos A al H</strong> más la sección <strong class="text-amber-700">Intro (1–4)</strong>:
+            <strong class="text-slate-900">450 Normales</strong>,
+            <strong class="text-amber-700">100 Foil ★</strong> y
+            <strong class="text-sky-700">8 Spanish Update (83bis, 85bis, 89bis, 481bis, 482bis, 483bis, 486bis, 494bis)</strong>.
+            Para fijar la portada al subir tu web, guarda tu imagen en <code class="px-1.5 py-0.5 rounded bg-slate-100 border border-slate-300 text-slate-800 font-semibold text-[11px]">imgclubes/portada.jpg</code> (600 × 800 px recomendado).
+          </p>
+
+          <!-- Accesos rápidos del Hero -->
+          <div class="flex flex-wrap items-center justify-center sm:justify-start gap-2 pt-1">
+            <button
+              id="hero-jump-foil"
+              type="button"
+              class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-amber-100 hover:bg-amber-400 hover:text-black border border-amber-400 text-amber-900 text-xs font-extrabold transition-all shadow-sm"
+            >
+              <span>★ Ver 100 Foil</span>
+            </button>
+            <button
+              id="hero-jump-bis"
+              type="button"
+              class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-sky-100 hover:bg-sky-500 hover:text-white border border-sky-400 text-sky-900 text-xs font-extrabold transition-all shadow-sm"
+            >
+              <span>🔄 Ver 8 Spanish Update</span>
+            </button>
+            <button
+              id="hero-jump-real"
+              type="button"
+              class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-emerald-100 hover:bg-emerald-600 hover:text-white border border-emerald-400 text-emerald-900 text-xs font-extrabold transition-all shadow-sm"
+            >
+              <span>🇪🇸 Real Madrid</span>
+            </button>
+            <button
+              id="hero-jump-miami"
+              type="button"
+              class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-900 hover:text-white border border-slate-300 text-slate-800 text-xs font-extrabold transition-all shadow-sm"
+            >
+              <span>🇺🇸 Inter Miami</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== BARRA DE HERRAMIENTAS: BUSCADOR, FILTROS Y LEYENDA ==================== -->
+    <section class="bg-white rounded-2xl border border-slate-200 border-t-4 border-t-amber-500 p-3 sm:p-4 shadow-sm space-y-2.5">
+      <!-- Buscador / Pegado rápido de faltantes -->
+      <div class="flex flex-col sm:flex-row gap-2">
+        <div class="relative flex-1">
+          <span class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-amber-600">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z" />
+            </svg>
+          </span>
+          <input
+            id="search-paste-input"
+            type="text"
+            placeholder="Buscar club/código o pegar lista: 1, 59, 83bis, 481bis, Boca, River, Real Madrid..."
+            class="w-full pl-9 pr-9 py-2.5 rounded-xl border border-slate-300 bg-slate-50 focus:bg-white focus:border-emerald-600 focus:ring-2 focus:ring-emerald-500/20 outline-none text-sm text-slate-900 placeholder:text-slate-400 transition-all"
+          />
+          <button
+            id="clear-input-btn"
+            type="button"
+            aria-label="Limpiar búsqueda"
+            class="hidden absolute inset-y-0 right-0 pr-3 flex items-center text-slate-400 hover:text-amber-600"
+          >
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+
+        <button
+          id="mark-list-btn"
+          type="button"
+          class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl bg-gradient-to-r from-emerald-600 to-emerald-500 hover:from-emerald-700 hover:to-emerald-600 active:scale-[0.99] text-white font-black text-xs sm:text-sm shadow-sm shadow-emerald-600/25 transition-all shrink-0"
+        >
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.8" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+          </svg>
+          <span>Marcar disponibles</span>
+        </button>
+      </div>
+
+      <!-- Aviso con el resultado del pegado rápido -->
+      <div id="paste-feedback" class="hidden rounded-xl bg-slate-50 border border-slate-200 p-2.5 text-xs space-y-1 relative">
+        <button
+          id="close-feedback-btn"
+          type="button"
+          aria-label="Cerrar aviso"
+          class="absolute top-2 right-2 p-1 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-200"
+        >
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+        <div id="paste-feedback-body" class="pr-6 space-y-1"></div>
+      </div>
+
+      <!-- Fila de filtros rápidos -->
+      <div class="flex flex-wrap items-center justify-between gap-2 pt-0.5">
+        <div id="filter-pills" class="flex flex-wrap items-center gap-1.5">
+          <!-- Filtros: Todas, Disponibles, Normal, Foil ★, Spanish Update, Seleccionadas -->
+        </div>
+        <span class="text-[11px] text-emerald-700 font-bold">
+          📱 5 por fila en celular · 9 en PC (todos visibles sin deslizar)
+        </span>
+      </div>
+
+      <!-- Leyenda compacta de tipos y estados -->
+      <div class="flex flex-wrap items-center justify-between gap-2 pt-1.5 border-t border-slate-200 text-[11px] font-semibold text-slate-700">
+        <div class="flex flex-wrap items-center gap-x-3.5 gap-y-1">
+          <span class="inline-flex items-center gap-1.5">
+            <span class="w-3.5 h-3.5 rounded bg-white border border-slate-300 inline-block"></span>
+            <span class="text-slate-800">Normal</span>
+          </span>
+          <span class="inline-flex items-center gap-1.5">
+            <span class="w-3.5 h-3.5 rounded bg-amber-100 border-2 border-amber-400 inline-block"></span>
+            <span class="text-amber-800">Foil ★</span>
+          </span>
+          <span class="inline-flex items-center gap-1.5">
+            <span class="w-3.5 h-3.5 rounded bg-sky-100 border-2 border-sky-500 inline-block"></span>
+            <span class="text-sky-800">Spanish Update (bis)</span>
+          </span>
+          <span class="inline-flex items-center gap-1.5">
+            <span class="w-3.5 h-3.5 rounded bg-emerald-500 border border-emerald-700 inline-block"></span>
+            <span class="text-emerald-800">Seleccionada</span>
+          </span>
+          <span class="inline-flex items-center gap-1.5">
+            <span class="w-3.5 h-3.5 rounded bg-slate-200 border border-slate-300 inline-block opacity-75"></span>
+            <span class="text-slate-500">Agotada</span>
+          </span>
+        </div>
+        <span class="text-[11px] text-slate-500 font-medium">
+          Toca cualquier número o código para sumarlo a tu pedido
+        </span>
+      </div>
+    </section>
+
+    <!-- ==================== LISTA COMPLETA DE CLUBES (558 FIGURITAS) ==================== -->
+    <section aria-label="Lista completa del Álbum Mundial de Clubes 2025 Panini">
+      <div class="bg-white rounded-2xl border border-slate-200 shadow-md overflow-hidden">
+        <div id="rows-container" class="divide-y divide-slate-200">
+          <!-- Intro + 32 clubes de los Grupos A..H generados dinámicamente -->
+        </div>
+      </div>
+
+      <!-- Estado vacío si no hay coincidencias -->
+      <div id="empty-state" class="hidden mt-3 bg-white rounded-2xl border border-slate-200 p-8 text-center shadow-sm">
+        <div class="w-11 h-11 rounded-2xl bg-amber-100 text-amber-700 border border-amber-300 flex items-center justify-center mx-auto mb-2.5">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z" />
+          </svg>
+        </div>
+        <h2 class="text-sm font-bold text-slate-900">No hay figuritas que coincidan</h2>
+        <p class="text-xs text-slate-500 mt-1">Prueba quitando el filtro activo o limpiando tu búsqueda.</p>
+        <button
+          id="reset-filters-btn"
+          type="button"
+          class="mt-3 px-4 py-2 rounded-xl bg-slate-900 hover:bg-amber-400 hover:text-black text-amber-300 text-xs font-black transition-colors"
+        >
+          Mostrar todo el álbum
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== 4. BARRA INFERIOR FIJA (STICKY BAR) ==================== -->
+  <footer class="fixed bottom-0 inset-x-0 z-40 bg-black/95 backdrop-blur-md text-white shadow-[0_-10px_30px_rgba(0,0,0,0.9)]">
+    <div class="h-1 w-full cwc-ribbon"></div>
+    <div class="max-w-7xl mx-auto px-3 sm:px-4 py-2.5 sm:py-3">
+      <div class="flex items-center justify-between gap-2 sm:gap-4">
+        <!-- Resumen interactivo del pedido -->
+        <button
+          id="open-detail-btn"
+          type="button"
+          class="flex items-center gap-2.5 sm:gap-3 text-left rounded-xl p-1.5 -ml-1.5 hover:bg-white/5 transition-colors min-w-0"
+          title="Ver detalle de tu pedido"
+        >
+          <div class="relative w-11 h-11 rounded-xl bg-arena-850 border border-trophy-400/55 text-trophy-300 flex items-center justify-center shrink-0 shadow-sm">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
+            </svg>
+            <span id="sticky-count" class="absolute -top-1.5 -right-1.5 min-w-[22px] h-5 px-1 rounded-full bg-emerald-400 border border-black text-black text-[11px] font-black flex items-center justify-center shadow-sm">
+              0
+            </span>
+          </div>
+          <div class="min-w-0">
+            <div class="flex flex-wrap items-center gap-x-1.5 gap-y-0.5">
+              <span class="text-[11px] font-medium text-slate-400">
+                Suma: <span id="sticky-subtotal" class="font-semibold text-slate-400 line-through">S/ 0.00</span>
+              </span>
+              <span id="sticky-discount-pill" class="inline-flex items-center px-1.5 py-0.5 rounded-md bg-trophy-400 text-black text-[10px] font-black">
+                Descuento 20% (-S/ 0.00)
+              </span>
+            </div>
+            <div class="flex items-baseline gap-2 mt-0.5">
+              <p id="sticky-total" class="text-base sm:text-lg font-black text-emerald-300 leading-tight truncate">
+                S/ 0.00
+              </p>
+              <span class="text-[11px] font-bold text-trophy-300 underline shrink-0">Ver detalle</span>
+            </div>
+          </div>
+        </button>
+
+        <!-- Acciones: Limpiar + Enviar por WhatsApp -->
+        <div class="flex items-center gap-2 shrink-0">
+          <button
+            id="clear-selection-btn"
+            type="button"
+            disabled
+            class="px-3 py-2.5 rounded-xl border border-slate-700 text-slate-200 hover:text-trophy-300 hover:border-trophy-400/60 hover:bg-trophy-500/10 disabled:opacity-35 disabled:pointer-events-none text-xs sm:text-sm font-bold transition-colors"
+          >
+            Limpiar
+          </button>
+
+          <button
+            id="whatsapp-btn"
+            type="button"
+            class="inline-flex items-center justify-center gap-2 px-4 sm:px-5 py-2.5 sm:py-3 rounded-xl bg-gradient-to-r from-emerald-400 to-green-500 hover:from-trophy-400 hover:to-amber-400 active:scale-95 text-black font-black text-xs sm:text-sm shadow-lg shadow-emerald-500/25 transition-all"
+          >
+            <svg class="w-5 h-5 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.391c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.828 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.172.109-1.891-.125-.438-.141-1-.328-1.719-.641-3.016-1.313-4.984-4.359-5.141-4.563-.141-.203-1.219-1.625-1.219-3.109s.766-2.203 1.047-2.5c.281-.297.609-.375.813-.375.203 0 .406.016.578.016.188 0 .438-.078.688.516.25.609.859 2.094.938 2.25.078.156.125.344.031.547-.094.203-.156.328-.313.5-.156.172-.313.391-.453.516-.156.141-.313.297-.141.594.172.297.766 1.266 1.656 2.063 1.141 1.016 2.109 1.328 2.406 1.484.297.156.469.125.641-.078.172-.203.75-.875.953-1.172.203-.297.406-.25.672-.156.266.094 1.719.813 2.016.953.297.156.5.219.578.344.078.125.078.734-.172 1.438z" />
+            </svg>
+            <span class="hidden sm:inline">Enviar pedido por WhatsApp</span>
+            <span class="sm:hidden">Pedir</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== 5. MODAL DE DETALLE DEL PEDIDO ==================== -->
+  <div id="detail-modal" class="hidden fixed inset-0 z-50 flex items-end sm:items-center justify-center p-0 sm:p-4 bg-slate-950/75 backdrop-blur-sm">
+    <div class="bg-white w-full sm:max-w-lg rounded-t-3xl sm:rounded-2xl shadow-2xl max-h-[86vh] flex flex-col overflow-hidden border border-slate-200">
+      <div class="h-1.5 w-full cwc-ribbon shrink-0"></div>
+      <div class="px-5 py-4 bg-gradient-to-r from-slate-950 via-emerald-950 to-slate-900 text-white flex items-center justify-between">
+        <div>
+          <h3 class="text-base font-black tracking-tight text-amber-300">🏆 Detalle de tu pedido</h3>
+          <p id="modal-count-label" class="text-xs text-emerald-300 font-semibold">0 figuritas seleccionadas</p>
+        </div>
+        <button
+          id="close-detail-btn"
+          type="button"
+          class="p-2 rounded-xl text-slate-300 hover:text-white hover:bg-white/10 transition-colors"
+          aria-label="Cerrar detalle"
+        >
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div id="modal-body" class="p-4 sm:p-5 overflow-y-auto space-y-2.5 flex-1 bg-slate-50"></div>
+
+      <div class="px-5 py-4 bg-white border-t border-slate-200 space-y-3">
+        <div class="space-y-1.5 text-xs sm:text-sm">
+          <div class="flex items-center justify-between text-slate-600">
+            <span>Subtotal</span>
+            <span id="modal-subtotal" class="font-semibold text-slate-900">S/ 0.00</span>
+          </div>
+          <div id="modal-discount-row" class="flex items-center justify-between text-rose-600 font-bold">
+            <span id="modal-discount-label">Descuento (20%)</span>
+            <span id="modal-discount">-S/ 0.00</span>
+          </div>
+          <div class="pt-2 border-t border-slate-200 flex items-center justify-between text-base font-black text-slate-900">
+            <span>Total a pagar</span>
+            <span id="modal-total" class="text-emerald-700">S/ 0.00</span>
+          </div>
+        </div>
+        <div class="grid grid-cols-2 gap-2.5">
+          <button
+            id="copy-order-btn"
+            type="button"
+            class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 border border-slate-300 text-slate-900 text-sm font-bold transition-colors"
+          >
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+            </svg>
+            <span>Copiar texto</span>
+          </button>
+          <button
+            id="modal-whatsapp-btn"
+            type="button"
+            class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-sm font-black transition-colors"
+          >
+            <span>Enviar por WhatsApp</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== 6. MODAL DE CONFIRMACIÓN PARA LIMPIAR ==================== -->
+  <div id="confirm-clear-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/70 backdrop-blur-sm">
+    <div class="bg-white border border-slate-200 w-full max-w-sm rounded-2xl shadow-2xl p-5 space-y-4">
+      <div class="flex items-start gap-3">
+        <div class="w-10 h-10 rounded-xl bg-rose-50 border border-rose-200 text-rose-600 flex items-center justify-center shrink-0">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
+          </svg>
+        </div>
+        <div>
+          <h3 class="text-base font-bold text-slate-900">¿Limpiar toda tu selección?</h3>
+          <p class="text-xs text-slate-500 mt-1">Se desmarcarán todas las figuritas que elegiste en la lista.</p>
+        </div>
+      </div>
+      <div class="flex justify-end gap-2">
+        <button
+          id="cancel-clear-btn"
+          type="button"
+          class="px-4 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-sm font-semibold transition-colors"
+        >
+          Cancelar
+        </button>
+        <button
+          id="confirm-clear-btn"
+          type="button"
+          class="px-4 py-2 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-sm font-bold transition-colors"
+        >
+          Sí, limpiar
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== 7. MODAL LIGHTBOX PARA AMPLIAR LA PORTADA ==================== -->
+  <div id="cover-lightbox-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/85 backdrop-blur-sm">
+    <div class="relative max-w-md w-full bg-white border-2 border-amber-400 rounded-2xl p-3 shadow-2xl space-y-2.5">
+      <button
+        id="close-lightbox-btn"
+        type="button"
+        aria-label="Cerrar vista ampliada"
+        class="absolute -top-3 -right-3 w-9 h-9 rounded-full bg-slate-900 border border-amber-400 text-amber-300 hover:bg-amber-400 hover:text-black flex items-center justify-center shadow-lg transition-colors"
+      >
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.6" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+      <div class="aspect-[3/4] w-full rounded-xl overflow-hidden bg-slate-100 flex items-center justify-center border border-slate-200">
+        <img id="lightbox-cover-img" src="" alt="Portada ampliada Mundial de Clubes 2025 Panini" class="w-full h-full object-contain" />
+      </div>
+      <p id="lightbox-caption" class="text-xs font-bold text-slate-800 text-center">
+        Mundial de Clubes 2025 — Panini · Portada oficial
+      </p>
+    </div>
+  </div>
+
+  <!-- ==================== 8. NOTIFICACIÓN FLOTANTE (TOAST) ==================== -->
+  <div id="toast" class="pointer-events-none fixed top-24 left-1/2 -translate-x-1/2 z-50 opacity-0 transition-opacity duration-200">
+    <div id="toast-content" class="px-4 py-2.5 rounded-xl bg-black border-2 border-trophy-400 text-emerald-300 text-xs sm:text-sm font-extrabold shadow-2xl whitespace-nowrap"></div>
+  </div>
+
+  <!-- ==================== 9. LÓGICA JAVASCRIPT ==================== -->
+  <script>
+    /* =========================================================================
+       1. CONFIGURACIÓN PRINCIPAL — EDITA SOLO ESTE BLOQUE
+       ========================================================================= */
+    const CONFIG = {
+      nombreAlbum: "Mundial de Clubes 2025 — Panini",
+      // Número de WhatsApp con código de país, sin "+" ni espacios (Perú: "51999330699")
+      whatsapp: "51999330699",
+      moneda: "S/",
+      // Carpeta y nombre de portada del álbum (detecta automáticamente .jpg, .jpeg, .png, .webp)
+      carpetaImagenes: "imgclubes/",
+      imagenPortada: "portada.jpg",
+      // Precios por defecto (se usan si una fila de Google Sheets no especifica precio)
+      precioNormal: 1.00,
+      precioFoil: 3.00,
+      precioUpdate: 4.00,
+      // Porcentaje de descuento promocional sobre el subtotal (usa 0 para desactivar)
+      descuentoPorcentaje: 20,
+      // Fecha límite de la oferta (AAAA-MM-DDTHH:MM:SS). Al vencer pasa a 0% automáticamente.
+      ofertaFin: "2027-01-31T23:59:00",
+      // Enlace CSV publicado desde Google Sheets:
+      // Archivo → Compartir → Publicar en la web → Valores separados por comas (.csv)
+      // Columnas esperadas: codigo, grupo, equipo, tipo, precio, stock
+      // >>> PEGA AQUÍ TU ENLACE CSV DE GOOGLE SHEETS <<<
+      sheetCsvUrl: ""
+    };
+
+    /* =========================================================================
+       2. PALETA DE ESTILOS POR GRUPO (INTRO + GRUPOS A..H — ALTO CONTRASTE EN BLANCO)
+       ========================================================================= */
+    const GROUP_STYLES = {
+      INTRO: {
+        badgeBg: "bg-amber-400 text-slate-950",
+        jumpBtn: "bg-amber-400 hover:bg-amber-500 text-slate-950 border-amber-500 shadow-sm",
+        rowTint: "bg-amber-50/75",
+        stickyTint: "bg-amber-50",
+        borderLeft: "border-l-amber-500",
+        headerBg: "from-amber-400 via-yellow-300 to-amber-500 border-amber-500 text-slate-950",
+        headerCountClass: "bg-black/10 text-slate-900",
+        headerTitle: "★ INTRO — MUNDIAL DE CLUBES 2025 (1–4)"
+      },
+      A: {
+        badgeBg: "bg-emerald-600 text-white",
+        jumpBtn: "bg-emerald-600 hover:bg-emerald-700 text-white border-emerald-700 shadow-sm",
+        rowTint: "bg-emerald-50/45",
+        stickyTint: "bg-emerald-50/90",
+        borderLeft: "border-l-emerald-600",
+        headerBg: "from-emerald-700 via-emerald-600 to-teal-700 border-emerald-700 text-white",
+        headerCountClass: "bg-white/20 text-white",
+        headerTitle: "⚽ GRUPO A — PALMEIRAS · PORTO · AL AHLY · INTER MIAMI"
+      },
+      B: {
+        badgeBg: "bg-sky-600 text-white",
+        jumpBtn: "bg-sky-600 hover:bg-sky-700 text-white border-sky-700 shadow-sm",
+        rowTint: "bg-sky-50/50",
+        stickyTint: "bg-sky-50/90",
+        borderLeft: "border-l-sky-600",
+        headerBg: "from-sky-700 via-sky-600 to-blue-700 border-sky-700 text-white",
+        headerCountClass: "bg-white/20 text-white",
+        headerTitle: "⚽ GRUPO B — PSG · ATLÉTICO · BOTAFOGO · SEATTLE"
+      },
+      C: {
+        badgeBg: "bg-orange-500 text-white",
+        jumpBtn: "bg-orange-500 hover:bg-orange-600 text-white border-orange-600 shadow-sm",
+        rowTint: "bg-orange-50/45",
+        stickyTint: "bg-orange-50/90",
+        borderLeft: "border-l-orange-500",
+        headerBg: "from-amber-600 via-orange-500 to-amber-700 border-orange-600 text-white",
+        headerCountClass: "bg-white/20 text-white",
+        headerTitle: "⚽ GRUPO C — BAYERN · AUCKLAND · BOCA · BENFICA"
+      },
+      D: {
+        badgeBg: "bg-rose-600 text-white",
+        jumpBtn: "bg-rose-600 hover:bg-rose-700 text-white border-rose-700 shadow-sm",
+        rowTint: "bg-rose-50/40",
+        stickyTint: "bg-rose-50/85",
+        borderLeft: "border-l-rose-600",
+        headerBg: "from-rose-700 via-rose-600 to-red-700 border-rose-700 text-white",
+        headerCountClass: "bg-white/20 text-white",
+        headerTitle: "⚽ GRUPO D — FLAMENGO · ESPÉRANCE · CHELSEA · LEÓN"
+      },
+      E: {
+        badgeBg: "bg-teal-600 text-white",
+        jumpBtn: "bg-teal-600 hover:bg-teal-700 text-white border-teal-700 shadow-sm",
+        rowTint: "bg-teal-50/45",
+        stickyTint: "bg-teal-50/90",
+        borderLeft: "border-l-teal-600",
+        headerBg: "from-teal-700 via-teal-600 to-emerald-700 border-teal-700 text-white",
+        headerCountClass: "bg-white/20 text-white",
+        headerTitle: "⚽ GRUPO E — RIVER PLATE · URAWA · MONTERREY · INTER"
+      },
+      F: {
+        badgeBg: "bg-lime-600 text-white",
+        jumpBtn: "bg-lime-600 hover:bg-lime-700 text-white border-lime-700 shadow-sm",
+        rowTint: "bg-lime-50/50",
+        stickyTint: "bg-lime-50/90",
+        borderLeft: "border-l-lime-600",
+        headerBg: "from-lime-700 via-green-600 to-emerald-700 border-lime-700 text-white",
+        headerCountClass: "bg-white/20 text-white",
+        headerTitle: "⚽ GRUPO F — FLUMINENSE · DORTMUND · ULSAN · MAMELODI"
+      },
+      G: {
+        badgeBg: "bg-indigo-600 text-white",
+        jumpBtn: "bg-indigo-600 hover:bg-indigo-700 text-white border-indigo-700 shadow-sm",
+        rowTint: "bg-indigo-50/45",
+        stickyTint: "bg-indigo-50/90",
+        borderLeft: "border-l-indigo-600",
+        headerBg: "from-indigo-700 via-indigo-600 to-blue-800 border-indigo-700 text-white",
+        headerCountClass: "bg-white/20 text-white",
+        headerTitle: "⚽ GRUPO G — MAN. CITY · WYDAD · AL-AIN · JUVENTUS"
+      },
+      H: {
+        badgeBg: "bg-slate-900 text-amber-300",
+        jumpBtn: "bg-slate-900 hover:bg-amber-500 hover:text-black text-amber-300 border-slate-900 shadow-sm",
+        rowTint: "bg-yellow-50/55",
+        stickyTint: "bg-yellow-50",
+        borderLeft: "border-l-amber-500",
+        headerBg: "from-slate-950 via-amber-800 to-amber-600 border-slate-900 text-amber-200",
+        headerCountClass: "bg-white/15 text-amber-100",
+        headerTitle: "⚽ GRUPO H — REAL MADRID · AL-HILAL · PACHUCA · SALZBOURG"
+      }
+    };
+
+    /* =========================================================================
+       3. ESTRUCTURA EXACTA DEL ÁLBUM MUNDIAL DE CLUBES 2025 (558 FIGURITAS)
+       - 1–550 regulares (450 Normal + 100 Foil)
+       - 8 Spanish Update (bis):
+         · Atlético de Madrid: 83bis, 85bis, 89bis
+         · Real Madrid CF: 481bis, 482bis, 483bis, 486bis, 494bis
+       ========================================================================= */
+    const TEAMS_BLUEPRINT = [
+      // INTRO (4 — todas foil)
+      { id: "INTRO", anchorId: "INTRO", groupId: "INTRO", flag: "🏆", name: "Intro", start: 1, end: 4, foils: [1, 2, 3, 4], bis: [], isLastInGroup: true },
+
+      // GRUPO A (5–61)
+      { id: "PALMEIRAS", groupId: "A", flag: "🇧🇷", name: "SE Palmeiras", start: 5, end: 22, foils: [16, 19, 22], bis: [] },
+      { id: "PORTO", groupId: "A", flag: "🇵🇹", name: "FC Porto", start: 23, end: 40, foils: [34, 37, 40], bis: [] },
+      { id: "AL-AHLY", groupId: "A", flag: "🇪🇬", name: "Al Ahly FC", start: 41, end: 58, foils: [52, 55, 58], bis: [] },
+      { id: "INTER-MIAMI", anchorId: "INTER-MIAMI", groupId: "A", flag: "🇺🇸", name: "Inter Miami CF", start: 59, end: 61, foils: [59, 60, 61], bis: [], isLastInGroup: true },
+
+      // GRUPO B (62–118 + 3 bis Atlético)
+      { id: "PSG", groupId: "B", flag: "🇫🇷", name: "Paris Saint-Germain", start: 62, end: 79, foils: [73, 76, 79], bis: [] },
+      { id: "ATLETICO", groupId: "B", flag: "🇪🇸", name: "Atlético de Madrid", start: 80, end: 97, foils: [91, 94, 97], bis: [83, 85, 89] },
+      { id: "BOTAFOGO", groupId: "B", flag: "🇧🇷", name: "Botafogo", start: 98, end: 115, foils: [109, 112, 115], bis: [] },
+      { id: "SEATTLE", groupId: "B", flag: "🇺🇸", name: "Seattle Sounders FC", start: 116, end: 118, foils: [116, 117, 118], bis: [], isLastInGroup: true },
+
+      // GRUPO C (119–190)
+      { id: "BAYERN", groupId: "C", flag: "🇩🇪", name: "FC Bayern München", start: 119, end: 136, foils: [130, 133, 136], bis: [] },
+      { id: "AUCKLAND", groupId: "C", flag: "🇳🇿", name: "Auckland City FC", start: 137, end: 154, foils: [148, 151, 154], bis: [] },
+      { id: "BOCA", groupId: "C", flag: "🇦🇷", name: "CA Boca Juniors", start: 155, end: 172, foils: [166, 169, 172], bis: [] },
+      { id: "BENFICA", groupId: "C", flag: "🇵🇹", name: "SL Benfica", start: 173, end: 190, foils: [184, 187, 190], bis: [], isLastInGroup: true },
+
+      // GRUPO D (191–262)
+      { id: "FLAMENGO", groupId: "D", flag: "🇧🇷", name: "CR Flamengo", start: 191, end: 208, foils: [202, 205, 208], bis: [] },
+      { id: "ESPERANCE", groupId: "D", flag: "🇹🇳", name: "Espérance sportive de Tunis", start: 209, end: 226, foils: [220, 223, 226], bis: [] },
+      { id: "CHELSEA", groupId: "D", flag: "🏴󠁧󠁢󠁥󠁮󠁧󠁿", name: "Chelsea FC", start: 227, end: 244, foils: [238, 241, 244], bis: [] },
+      { id: "LEON", groupId: "D", flag: "🇲🇽", name: "Club León", start: 245, end: 262, foils: [256, 259, 262], bis: [], isLastInGroup: true },
+
+      // GRUPO E (263–334)
+      { id: "RIVER", groupId: "E", flag: "🇦🇷", name: "CA River Plate", start: 263, end: 280, foils: [274, 277, 280], bis: [] },
+      { id: "URAWA", groupId: "E", flag: "🇯🇵", name: "Urawa Red Diamonds", start: 281, end: 298, foils: [292, 295, 298], bis: [] },
+      { id: "MONTERREY", groupId: "E", flag: "🇲🇽", name: "CF Monterrey", start: 299, end: 316, foils: [310, 313, 316], bis: [] },
+      { id: "INTER", groupId: "E", flag: "🇮🇹", name: "FC Internazionale Milano", start: 317, end: 334, foils: [328, 331, 334], bis: [], isLastInGroup: true },
+
+      // GRUPO F (335–406)
+      { id: "FLUMINENSE", groupId: "F", flag: "🇧🇷", name: "Fluminense FC", start: 335, end: 352, foils: [346, 349, 352], bis: [] },
+      { id: "DORTMUND", groupId: "F", flag: "🇩🇪", name: "Borussia Dortmund", start: 353, end: 370, foils: [364, 367, 370], bis: [] },
+      { id: "ULSAN", groupId: "F", flag: "🇰🇷", name: "Ulsan HD FC", start: 371, end: 388, foils: [382, 385, 388], bis: [] },
+      { id: "MAMELODI", groupId: "F", flag: "🇿🇦", name: "Mamelodi Sundowns FC", start: 389, end: 406, foils: [400, 403, 406], bis: [], isLastInGroup: true },
+
+      // GRUPO G (407–478)
+      { id: "MAN-CITY", groupId: "G", flag: "🏴󠁧󠁢󠁥󠁮󠁧󠁿", name: "Manchester City", start: 407, end: 424, foils: [418, 421, 424], bis: [] },
+      { id: "WYDAD", groupId: "G", flag: "🇲🇦", name: "Wydad AC", start: 425, end: 442, foils: [436, 439, 442], bis: [] },
+      { id: "AL-AIN", groupId: "G", flag: "🇦🇪", name: "Al-Ain FC", start: 443, end: 460, foils: [454, 457, 460], bis: [] },
+      { id: "JUVENTUS", groupId: "G", flag: "🇮🇹", name: "Juventus FC", start: 461, end: 478, foils: [472, 475, 478], bis: [], isLastInGroup: true },
+
+      // GRUPO H (479–550 + 5 bis Real Madrid)
+      { id: "REAL-MADRID", anchorId: "REAL-MADRID", groupId: "H", flag: "🇪🇸", name: "Real Madrid CF", start: 479, end: 496, foils: [490, 493, 496], bis: [481, 482, 483, 486, 494] },
+      { id: "AL-HILAL", groupId: "H", flag: "🇸🇦", name: "Al-Hilal", start: 497, end: 514, foils: [508, 511, 514], bis: [] },
+      { id: "PACHUCA", groupId: "H", flag: "🇲🇽", name: "CF Pachuca", start: 515, end: 532, foils: [526, 529, 532], bis: [] },
+      { id: "SALZBOURG", groupId: "H", flag: "🇦🇹", name: "Red Bull Salzbourg", start: 533, end: 550, foils: [544, 547, 550], bis: [], isLastInGroup: true }
+    ];
+
+    const VALID_BIS_CODES = new Set([
+      "83bis", "85bis", "89bis",
+      "481bis", "482bis", "483bis", "486bis", "494bis"
+    ]);
+
+    const JUMP_TARGETS = [
+      { id: "INTRO", label: "★ Intro" },
+      { id: "A", label: "Grupo A" },
+      { id: "B", label: "Grupo B" },
+      { id: "C", label: "Grupo C" },
+      { id: "D", label: "Grupo D" },
+      { id: "E", label: "Grupo E" },
+      { id: "F", label: "Grupo F" },
+      { id: "G", label: "Grupo G" },
+      { id: "H", label: "Grupo H" }
+    ];
+
+    const STORAGE_KEY = "mundial_clubes_2025_panini_v1";
+
+    /* =========================================================================
+       4. ESTADO GLOBAL Y REFERENCIAS AL DOM
+       ========================================================================= */
+    const state = {
+      rows: [],
+      items: [],
+      itemMap: new Map(),
+      selected: new Set(),
+      filter: "all", // "all" | "available" | "normal" | "foil" | "update" | "selected"
+      searchRaw: "",
+      isLiveStock: false,
+      isLoading: false,
+      offerExpired: false,
+      offerTimerId: null,
+      activeCoverSrc: "",
+      coverLoadToken: 0
+    };
+
+    const dom = {
+      offerBanner: document.getElementById("offer-banner"),
+      offerTitle: document.getElementById("offer-title"),
+      offerEndDate: document.getElementById("offer-end-date"),
+      offerCountdownLabel: document.getElementById("offer-countdown-label"),
+      offerCountdownWrap: document.getElementById("offer-countdown-wrap"),
+      offerExpiredBadge: document.getElementById("offer-expired-badge"),
+      cdDays: document.getElementById("cd-days"),
+      cdHours: document.getElementById("cd-hours"),
+      cdMinutes: document.getElementById("cd-minutes"),
+      cdSeconds: document.getElementById("cd-seconds"),
+      albumTitle: document.getElementById("album-title"),
+      stockSourceBadge: document.getElementById("stock-source-badge"),
+      stockAvailableText: document.getElementById("stock-available-text"),
+      stockOutText: document.getElementById("stock-out-text"),
+      lastUpdatedLabel: document.getElementById("last-updated-label"),
+      reloadStockBtn: document.getElementById("reload-stock-btn"),
+      reloadIcon: document.getElementById("reload-icon"),
+      jumpBar: document.getElementById("jump-bar"),
+      loadingBanner: document.getElementById("loading-banner"),
+      errorBanner: document.getElementById("error-banner"),
+      errorDetail: document.getElementById("error-detail"),
+      retryLoadBtn: document.getElementById("retry-load-btn"),
+      coverCardBtn: document.getElementById("cover-card-btn"),
+      albumCoverImg: document.getElementById("album-cover-img"),
+      albumCoverFallback: document.getElementById("album-cover-fallback"),
+      coverStatusPill: document.getElementById("cover-status-pill"),
+      coverUploadInput: document.getElementById("cover-upload-input"),
+      coverResetBtn: document.getElementById("cover-reset-btn"),
+      heroJumpFoil: document.getElementById("hero-jump-foil"),
+      heroJumpBis: document.getElementById("hero-jump-bis"),
+      heroJumpReal: document.getElementById("hero-jump-real"),
+      heroJumpMiami: document.getElementById("hero-jump-miami"),
+      searchPasteInput: document.getElementById("search-paste-input"),
+      clearInputBtn: document.getElementById("clear-input-btn"),
+      markListBtn: document.getElementById("mark-list-btn"),
+      pasteFeedback: document.getElementById("paste-feedback"),
+      pasteFeedbackBody: document.getElementById("paste-feedback-body"),
+      closeFeedbackBtn: document.getElementById("close-feedback-btn"),
+      filterPills: document.getElementById("filter-pills"),
+      rowsContainer: document.getElementById("rows-container"),
+      emptyState: document.getElementById("empty-state"),
+      resetFiltersBtn: document.getElementById("reset-filters-btn"),
+      openDetailBtn: document.getElementById("open-detail-btn"),
+      stickyCount: document.getElementById("sticky-count"),
+      stickySubtotal: document.getElementById("sticky-subtotal"),
+      stickyDiscountPill: document.getElementById("sticky-discount-pill"),
+      stickyTotal: document.getElementById("sticky-total"),
+      clearSelectionBtn: document.getElementById("clear-selection-btn"),
+      whatsappBtn: document.getElementById("whatsapp-btn"),
+      detailModal: document.getElementById("detail-modal"),
+      closeDetailBtn: document.getElementById("close-detail-btn"),
+      modalCountLabel: document.getElementById("modal-count-label"),
+      modalBody: document.getElementById("modal-body"),
+      modalSubtotal: document.getElementById("modal-subtotal"),
+      modalDiscountRow: document.getElementById("modal-discount-row"),
+      modalDiscountLabel: document.getElementById("modal-discount-label"),
+      modalDiscount: document.getElementById("modal-discount"),
+      modalTotal: document.getElementById("modal-total"),
+      copyOrderBtn: document.getElementById("copy-order-btn"),
+      modalWhatsappBtn: document.getElementById("modal-whatsapp-btn"),
+      confirmClearModal: document.getElementById("confirm-clear-modal"),
+      cancelClearBtn: document.getElementById("cancel-clear-btn"),
+      confirmClearBtn: document.getElementById("confirm-clear-btn"),
+      coverLightboxModal: document.getElementById("cover-lightbox-modal"),
+      closeLightboxBtn: document.getElementById("close-lightbox-btn"),
+      lightboxCoverImg: document.getElementById("lightbox-cover-img"),
+      lightboxCaption: document.getElementById("lightbox-caption"),
+      toast: document.getElementById("toast"),
+      toastContent: document.getElementById("toast-content")
+    };
+
+    let toastTimer = null;
+
+    /* =========================================================================
+       5. CARGA DE PORTADA DESDE imgclubes/ + SUBIDA LOCAL EN NAVEGADOR
+       ========================================================================= */
+    function showLoadedCover(src, label, isCustomUpload = false) {
+      state.activeCoverSrc = src;
+      dom.albumCoverImg.src = src;
+      dom.albumCoverImg.classList.remove("hidden");
+      dom.albumCoverFallback.classList.add("hidden");
+      dom.lightboxCoverImg.src = src;
+      dom.lightboxCaption.textContent = `${CONFIG.nombreAlbum} · ${label}`;
+      dom.coverStatusPill.textContent = label;
+      dom.coverResetBtn.classList.toggle("hidden", !isCustomUpload);
+    }
+
+    function showFallbackCover() {
+      state.activeCoverSrc = "";
+      dom.albumCoverImg.src = "";
+      dom.albumCoverImg.classList.add("hidden");
+      dom.albumCoverFallback.classList.remove("hidden");
+      dom.coverStatusPill.textContent = `${CONFIG.carpetaImagenes}${CONFIG.imagenPortada}`;
+      dom.coverResetBtn.classList.add("hidden");
+    }
+
+    function tryLoadCoverCandidates(candidates, token) {
+      if (token !== state.coverLoadToken) return;
+      if (!candidates || candidates.length === 0) {
+        showFallbackCover();
+        return;
+      }
+
+      const [currentUrl, ...rest] = candidates;
+      const probe = new Image();
+      probe.onload = () => {
+        if (token !== state.coverLoadToken) return;
+        showLoadedCover(currentUrl, currentUrl, false);
+      };
+      probe.onerror = () => {
+        if (token !== state.coverLoadToken) return;
+        tryLoadCoverCandidates(rest, token);
+      };
+      probe.src = currentUrl;
+    }
+
+    function initAlbumCover() {
+      state.coverLoadToken++;
+      const token = state.coverLoadToken;
+      const rawFolder = String(CONFIG.carpetaImagenes || "imgclubes/").trim();
+      const folder = rawFolder.endsWith("/") ? rawFolder : `${rawFolder}/`;
+      const rawFile = String(CONFIG.imagenPortada || "portada.jpg").trim();
+
+      showFallbackCover();
+      if (!rawFile) return;
+
+      if (/^https?:\/\//i.test(rawFile)) {
+        tryLoadCoverCandidates([rawFile], token);
+        return;
+      }
+
+      // En vistas previas inline (about:, data:, blob:) evita errores de red innecesarios
+      if (/^(about|data|blob):/i.test(window.location.protocol)) {
+        return;
+      }
+
+      const prefix = rawFile.startsWith(folder) ? "" : folder;
+      const dotIdx = rawFile.lastIndexOf(".");
+      const baseName = dotIdx !== -1 ? rawFile.slice(0, dotIdx) : rawFile;
+      const originalExt = dotIdx !== -1 ? rawFile.slice(dotIdx) : ".jpg";
+
+      const extensions = [
+        originalExt,
+        ".jpg", ".jpeg", ".png", ".webp",
+        ".JPG", ".JPEG", ".PNG", ".WEBP"
+      ];
+      const uniqueCandidates = [];
+      const seen = new Set();
+
+      extensions.forEach((ext) => {
+        const fullPath = `${prefix}${baseName}${ext}`;
+        if (!seen.has(fullPath)) {
+          seen.add(fullPath);
+          uniqueCandidates.push(fullPath);
+        }
+      });
+
+      tryLoadCoverCandidates(uniqueCandidates, token);
+    }
+
+    function handleCoverFileUpload(event) {
+      try {
+        const file = event.target.files && event.target.files[0];
+        if (!file) return;
+        if (!file.type || !file.type.startsWith("image/")) {
+          showToast("Selecciona un archivo de imagen válido (JPG, PNG o WebP)");
+          event.target.value = "";
+          return;
+        }
+
+        const reader = new FileReader();
+        reader.onload = (e) => {
+          const dataUrl = e.target && e.target.result ? String(e.target.result) : "";
+          if (!dataUrl) {
+            showToast("No se pudo leer la imagen seleccionada");
+            return;
+          }
+          state.coverLoadToken++;
+          showLoadedCover(dataUrl, `Vista previa: ${file.name}`, true);
+          showToast("Portada del álbum cargada");
+        };
+        reader.onerror = () => showToast("Error al leer el archivo de imagen");
+        reader.readAsDataURL(file);
+      } catch (err) {
+        showToast("No se pudo abrir la imagen");
+      }
+    }
+
+    /* =========================================================================
+       6. UTILIDADES, NORMALIZADOR Y CONSTRUCCIÓN DEL ÁLBUM (558 FIGURITAS)
+       ========================================================================= */
+    function formatMoney(amount) {
+      return `${CONFIG.moneda} ${Number(amount).toFixed(2)}`;
+    }
+
+    function normalizeText(value) {
+      return String(value || "")
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .toLowerCase()
+        .trim();
+    }
+
+    function escapeHtml(value) {
+      return String(value || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    /**
+     * Normalizador flexible para Mundial de Clubes 2025:
+     * - Regulares: "1", "01", "001" .. "550" -> "1" .. "550"
+     * - Spanish Update: "83bis", "83 bis", "83-BIS", "083bis", "481bis", etc. -> "83bis", "481bis"
+     */
+    function normalizeAlbumCode(raw) {
+      if (!raw) return null;
+      const cleaned = String(raw)
+        .toLowerCase()
+        .trim()
+        .replace(/[\s\-_#]+/g, "");
+
+      if (!cleaned) return null;
+
+      // Spanish Update (bis)
+      const bisMatch = cleaned.match(/^0*(\d{1,3})bis$/);
+      if (bisMatch) {
+        const candidate = `${parseInt(bisMatch[1], 10)}bis`;
+        return VALID_BIS_CODES.has(candidate) ? candidate : null;
+      }
+
+      // Regulares 1..550
+      const numMatch = cleaned.match(/^0*(\d{1,3})$/);
+      if (numMatch) {
+        const n = parseInt(numMatch[1], 10);
+        if (n >= 1 && n <= 550) return String(n);
+      }
+
+      return null;
+    }
+
+    /**
+     * Construye los 558 stickers exactos respetando el tipo oficial de la lista:
+     * - tipo: "normal" | "foil" | "update"
+     * En modo local (useInitialStock = true), el stock es determinístico (sin azar).
+     */
+    function buildBaseAlbum(useInitialStock = true) {
+      const rows = [];
+      const items = [];
+      const itemMap = new Map();
+      let order = 0;
+
+      TEAMS_BLUEPRINT.forEach((team) => {
+        const foilSet = new Set(team.foils);
+        const bisSet = new Set(team.bis);
+        const teamItems = [];
+
+        const pushSticker = (code, tipo) => {
+          order++;
+          const defaultPrice =
+            tipo === "update"
+              ? CONFIG.precioUpdate
+              : tipo === "foil"
+                ? CONFIG.precioFoil
+                : CONFIG.precioNormal;
+
+          const defaultStock = useInitialStock
+            ? ((order * 7 + (tipo === "foil" ? 3 : 1)) % 5 === 0 ? 0 : ((order + code.length) % 4) + 1)
+            : 0;
+
+          const item = {
+            code,
+            shortLabel: code,
+            rowId: team.id,
+            teamName: team.name,
+            teamFlag: team.flag,
+            groupId: team.groupId,
+            tipo, // "normal" | "foil" | "update"
+            isFoil: tipo === "foil",
+            isUpdate: tipo === "update",
+            price: defaultPrice,
+            stock: defaultStock,
+            available: defaultStock > 0,
+            order
+          };
+
+          items.push(item);
+          itemMap.set(code, item);
+          teamItems.push(item);
+        };
+
+        for (let n = team.start; n <= team.end; n++) {
+          pushSticker(String(n), foilSet.has(n) ? "foil" : "normal");
+          if (bisSet.has(n)) {
+            pushSticker(`${n}bis`, "update");
+          }
+        }
+
+        const foilCount = teamItems.filter((it) => it.tipo === "foil").length;
+        const bisCount = teamItems.filter((it) => it.tipo === "update").length;
+
+        rows.push({
+          ...team,
+          rangeLabel: `${team.start}–${team.end}${bisCount > 0 ? ` + ${bisCount} bis` : ""}`,
+          foilCount,
+          bisCount,
+          items: teamItems
+        });
+      });
+
+      return { rows, items, itemMap };
+    }
+
+    function showToast(message) {
+      dom.toastContent.textContent = message;
+      dom.toast.classList.remove("opacity-0");
+      dom.toast.classList.add("opacity-100");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        dom.toast.classList.remove("opacity-100");
+        dom.toast.classList.add("opacity-0");
+      }, 2400);
+    }
+
+    function saveSelection() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(Array.from(state.selected)));
+      } catch (err) {
+        // Ignorar si localStorage está restringido
+      }
+    }
+
+    function restoreSelection() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return;
+        const parsed = JSON.parse(raw);
+        if (!Array.isArray(parsed)) return;
+        parsed.forEach((code) => {
+          const item = state.itemMap.get(code);
+          if (item && item.available) state.selected.add(code);
+        });
+      } catch (err) {
+        // Ignorar errores de almacenamiento
+      }
+    }
+
+    function pruneUnavailableSelection() {
+      let removed = 0;
+      state.selected.forEach((code) => {
+        const item = state.itemMap.get(code);
+        if (!item || !item.available) {
+          state.selected.delete(code);
+          removed++;
+        }
+      });
+      if (removed > 0) {
+        saveSelection();
+        showToast(`Se quitaron ${removed} figurita(s) agotadas de tu selección`);
+      }
+    }
+
+    /* =========================================================================
+       7. PARSER CSV ROBUSTO Y CONEXIÓN EN VIVO A GOOGLE SHEETS
+       ========================================================================= */
+    function detectDelimiter(csvText) {
+      const firstLine = csvText.split(/\r?\n/).find((l) => l.trim().length > 0) || "";
+      let inQuotes = false;
+      let commas = 0;
+      let semicolons = 0;
+      for (let i = 0; i < firstLine.length; i++) {
+        const ch = firstLine[i];
+        if (ch === '"') inQuotes = !inQuotes;
+        else if (!inQuotes) {
+          if (ch === ",") commas++;
+          else if (ch === ";") semicolons++;
+        }
+      }
+      return semicolons > commas ? ";" : ",";
+    }
+
+    function parseCsv(csvText) {
+      const cleanText = csvText.replace(/^\uFEFF/, "");
+      const delimiter = detectDelimiter(cleanText);
+      const rows = [];
+      let currentRow = [];
+      let currentField = "";
+      let inQuotes = false;
+
+      for (let i = 0; i < cleanText.length; i++) {
+        const ch = cleanText[i];
+        const next = cleanText[i + 1];
+
+        if (inQuotes) {
+          if (ch === '"' && next === '"') {
+            currentField += '"';
+            i++;
+          } else if (ch === '"') {
+            inQuotes = false;
+          } else {
+            currentField += ch;
+          }
+        } else {
+          if (ch === '"') {
+            inQuotes = true;
+          } else if (ch === delimiter) {
+            currentRow.push(currentField.trim());
+            currentField = "";
+          } else if (ch === "\r" && next === "\n") {
+            currentRow.push(currentField.trim());
+            rows.push(currentRow);
+            currentRow = [];
+            currentField = "";
+            i++;
+          } else if (ch === "\n" || ch === "\r") {
+            currentRow.push(currentField.trim());
+            rows.push(currentRow);
+            currentRow = [];
+            currentField = "";
+          } else {
+            currentField += ch;
+          }
+        }
+      }
+
+      if (currentField.length > 0 || currentRow.length > 0) {
+        currentRow.push(currentField.trim());
+        rows.push(currentRow);
+      }
+
+      return rows.filter((row) => row.some((cell) => cell !== ""));
+    }
+
+    function parsePrice(rawValue, tipo) {
+      const cleaned = String(rawValue || "")
+        .replace(/[^\d.,-]/g, "")
+        .replace(",", ".");
+      const parsed = parseFloat(cleaned);
+      if (Number.isFinite(parsed) && parsed > 0) return parsed;
+      if (tipo === "update") return CONFIG.precioUpdate;
+      if (tipo === "foil") return CONFIG.precioFoil;
+      return CONFIG.precioNormal;
+    }
+
+    function parseStock(rawValue) {
+      const norm = normalizeText(rawValue);
+      if (!norm) return 0;
+      if (["si", "yes", "true", "disponible", "ok", "x", "hay"].includes(norm)) return 1;
+      if (["no", "false", "agotada", "agotado", "sin stock", "-"].includes(norm)) return 0;
+      const numeric = parseInt(norm.replace(/[^\d-]/g, ""), 10);
+      return Number.isFinite(numeric) && numeric > 0 ? numeric : 0;
+    }
+
+    function updateStockSourceBadge(isLive) {
+      state.isLiveStock = isLive;
+      if (isLive) {
+        dom.stockSourceBadge.className =
+          "inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] sm:text-[11px] font-bold bg-emerald-100 text-emerald-900 border border-emerald-300";
+        dom.stockSourceBadge.innerHTML =
+          '<span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>Stock en vivo';
+      } else {
+        dom.stockSourceBadge.className =
+          "inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] sm:text-[11px] font-bold bg-emerald-50 text-emerald-800 border border-emerald-300";
+        dom.stockSourceBadge.innerHTML =
+          '<span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>Catálogo Oficial';
+      }
+    }
+
+    function applyCsvToAlbum(csvRows) {
+      if (!csvRows || csvRows.length < 2) {
+        throw new Error("La hoja CSV está vacía o no contiene filas de datos.");
+      }
+
+      const headers = csvRows[0].map((h) => normalizeText(h));
+      const idxCode = headers.findIndex((h) =>
+        ["codigo", "code", "numero", "num", "nro", "n", "figurita", "figura", "id"].includes(h)
+      );
+      const idxTipo = headers.findIndex((h) =>
+        ["tipo", "clase", "especial", "rareza", "variante"].includes(h)
+      );
+      const idxPrecio = headers.findIndex((h) =>
+        ["precio", "valor", "costo", "price"].includes(h)
+      );
+      const idxStock = headers.findIndex((h) =>
+        ["stock", "cantidad", "cant", "disponible", "estado", "qty"].includes(h)
+      );
+
+      if (idxCode === -1) {
+        throw new Error('No se encontró la columna "codigo" (o "numero") en la fila 1 de tu Google Sheet.');
+      }
+
+      const base = buildBaseAlbum(false);
+      let matched = 0;
+
+      for (let r = 1; r < csvRows.length; r++) {
+        const row = csvRows[r];
+        const code = normalizeAlbumCode(row[idxCode]);
+        if (!code) continue;
+
+        const item = base.itemMap.get(code);
+        if (!item) continue;
+
+        const rawTipo = idxTipo !== -1 ? normalizeText(row[idxTipo]) : "";
+        let tipo = item.tipo;
+        if (rawTipo) {
+          if (rawTipo.includes("update") || rawTipo.includes("spanish") || rawTipo.includes("bis")) {
+            tipo = "update";
+          } else if (
+            rawTipo.includes("foil") ||
+            rawTipo.includes("esp") ||
+            rawTipo.includes("dorad") ||
+            rawTipo.includes("holo") ||
+            rawTipo.includes("brill") ||
+            rawTipo.includes("escud")
+          ) {
+            tipo = "foil";
+          } else if (rawTipo.includes("norm") || rawTipo.includes("comun") || rawTipo.includes("basic")) {
+            tipo = "normal";
+          }
+        }
+
+        const price = parsePrice(idxPrecio !== -1 ? row[idxPrecio] : "", tipo);
+        const stock = idxStock !== -1 ? parseStock(row[idxStock]) : 1;
+
+        item.tipo = tipo;
+        item.isFoil = tipo === "foil";
+        item.isUpdate = tipo === "update";
+        item.price = price;
+        item.stock = stock;
+        item.available = stock > 0;
+        matched++;
+      }
+
+      if (matched === 0) {
+        throw new Error("No se encontraron códigos válidos del Mundial de Clubes 2025 (1–550 o 83bis–494bis).");
+      }
+
+      return base;
+    }
+
+    function normalizeSheetCsvUrl(rawUrl) {
+      const trimmed = String(rawUrl || "").trim();
+      if (!trimmed) return "";
+
+      if (/output=csv|format=csv/i.test(trimmed)) return trimmed;
+
+      const gidMatch = trimmed.match(/[#?&]gid=(\d+)/i);
+      const gid = gidMatch ? gidMatch[1] : "";
+
+      // Si se pegó el enlace "pubhtml", lo convierte automáticamente a CSV
+      const pubHtmlMatch = trimmed.match(/https:\/\/docs\.google\.com\/spreadsheets\/d\/e\/([^/?#]+)\/pubhtml/i);
+      if (pubHtmlMatch) {
+        return `https://docs.google.com/spreadsheets/d/e/${pubHtmlMatch[1]}/pub?output=csv${gid ? `&single=true&gid=${gid}` : ""}`;
+      }
+
+      // Si se pegó un enlace de edición compartido públicamente, intenta exportarlo como CSV
+      const editMatch = trimmed.match(/https:\/\/docs\.google\.com\/spreadsheets\/d\/([a-zA-Z0-9_-]+)\/(?:edit|view|copy)/i);
+      if (editMatch) {
+        return `https://docs.google.com/spreadsheets/d/${editMatch[1]}/export?format=csv${gid ? `&gid=${gid}` : ""}`;
+      }
+
+      return trimmed;
+    }
+
+    async function loadStock(isManualReload = false) {
+      const url = normalizeSheetCsvUrl(CONFIG.sheetCsvUrl);
+      dom.errorBanner.classList.add("hidden");
+
+      if (!url) {
+        const base = buildBaseAlbum(true);
+        state.rows = base.rows;
+        state.items = base.items;
+        state.itemMap = base.itemMap;
+        updateStockSourceBadge(false);
+        if (!isManualReload) restoreSelection();
+        pruneUnavailableSelection();
+        renderAll();
+        if (isManualReload) showToast("Catálogo actualizado");
+        return;
+      }
+
+      state.isLoading = true;
+      dom.loadingBanner.classList.remove("hidden");
+      dom.reloadIcon.classList.add("animate-spin");
+      dom.reloadStockBtn.disabled = true;
+
+      try {
+        const sep = url.includes("?") ? "&" : "?";
+        const response = await fetch(`${url}${sep}_t=${Date.now()}`, { cache: "no-store" });
+        if (!response.ok) throw new Error(`El servidor respondió con código ${response.status}.`);
+
+        const csvText = await response.text();
+        if (csvText.trim().startsWith("<!DOCTYPE") || csvText.trim().startsWith("<html")) {
+          throw new Error("El enlace devolvió HTML en lugar de CSV. Usa Archivo → Compartir → Publicar en la web → CSV.");
+        }
+
+        const parsedRows = parseCsv(csvText);
+        const liveData = applyCsvToAlbum(parsedRows);
+
+        state.rows = liveData.rows;
+        state.items = liveData.items;
+        state.itemMap = liveData.itemMap;
+        updateStockSourceBadge(true);
+
+        if (!isManualReload) restoreSelection();
+        pruneUnavailableSelection();
+
+        const now = new Date();
+        dom.lastUpdatedLabel.textContent = `· Act. ${String(now.getHours()).padStart(2, "0")}:${String(now.getMinutes()).padStart(2, "0")}`;
+        dom.lastUpdatedLabel.classList.remove("hidden");
+
+        renderAll();
+        if (isManualReload) showToast("Stock actualizado en vivo");
+      } catch (err) {
+        dom.errorDetail.textContent =
+          err && err.message ? err.message : "Verifica que tu hoja esté publicada como CSV.";
+        dom.errorBanner.classList.remove("hidden");
+
+        if (state.items.length === 0) {
+          const fallback = buildBaseAlbum(true);
+          state.rows = fallback.rows;
+          state.items = fallback.items;
+          state.itemMap = fallback.itemMap;
+          updateStockSourceBadge(false);
+          restoreSelection();
+          pruneUnavailableSelection();
+          renderAll();
+        }
+      } finally {
+        state.isLoading = false;
+        dom.loadingBanner.classList.add("hidden");
+        dom.reloadIcon.classList.remove("animate-spin");
+        dom.reloadStockBtn.disabled = false;
+      }
+    }
+
+    /* =========================================================================
+       8. BANNER DE OFERTA, CONTADOR REGRESIVO Y MENSAJE DE WHATSAPP
+       ========================================================================= */
+    function parseOfferEndDate() {
+      if (!CONFIG.ofertaFin) return null;
+      const d = new Date(CONFIG.ofertaFin);
+      return Number.isNaN(d.getTime()) ? null : d;
+    }
+
+    function formatOfferEndDate(date) {
+      const meses = [
+        "enero", "febrero", "marzo", "abril", "mayo", "junio",
+        "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"
+      ];
+      return `Termina el ${date.getDate()} de ${meses[date.getMonth()]} de ${date.getFullYear()} a las ${String(date.getHours()).padStart(2, "0")}:${String(date.getMinutes()).padStart(2, "0")}`;
+    }
+
+    function getActiveDiscountPercent() {
+      const configured = Number(CONFIG.descuentoPorcentaje);
+      if (!Number.isFinite(configured) || configured <= 0) return 0;
+      if (state.offerExpired) return 0;
+      return configured;
+    }
+
+    function applyExpiredOfferUI() {
+      dom.offerBanner.classList.remove("from-[#041F14]", "via-[#0B3D28]", "to-[#3B2A04]", "border-trophy-400/80");
+      dom.offerBanner.classList.add("from-zinc-950", "via-zinc-900", "to-zinc-900", "border-zinc-700");
+      dom.offerTitle.textContent = "Oferta finalizada";
+      dom.offerTitle.classList.remove("text-white");
+      dom.offerTitle.classList.add("text-zinc-400");
+      dom.offerEndDate.textContent = "El período promocional ha concluido.";
+      dom.offerCountdownLabel.classList.add("hidden");
+      dom.offerCountdownWrap.classList.add("hidden");
+      dom.offerExpiredBadge.classList.remove("hidden");
+    }
+
+    function updateOfferCountdown() {
+      const configured = Number(CONFIG.descuentoPorcentaje);
+      const endDate = parseOfferEndDate();
+      if (!Number.isFinite(configured) || configured <= 0 || !endDate) {
+        dom.offerBanner.classList.add("hidden");
+        return;
+      }
+
+      const diffMs = endDate.getTime() - Date.now();
+      if (diffMs <= 0) {
+        const wasActive = !state.offerExpired;
+        state.offerExpired = true;
+        applyExpiredOfferUI();
+        if (state.offerTimerId) {
+          clearInterval(state.offerTimerId);
+          state.offerTimerId = null;
+        }
+        if (wasActive) {
+          renderStickyBar();
+          if (!dom.detailModal.classList.contains("hidden")) renderDetailModal();
+        }
+        return;
+      }
+
+      const totalSec = Math.floor(diffMs / 1000);
+      dom.cdDays.textContent = String(Math.floor(totalSec / 86400)).padStart(2, "0");
+      dom.cdHours.textContent = String(Math.floor((totalSec % 86400) / 3600)).padStart(2, "0");
+      dom.cdMinutes.textContent = String(Math.floor((totalSec % 3600) / 60)).padStart(2, "0");
+      dom.cdSeconds.textContent = String(totalSec % 60).padStart(2, "0");
+    }
+
+    function initOfferBanner() {
+      const configured = Number(CONFIG.descuentoPorcentaje);
+      const endDate = parseOfferEndDate();
+      if (!Number.isFinite(configured) || configured <= 0 || !endDate) {
+        dom.offerBanner.classList.add("hidden");
+        return;
+      }
+      dom.offerTitle.textContent = `OFERTA "DESCUENTO ${configured}%"`;
+      dom.offerEndDate.textContent = formatOfferEndDate(endDate);
+      updateOfferCountdown();
+      if (!state.offerExpired) {
+        state.offerTimerId = setInterval(updateOfferCountdown, 1000);
+      }
+    }
+
+    function getOrderSummary() {
+      const grouped = [];
+      let totalCount = 0;
+      let normalCount = 0;
+      let foilCount = 0;
+      let updateCount = 0;
+      let subtotal = 0;
+
+      state.rows.forEach((row) => {
+        const chosen = row.items.filter((it) => state.selected.has(it.code) && it.available);
+        if (chosen.length > 0) {
+          const secSub = chosen.reduce((acc, it) => acc + it.price, 0);
+          grouped.push({
+            id: row.id,
+            groupId: row.groupId,
+            flag: row.flag,
+            name: row.name,
+            items: chosen,
+            subtotal: secSub
+          });
+          chosen.forEach((it) => {
+            totalCount++;
+            subtotal += it.price;
+            if (it.tipo === "foil") foilCount++;
+            else if (it.tipo === "update") updateCount++;
+            else normalCount++;
+          });
+        }
+      });
+
+      const discountPercent = getActiveDiscountPercent();
+      const discountAmount = subtotal * (discountPercent / 100);
+      const totalPrice = Math.max(0, subtotal - discountAmount);
+
+      return {
+        grouped,
+        totalCount,
+        normalCount,
+        foilCount,
+        updateCount,
+        subtotal,
+        discountPercent,
+        discountAmount,
+        totalPrice
+      };
+    }
+
+    function buildWhatsAppMessage() {
+      const summary = getOrderSummary();
+      if (summary.totalCount === 0) return "";
+
+      const lines = [];
+      lines.push(`¡Hola! ⚽🏆 Quisiera hacer un pedido para el *${CONFIG.nombreAlbum}*:`);
+      lines.push("");
+
+      summary.grouped.forEach((g) => {
+        const codes = g.items
+          .map((it) => (it.tipo === "foil" ? `${it.code}⭐` : it.tipo === "update" ? `${it.code}🔄` : it.code))
+          .join(", ");
+        lines.push(`• *${g.name}:* ${codes}`);
+      });
+
+      lines.push("");
+      lines.push(`📦 *Cantidad total:* ${summary.totalCount} fig. (${summary.normalCount} normal · ${summary.foilCount} foil · ${summary.updateCount} update)`);
+      lines.push(`💵 *Subtotal:* ${formatMoney(summary.subtotal)}`);
+      if (summary.discountPercent > 0) {
+        lines.push(`🏷️ *Descuento ${summary.discountPercent}%:* -${formatMoney(summary.discountAmount)}`);
+      }
+      lines.push(`💰 *Total a pagar:* ${formatMoney(summary.totalPrice)}`);
+      lines.push("");
+      lines.push("¿Me confirmas disponibilidad y forma de entrega? ¡Gracias!");
+
+      return lines.join("\n");
+    }
+
+    /* =========================================================================
+       9. RENDERIZADO DE ACCESOS, FILTROS, CUADRÍCULA ADAPTATIVA Y MODALES
+       ========================================================================= */
+    function renderJumpBar() {
+      dom.jumpBar.innerHTML = "";
+      JUMP_TARGETS.forEach((t) => {
+        const s = GROUP_STYLES[t.id];
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = `px-2.5 py-1 rounded-lg text-[11px] font-black border transition-all active:scale-95 shrink-0 ${s.jumpBtn}`;
+        btn.textContent = t.label;
+        btn.addEventListener("click", () => {
+          const target = document.getElementById(`group-anchor-${t.id}`);
+          if (target) {
+            target.scrollIntoView({ behavior: "smooth", block: "start" });
+          } else {
+            showToast(`No hay figuritas visibles en "${t.label}" con el filtro actual`);
+          }
+        });
+        dom.jumpBar.appendChild(btn);
+      });
+    }
+
+    function renderHeaderStats() {
+      let availableCount = 0;
+      let outCount = 0;
+      state.items.forEach((it) => {
+        if (it.available) availableCount++;
+        else outCount++;
+      });
+      dom.stockAvailableText.textContent = `${availableCount} disponibles`;
+      dom.stockOutText.textContent = `${outCount} agotadas`;
+    }
+
+    function renderFilterPills() {
+      const availableCount = state.items.filter((s) => s.available).length;
+      const normalCount = state.items.filter((s) => s.tipo === "normal").length;
+      const foilCount = state.items.filter((s) => s.tipo === "foil").length;
+      const updateCount = state.items.filter((s) => s.tipo === "update").length;
+      const selectedCount = state.selected.size;
+
+      const filters = [
+        { id: "all", label: "Todas", count: state.items.length },
+        { id: "available", label: "Disponibles", count: availableCount },
+        { id: "normal", label: "Normal", count: normalCount },
+        { id: "foil", label: "Foil ★", count: foilCount },
+        { id: "update", label: "Spanish Update", count: updateCount },
+        { id: "selected", label: "Seleccionadas", count: selectedCount }
+      ];
+
+      dom.filterPills.innerHTML = "";
+      filters.forEach((f) => {
+        const isActive = state.filter === f.id;
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = isActive
+          ? "inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-full bg-slate-950 text-amber-300 text-xs font-black transition-colors shadow-sm border border-slate-950"
+          : "inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-semibold transition-colors border border-slate-200";
+        btn.innerHTML = `<span>${f.label}</span><span class="px-1.5 rounded-full text-[10px] font-bold ${
+          isActive ? "bg-amber-400 text-black" : "bg-white text-slate-700 border border-slate-200"
+        }">${f.count}</span>`;
+        btn.addEventListener("click", () => {
+          state.filter = f.id;
+          renderFilterPills();
+          renderTableRows();
+        });
+        dom.filterPills.appendChild(btn);
+      });
+    }
+
+    function buildSearchMatcher(rawQuery) {
+      const q = rawQuery.trim();
+      if (!q) return null;
+
+      // Si el usuario escribe o pega múltiples códigos separados por comas o saltos de línea
+      const multiTokens = q.split(/[,;\n]+/).map((s) => s.trim()).filter(Boolean);
+      const exactCodes = new Set();
+      if (multiTokens.length > 1) {
+        multiTokens.forEach((tok) => {
+          const norm = normalizeAlbumCode(tok);
+          if (norm) exactCodes.add(norm);
+        });
+        if (exactCodes.size > 0) return (item) => exactCodes.has(item.code);
+      }
+
+      const normExact = normalizeAlbumCode(q);
+      const qLower = normalizeText(q);
+      const qCompact = q.toLowerCase().replace(/[\s\-_]+/g, "");
+
+      return (item) => {
+        if (normExact && item.code === normExact) return true;
+        if (item.code.toLowerCase().includes(qCompact)) return true;
+        if (normalizeText(item.teamName).includes(qLower)) return true;
+        if (qLower.length === 1 && item.groupId.toLowerCase() === qLower) return true;
+        if (qLower === "bis" && item.tipo === "update") return true;
+        if ((qLower === "update" || qLower === "spanish") && item.tipo === "update") return true;
+        if (qLower === "foil" && item.tipo === "foil") return true;
+        return false;
+      };
+    }
+
+    /**
+     * Genera cada casilla (mínimo 56px de alto) en estética luminosa Mundial de Clubes:
+     * - Normal: blanco puro + borde gris nítido + número negro + precio verde
+     * - Foil ★: brillo metálico dorado claro + borde ámbar + estrella superior
+     * - Spanish Update (bis): celeste brillante + borde azul cielo + micro-etiqueta "ESP"
+     * - Seleccionada: verde cancha sólido con texto blanco de máximo contraste
+     * - Agotada: gris claro atenuado y tachado
+     */
+    function createItemCell(item, isVisibleByFilter) {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.dataset.code = item.code;
+
+      const tipoLabel =
+        item.tipo === "update"
+          ? "Spanish Update"
+          : item.tipo === "foil"
+            ? "Foil ★"
+            : "Normal";
+      const stockLabel = item.available ? `Stock: ${item.stock}` : "Agotada";
+      const priceText = formatMoney(item.price);
+      btn.title = `${item.code} (${item.teamName} · ${tipoLabel}) · ${priceText} · ${stockLabel}`;
+
+      const isLongCode = item.shortLabel.length >= 5; // ej. 83bis, 481bis
+      const numSizeClass = isLongCode
+        ? "text-[11px] min-[380px]:text-xs sm:text-[13px] font-black tracking-tighter"
+        : "text-[13px] min-[380px]:text-sm sm:text-base font-black tracking-tight";
+
+      const baseSize =
+        "w-full min-w-0 min-h-[56px] px-0.5 sm:px-1 py-1.5 rounded-xl flex flex-col items-center justify-center leading-tight select-none transition-all";
+
+      if (!isVisibleByFilter) {
+        btn.disabled = true;
+        btn.className = `${baseSize} border border-dashed border-slate-200 bg-transparent text-slate-300 opacity-50 cursor-default`;
+        btn.innerHTML = `
+          <span class="text-xs font-semibold">${item.shortLabel}</span>
+          <span class="text-[9px] mt-0.5">—</span>
+        `;
+        return btn;
+      }
+
+      const isSelected = state.selected.has(item.code);
+
+      if (!item.available) {
+        btn.disabled = true;
+        btn.className = `${baseSize} relative bg-slate-100 border border-slate-200 text-slate-400 cursor-not-allowed opacity-75`;
+        btn.setAttribute("aria-label", `${item.code} agotada`);
+        btn.innerHTML = `
+          <span class="${numSizeClass} line-through font-bold">${item.shortLabel}</span>
+          <span class="text-[9px] min-[380px]:text-[10px] font-bold text-slate-500 mt-0.5">Agot.</span>
+        `;
+      } else if (isSelected) {
+        btn.className = `${baseSize} relative bg-emerald-500 hover:bg-emerald-600 active:scale-95 border-2 border-emerald-700 text-white shadow-sm`;
+        btn.setAttribute("aria-pressed", "true");
+        btn.setAttribute("aria-label", `${item.code} seleccionada, ${priceText}`);
+        btn.innerHTML = `
+          ${
+            item.tipo === "foil"
+              ? '<span class="absolute top-0.5 right-1 text-[8px] sm:text-[9px] leading-none text-amber-200" aria-hidden="true">★</span>'
+              : item.tipo === "update"
+                ? '<span class="absolute top-0.5 right-1 text-[7px] font-black leading-none text-sky-950 bg-sky-200/90 px-0.5 rounded" aria-hidden="true">ESP</span>'
+                : ""
+          }
+          <span class="${numSizeClass}">${item.shortLabel}</span>
+          <span class="text-[9px] min-[380px]:text-[10px] sm:text-[11px] font-extrabold text-emerald-50 mt-0.5 whitespace-nowrap tracking-tighter sm:tracking-normal">${priceText}</span>
+        `;
+      } else if (item.tipo === "update") {
+        btn.className = `${baseSize} relative bis-card-bg hover:border-sky-600 active:scale-95 border-2 border-sky-500 text-sky-950 shadow-sm`;
+        btn.setAttribute("aria-pressed", "false");
+        btn.setAttribute("aria-label", `${item.code} Spanish Update disponible, ${priceText}`);
+        btn.innerHTML = `
+          <span class="absolute top-0.5 right-1 text-[7px] font-black leading-none text-sky-700 uppercase" aria-hidden="true">ESP</span>
+          <span class="${numSizeClass} text-sky-950">${item.shortLabel}</span>
+          <span class="text-[9px] min-[380px]:text-[10px] sm:text-[11px] font-extrabold text-sky-700 mt-0.5 whitespace-nowrap tracking-tighter sm:tracking-normal">${priceText}</span>
+        `;
+      } else if (item.tipo === "foil") {
+        btn.className = `${baseSize} relative foil-card-bg hover:border-amber-600 active:scale-95 border-2 border-amber-400 text-amber-950 shadow-sm`;
+        btn.setAttribute("aria-pressed", "false");
+        btn.setAttribute("aria-label", `${item.code} foil disponible, ${priceText}`);
+        btn.innerHTML = `
+          <span class="absolute top-0.5 right-1 text-[8px] sm:text-[9px] leading-none text-amber-500" aria-hidden="true">★</span>
+          <span class="${numSizeClass} text-amber-950">${item.shortLabel}</span>
+          <span class="text-[9px] min-[380px]:text-[10px] sm:text-[11px] font-extrabold text-amber-700 mt-0.5 whitespace-nowrap tracking-tighter sm:tracking-normal">${priceText}</span>
+        `;
+      } else {
+        btn.className = `${baseSize} relative bg-white hover:bg-emerald-50/60 hover:border-emerald-600 active:scale-95 border border-slate-300 text-slate-900 shadow-sm`;
+        btn.setAttribute("aria-pressed", "false");
+        btn.setAttribute("aria-label", `${item.code} disponible, ${priceText}`);
+        btn.innerHTML = `
+          <span class="${numSizeClass} text-slate-900">${item.shortLabel}</span>
+          <span class="text-[9px] min-[380px]:text-[10px] sm:text-[11px] font-semibold text-emerald-700 mt-0.5 whitespace-nowrap tracking-tighter sm:tracking-normal">${priceText}</span>
+        `;
+      }
+
+      if (item.available) {
+        btn.addEventListener("click", () => toggleItem(item.code));
+      }
+
+      return btn;
+    }
+
+    /**
+     * Renderiza los 33 bloques (Intro + 32 clubes de los Grupos A–H).
+     * 100% visible en celular sin scroll horizontal oculto:
+     * - Bloques cortos (3 o 4): todos en 1 fila.
+     * - Clubes completos (18, 21, 23): 5 por fila en celular, 6 en tablet, 9 en PC (2 filas exactas para 18!).
+     */
+    function renderTableRows() {
+      dom.rowsContainer.innerHTML = "";
+      const searchMatcher = buildSearchMatcher(state.searchRaw);
+      const fragment = document.createDocumentFragment();
+
+      let visibleRowsCount = 0;
+      const insertedGroupHeaders = new Set();
+
+      state.rows.forEach((row) => {
+        const itemVisibility = row.items.map((item) => {
+          const isSel = state.selected.has(item.code);
+          if (state.filter === "available" && !item.available) return false;
+          if (state.filter === "normal" && item.tipo !== "normal") return false;
+          if (state.filter === "foil" && item.tipo !== "foil") return false;
+          if (state.filter === "update" && item.tipo !== "update") return false;
+          if (state.filter === "selected" && !isSel) return false;
+          if (searchMatcher && !searchMatcher(item)) return false;
+          return true;
+        });
+
+        if (!itemVisibility.some(Boolean)) return;
+        visibleRowsCount++;
+
+        const gStyle = GROUP_STYLES[row.groupId];
+
+        // Encabezado separador por Grupo (INTRO, A..H)
+        if (!insertedGroupHeaders.has(row.groupId)) {
+          insertedGroupHeaders.add(row.groupId);
+          const groupHeader = document.createElement("div");
+          groupHeader.id = `group-anchor-${row.groupId}`;
+          const topBorder = row.groupId === "INTRO" ? "" : "border-t-4 border-t-white";
+          groupHeader.className = `scroll-mt-44 sm:scroll-mt-36 lg:scroll-mt-32 px-3.5 py-2.5 bg-gradient-to-r ${gStyle.headerBg} ${topBorder} border-b flex flex-wrap items-center justify-between gap-1 text-xs font-black tracking-wide uppercase`;
+          const groupTotalItems = state.rows
+            .filter((r) => r.groupId === row.groupId)
+            .reduce((acc, r) => acc + r.items.length, 0);
+          groupHeader.innerHTML = `
+            <span>${gStyle.headerTitle}</span>
+            <span class="px-2 py-0.5 rounded-full text-[11px] font-bold normal-case ${gStyle.headerCountClass}">${groupTotalItems} figuritas</span>
+          `;
+          fragment.appendChild(groupHeader);
+        }
+
+        const selInRow = row.items.filter((it) => state.selected.has(it.code)).length;
+        const bottomDivider = row.isLastInGroup ? "border-b-4 border-b-slate-200" : "";
+
+        const rowEl = document.createElement("div");
+        if (row.anchorId) {
+          rowEl.id = `anchor-${row.anchorId}`;
+        }
+        rowEl.className = `scroll-mt-44 sm:scroll-mt-36 lg:scroll-mt-32 border-l-4 ${gStyle.borderLeft} ${gStyle.rowTint} ${bottomDivider} flex flex-col lg:flex-row lg:items-stretch`;
+
+        const metaEl = document.createElement("div");
+        metaEl.className = `px-3 py-2.5 lg:py-3 lg:w-[220px] shrink-0 flex items-center justify-between lg:flex-col lg:items-start lg:justify-center gap-2 border-b lg:border-b-0 lg:border-r border-slate-200/90 ${gStyle.stickyTint}`;
+
+        metaEl.innerHTML = `
+          <div class="flex items-center gap-2.5 min-w-0">
+            <span class="w-9 h-9 rounded-xl flex items-center justify-center font-black text-base shrink-0 shadow-sm bg-white border border-slate-200" aria-hidden="true">
+              ${row.flag}
+            </span>
+            <div class="min-w-0">
+              <div class="text-sm font-black text-slate-900 leading-tight tracking-tight truncate">${row.name}</div>
+              <div class="flex flex-wrap items-center gap-1 mt-0.5 text-[10px] font-bold">
+                <span class="text-slate-600">${row.items.length} fig.</span>
+                ${row.foilCount > 0 ? `<span class="px-1.5 py-0.5 rounded bg-amber-100 text-amber-900 border border-amber-300 leading-none">${row.foilCount} Foil</span>` : ""}
+                ${row.bisCount > 0 ? `<span class="px-1.5 py-0.5 rounded bg-sky-100 text-sky-900 border border-sky-300 leading-none">${row.bisCount} bis</span>` : ""}
+              </div>
+            </div>
+          </div>
+          <div class="flex items-center gap-1.5 lg:w-full lg:justify-between shrink-0">
+            <span class="lg:hidden text-[10px] font-bold text-slate-700 bg-white border border-slate-200 px-2 py-0.5 rounded-md shadow-sm">
+              ${row.rangeLabel}
+            </span>
+            ${
+              selInRow > 0
+                ? `<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-emerald-600 text-white text-[10px] font-black shadow-sm">${selInRow} selec.</span>`
+                : `<span class="hidden lg:inline-block text-[10px] font-semibold text-slate-500">N° ${row.rangeLabel}</span>`
+            }
+          </div>
+        `;
+
+        // Contenedor 100% visible sin scroll horizontal oculto
+        const gridWrap = document.createElement("div");
+        gridWrap.className = "flex-1 min-w-0 p-2 sm:p-2.5 flex items-center";
+
+        const grid = document.createElement("div");
+        if (row.items.length <= 4) {
+          grid.className = row.items.length === 3
+            ? "grid grid-cols-3 gap-1.5 w-full sm:max-w-[300px]"
+            : "grid grid-cols-4 gap-1.5 w-full sm:max-w-[400px]";
+        } else {
+          // 5 por fila en celular, 6 en tablet (3 filas exactas de 18), 9 en PC (2 filas exactas de 18)
+          grid.className = "grid grid-cols-5 sm:grid-cols-6 lg:grid-cols-9 gap-1 min-[380px]:gap-1.5 w-full";
+        }
+
+        for (let i = 0; i < row.items.length; i++) {
+          grid.appendChild(createItemCell(row.items[i], itemVisibility[i]));
+        }
+
+        gridWrap.appendChild(grid);
+        rowEl.appendChild(metaEl);
+        rowEl.appendChild(gridWrap);
+        fragment.appendChild(rowEl);
+      });
+
+      dom.rowsContainer.appendChild(fragment);
+      dom.emptyState.classList.toggle("hidden", visibleRowsCount > 0);
+    }
+
+    function renderStickyBar() {
+      const summary = getOrderSummary();
+      dom.stickyCount.textContent = summary.totalCount;
+      dom.stickySubtotal.textContent = formatMoney(summary.subtotal);
+
+      if (summary.discountPercent > 0) {
+        dom.stickyDiscountPill.textContent = `Descuento ${summary.discountPercent}% (-${formatMoney(summary.discountAmount)})`;
+        dom.stickyDiscountPill.classList.remove("hidden");
+        dom.stickySubtotal.classList.add("line-through");
+      } else {
+        dom.stickyDiscountPill.classList.add("hidden");
+        dom.stickySubtotal.classList.remove("line-through");
+      }
+
+      dom.stickyTotal.textContent = formatMoney(summary.totalPrice);
+      dom.clearSelectionBtn.disabled = summary.totalCount === 0;
+    }
+
+    function renderDetailModal() {
+      const summary = getOrderSummary();
+      dom.modalCountLabel.textContent = `${summary.totalCount} ${
+        summary.totalCount === 1 ? "figurita seleccionada" : "figuritas seleccionadas"
+      } (${summary.normalCount} normal · ${summary.foilCount} foil · ${summary.updateCount} update)`;
+      dom.modalSubtotal.textContent = formatMoney(summary.subtotal);
+
+      if (summary.discountPercent > 0) {
+        dom.modalDiscountLabel.textContent = `Descuento (${summary.discountPercent}%)`;
+        dom.modalDiscount.textContent = `-${formatMoney(summary.discountAmount)}`;
+        dom.modalDiscountRow.classList.remove("hidden");
+      } else {
+        dom.modalDiscountRow.classList.add("hidden");
+      }
+      dom.modalTotal.textContent = formatMoney(summary.totalPrice);
+
+      if (summary.totalCount === 0) {
+        dom.modalBody.innerHTML = `
+          <div class="text-center py-10 text-slate-500 text-sm">
+            Todavía no has marcado ninguna figurita.<br/>
+            Toca los números en la lista o pega tus faltantes arriba.
+          </div>
+        `;
+        return;
+      }
+
+      dom.modalBody.innerHTML = summary.grouped
+        .map((g) => {
+          return `
+          <div class="bg-white rounded-xl border border-slate-200 p-3 space-y-2 shadow-sm">
+            <div class="flex items-center justify-between text-xs font-extrabold text-slate-900">
+              <span class="flex items-center gap-1.5 min-w-0">
+                <span class="text-base shrink-0">${g.flag}</span>
+                <span class="truncate">${escapeHtml(g.name)} (${g.items.length})</span>
+              </span>
+              <span class="text-emerald-700 shrink-0 ml-2">${formatMoney(g.subtotal)}</span>
+            </div>
+            <div class="flex flex-wrap gap-1.5">
+              ${g.items
+                .map(
+                  (it) => `
+                <button
+                  type="button"
+                  data-remove-code="${it.code}"
+                  title="Quitar ${it.code}"
+                  class="inline-flex items-center gap-1 px-2 py-1 rounded-lg text-xs font-bold transition-colors ${
+                    it.tipo === "update"
+                      ? "bg-sky-100 hover:bg-rose-600 hover:text-white text-sky-900 border border-sky-300"
+                      : it.tipo === "foil"
+                        ? "bg-amber-100 hover:bg-rose-600 hover:text-white text-amber-950 border border-amber-400"
+                        : "bg-slate-100 hover:bg-rose-600 hover:text-white text-slate-900 border border-slate-300"
+                  }"
+                >
+                  <span>${it.tipo === "foil" ? "★" : it.tipo === "update" ? "🔄" : ""}${it.code}</span>
+                  <span class="text-[10px] font-semibold opacity-80">(${formatMoney(it.price)})</span>
+                  <span class="text-[10px] opacity-60">×</span>
+                </button>`
+                )
+                .join("")}
+            </div>
+          </div>`;
+        })
+        .join("");
+
+      dom.modalBody.querySelectorAll("[data-remove-code]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          state.selected.delete(btn.dataset.removeCode);
+          saveSelection();
+          renderAll();
+          renderDetailModal();
+        });
+      });
+    }
+
+    function renderAll() {
+      renderHeaderStats();
+      renderFilterPills();
+      renderTableRows();
+      renderStickyBar();
+    }
+
+    function toggleItem(code) {
+      const item = state.itemMap.get(code);
+      if (!item || !item.available) return;
+
+      if (state.selected.has(code)) {
+        state.selected.delete(code);
+      } else {
+        state.selected.add(code);
+      }
+
+      saveSelection();
+      renderFilterPills();
+      renderTableRows();
+      renderStickyBar();
+    }
+
+    function handleMarkList() {
+      const raw = dom.searchPasteInput.value.trim();
+      if (!raw) {
+        showToast("Escribe o pega tu lista (ej: 1, 59, 83bis, 481bis, 550)");
+        dom.searchPasteInput.focus();
+        return;
+      }
+
+      // Captura códigos con sufijo bis (con o sin espacio/guión) antes que números sueltos
+      const tokenMatches = raw.match(/\b\d{1,3}[\s\-_]*bis\b|\b\d{1,3}\b|[A-Za-z0-9\-_]+/gi);
+      if (!tokenMatches || tokenMatches.length === 0) {
+        showToast("No encontramos códigos válidos en el texto");
+        return;
+      }
+
+      const newlyMarked = [];
+      const alreadySelected = [];
+      const outOfStock = [];
+      const notFound = [];
+      const seenCodes = new Set();
+
+      tokenMatches.forEach((tok) => {
+        const cleanTok = tok.trim();
+        if (!cleanTok) return;
+        const code = normalizeAlbumCode(cleanTok);
+
+        if (!code) {
+          if (/[0-9]/.test(cleanTok)) {
+            notFound.push(cleanTok.toUpperCase());
+          }
+          return;
+        }
+
+        if (seenCodes.has(code)) return;
+        seenCodes.add(code);
+
+        const item = state.itemMap.get(code);
+        if (!item) {
+          notFound.push(cleanTok.toUpperCase());
+        } else if (!item.available) {
+          outOfStock.push(code);
+        } else if (state.selected.has(code)) {
+          alreadySelected.push(code);
+        } else {
+          state.selected.add(code);
+          newlyMarked.push(code);
+        }
+      });
+
+      saveSelection();
+      state.searchRaw = "";
+      dom.searchPasteInput.value = "";
+      dom.clearInputBtn.classList.add("hidden");
+      renderAll();
+
+      const lines = [];
+      if (newlyMarked.length > 0) {
+        lines.push(`<p class="text-emerald-700"><strong class="font-bold">✓ Marcadas (${newlyMarked.length}):</strong> ${newlyMarked.map(escapeHtml).join(", ")}</p>`);
+      }
+      if (alreadySelected.length > 0) {
+        lines.push(`<p class="text-sky-700"><strong class="font-bold">• Ya seleccionadas (${alreadySelected.length}):</strong> ${alreadySelected.map(escapeHtml).join(", ")}</p>`);
+      }
+      if (outOfStock.length > 0) {
+        lines.push(`<p class="text-rose-600"><strong class="font-bold">✕ Agotadas (${outOfStock.length}):</strong> ${outOfStock.map(escapeHtml).join(", ")}</p>`);
+      }
+      if (notFound.length > 0) {
+        lines.push(`<p class="text-slate-600"><strong class="font-bold">? No encontradas (${notFound.length}):</strong> ${notFound.map(escapeHtml).join(", ")}</p>`);
+      }
+      if (lines.length === 0) {
+        lines.push('<p class="text-slate-600">No se reconocieron códigos del Mundial de Clubes 2025 (1–550 o bis válidos).</p>');
+      }
+
+      dom.pasteFeedbackBody.innerHTML = lines.join("");
+      dom.pasteFeedback.classList.remove("hidden");
+
+      if (newlyMarked.length > 0) {
+        showToast(`¡Listo! Se marcaron ${newlyMarked.length} figurita(s)`);
+      } else if (outOfStock.length > 0 && alreadySelected.length === 0) {
+        showToast("Las figuritas de tu lista están agotadas");
+      } else {
+        showToast("Revisa el detalle del marcado");
+      }
+    }
+
+    function sendWhatsAppOrder() {
+      const summary = getOrderSummary();
+      if (summary.totalCount === 0) {
+        showToast("Selecciona al menos una figurita primero");
+        return;
+      }
+      const message = buildWhatsAppMessage();
+      const phone = String(CONFIG.whatsapp).replace(/\D/g, "");
+      const url = `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
+      window.open(url, "_blank", "noopener,noreferrer");
+    }
+
+    function copyOrderText() {
+      const summary = getOrderSummary();
+      if (summary.totalCount === 0) {
+        showToast("No hay figuritas seleccionadas");
+        return;
+      }
+      const message = buildWhatsAppMessage();
+      try {
+        const temp = document.createElement("textarea");
+        temp.value = message;
+        temp.style.position = "fixed";
+        temp.style.opacity = "0";
+        document.body.appendChild(temp);
+        temp.focus();
+        temp.select();
+        document.execCommand("copy");
+        document.body.removeChild(temp);
+        showToast("¡Pedido copiado al portapapeles!");
+      } catch (err) {
+        showToast("No se pudo copiar automáticamente");
+      }
+    }
+
+    /* =========================================================================
+       10. EVENTOS E INICIALIZACIÓN
+       ========================================================================= */
+    function bindEvents() {
+      // Búsqueda y pegado rápido
+      dom.searchPasteInput.addEventListener("input", (e) => {
+        state.searchRaw = e.target.value;
+        dom.clearInputBtn.classList.toggle("hidden", !state.searchRaw);
+        renderTableRows();
+      });
+
+      dom.searchPasteInput.addEventListener("keydown", (e) => {
+        if (e.key === "Enter") {
+          e.preventDefault();
+          handleMarkList();
+        }
+      });
+
+      dom.clearInputBtn.addEventListener("click", () => {
+        state.searchRaw = "";
+        dom.searchPasteInput.value = "";
+        dom.clearInputBtn.classList.add("hidden");
+        renderTableRows();
+        dom.searchPasteInput.focus();
+      });
+
+      dom.markListBtn.addEventListener("click", handleMarkList);
+      dom.closeFeedbackBtn.addEventListener("click", () => dom.pasteFeedback.classList.add("hidden"));
+
+      // Accesos rápidos del Hero
+      dom.heroJumpFoil.addEventListener("click", () => {
+        state.filter = "foil";
+        state.searchRaw = "";
+        dom.searchPasteInput.value = "";
+        dom.clearInputBtn.classList.add("hidden");
+        renderFilterPills();
+        renderTableRows();
+        dom.rowsContainer.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+      dom.heroJumpBis.addEventListener("click", () => {
+        state.filter = "update";
+        state.searchRaw = "";
+        dom.searchPasteInput.value = "";
+        dom.clearInputBtn.classList.add("hidden");
+        renderFilterPills();
+        renderTableRows();
+        dom.rowsContainer.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+      dom.heroJumpReal.addEventListener("click", () => {
+        state.filter = "all";
+        state.searchRaw = "";
+        dom.searchPasteInput.value = "";
+        dom.clearInputBtn.classList.add("hidden");
+        renderFilterPills();
+        renderTableRows();
+        const el = document.getElementById("anchor-REAL-MADRID");
+        if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+      dom.heroJumpMiami.addEventListener("click", () => {
+        state.filter = "all";
+        state.searchRaw = "";
+        dom.searchPasteInput.value = "";
+        dom.clearInputBtn.classList.add("hidden");
+        renderFilterPills();
+        renderTableRows();
+        const el = document.getElementById("anchor-INTER-MIAMI");
+        if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+
+      // Ampliar portada / Subir vista previa local / Restaurar imgclubes/
+      dom.coverCardBtn.addEventListener("click", () => {
+        if (!state.activeCoverSrc) {
+          showToast("Guarda tu imagen en imgclubes/portada.jpg o usa 'Subir foto'");
+          return;
+        }
+        dom.coverLightboxModal.classList.remove("hidden");
+      });
+      dom.closeLightboxBtn.addEventListener("click", () => dom.coverLightboxModal.classList.add("hidden"));
+      dom.coverLightboxModal.addEventListener("click", (e) => {
+        if (e.target === dom.coverLightboxModal) dom.coverLightboxModal.classList.add("hidden");
+      });
+      dom.coverUploadInput.addEventListener("change", handleCoverFileUpload);
+      dom.coverResetBtn.addEventListener("click", () => {
+        dom.coverUploadInput.value = "";
+        initAlbumCover();
+        showToast("Portada restaurada a imgclubes/");
+      });
+
+      // Recargar stock en vivo
+      dom.reloadStockBtn.addEventListener("click", () => loadStock(true));
+      dom.retryLoadBtn.addEventListener("click", () => loadStock(true));
+
+      // Restablecer filtros
+      dom.resetFiltersBtn.addEventListener("click", () => {
+        state.filter = "all";
+        state.searchRaw = "";
+        dom.searchPasteInput.value = "";
+        dom.clearInputBtn.classList.add("hidden");
+        renderAll();
+      });
+
+      // Modal de detalle del pedido
+      dom.openDetailBtn.addEventListener("click", () => {
+        renderDetailModal();
+        dom.detailModal.classList.remove("hidden");
+      });
+      dom.closeDetailBtn.addEventListener("click", () => dom.detailModal.classList.add("hidden"));
+      dom.detailModal.addEventListener("click", (e) => {
+        if (e.target === dom.detailModal) dom.detailModal.classList.add("hidden");
+      });
+
+      // WhatsApp y copiar pedido
+      dom.whatsappBtn.addEventListener("click", sendWhatsAppOrder);
+      dom.modalWhatsappBtn.addEventListener("click", sendWhatsAppOrder);
+      dom.copyOrderBtn.addEventListener("click", copyOrderText);
+
+      // Modal de confirmación para limpiar selección
+      dom.clearSelectionBtn.addEventListener("click", () => dom.confirmClearModal.classList.remove("hidden"));
+      dom.cancelClearBtn.addEventListener("click", () => dom.confirmClearModal.classList.add("hidden"));
+      dom.confirmClearModal.addEventListener("click", (e) => {
+        if (e.target === dom.confirmClearModal) dom.confirmClearModal.classList.add("hidden");
+      });
+      dom.confirmClearBtn.addEventListener("click", () => {
+        state.selected.clear();
+        saveSelection();
+        dom.confirmClearModal.classList.add("hidden");
+        renderAll();
+        showToast("Selección limpiada");
+      });
+
+      // Cerrar modales con tecla Escape
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") {
+          dom.detailModal.classList.add("hidden");
+          dom.confirmClearModal.classList.add("hidden");
+          dom.coverLightboxModal.classList.add("hidden");
+        }
+      });
+    }
+
+    function initApp() {
+      dom.albumTitle.textContent = CONFIG.nombreAlbum;
+      document.title = `${CONFIG.nombreAlbum} — Catálogo Interactivo (558 Figuras)`;
+      initAlbumCover();
+      renderJumpBar();
+      initOfferBanner();
+      bindEvents();
+      loadStock(false);
+    }
+
+    if (document.readyState === "loading") {
+      document.addEventListener("DOMContentLoaded", initApp);
+    } else {
+      initApp();
+    }
+  </script>
+</body>
+</html>
